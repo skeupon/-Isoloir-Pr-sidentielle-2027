@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T12:29+00:00",
+ "maj": "2026-11-28T22:15+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,51 +93,35 @@
   }
  ],
  "flux": {
+  "attal": [
+   {
+    "titre": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+    "source": "Le Monde",
+    "date": "2026-11-28T22:22:33+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html"
+   }
+  ],
   "le-pen": [
    {
-    "titre": "Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine Le Pen ?",
+    "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
     "source": "franceinfo",
-    "date": "2026-11-28T07:38:37+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/est-il-possible-d-obliger-les-journalistes-a-respecter-le-secret-de-l-instruction-comme-le-souhaite-marine-le-pen_8303805.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-11-28T23:11:26+01:00",
+    "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
+    "source": "Le Monde",
+    "date": "2026-11-28T15:52:22+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html"
    },
    {
     "titre": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
     "source": "Le Monde",
     "date": "2026-11-27T21:49:07+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html"
-   },
-   {
-    "titre": "Ecrits antisémites : la défense de Jordan Bardella patine, Marine Le Pen maintient timidement sa confiance",
-    "source": "Le Monde",
-    "date": "2026-11-27T21:14:22+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/27/ecrits-antisemites-la-defense-de-jordan-bardella-patine-marine-le-pen-maintient-timidement-sa-confiance_6815931_823448.html"
-   },
-   {
-    "titre": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen",
-    "source": "Le Monde",
-    "date": "2026-11-27T20:14:46+01:00",
-    "lien": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html"
-   },
-   {
-    "titre": "Fuite d’informations confidentielles vers le RN : Ambroise de Rancourt, le responsable du programme présidentiel de Marine Le Pen, soupçonné d’être le principal destinataire",
-    "source": "Le Monde",
-    "date": "2026-11-27T19:35:49+01:00",
-    "lien": "https://www.lemonde.fr/societe/article/2026/11/27/ambroise-de-rancourt-le-responsable-du-programme-presidentiel-de-marine-le-pen-soupconne-d-etre-le-principal-destinataire-de-la-fuite-de-documents-de-beauvau-vers-le-rn_6815924_3224.html"
    }
   ],
   "david-lisnard": [
-   {
-    "titre": "REPLAY. \"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes",
-    "source": "franceinfo",
-    "date": "2026-11-27T21:45:15+01:00",
-    "lien": "https://www.franceinfo.fr/politique/david-lisnard/direct-david-lisnard-les-secrets-d-une-percee-eclair-regardez-le-documentaire-de-franceinfo-consacre-aux-coulisses-de-l-entree-en-campagne-presidentielle-du-maire-de-cannes_8301420.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "David Lisnard, c'est Zemmour 2022 ou Macron 2017 ?",
-    "source": "franceinfo",
-    "date": "2026-11-27T20:00:02+01:00",
-    "lien": "https://www.franceinfo.fr/elections/david-lisnard-c-est-zemmour-2022-ou-macron-2017_8303160.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Le baiser de la mort de Jean-Philippe Tanguy à David Lisnard",
     "source": "Libération",
@@ -151,10 +135,10 @@
     "lien": "https://www.liberation.fr/politique/elections/david-lisnard-sa-candidature-va-t-elle-faire-pschitt-nos-journalistes-repondent-dans-chez-pol-lemission-20261126_J7SZR5TAZNG43BSZ3BXQ5MGEEE/"
    },
    {
-    "titre": "En campagne pour l’Elysée, David Lisnard réélu à la tête des maires de France",
-    "source": "Libération",
-    "date": "2026-11-25T14:43:21+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/en-campagne-pour-lelysee-david-lisnard-reelu-a-la-tete-des-maires-de-france-20261125_SGKQEG6H3FHHPMAGJUG2OU2I2Q/"
+    "titre": "« Il est déjà élu à l’applaudimètre »: dans les coulisses du match entre David Lisnard et Philippe Laurent pour la présidence de l’AMF",
+    "source": "Le Figaro",
+    "date": "2026-11-24T19:52:21+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/il-est-deja-elu-a-l-applaudimetre-dans-les-coulisses-du-match-entre-david-lisnard-et-philippe-laurent-pour-la-presidence-de-l-amf-20261124"
    }
   ],
   "melenchon": [
@@ -196,26 +180,34 @@
     "date": "2026-11-26T21:15:00+01:00",
     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-edouard-philippe-veut-depenser-mieux-pour-la-sante-une-fierte-francaise-20261126"
    }
+  ],
+  "retailleau": [
+   {
+    "titre": "École catholique de Vendée : Bruno Retailleau recrute-t-il ses collaborateurs à l’ICES de Philippe de Villiers ?",
+    "source": "franceinfo",
+    "date": "2026-11-28T17:44:21+01:00",
+    "lien": "https://www.franceinfo.fr/vrai-ou-fake/ecole-catholique-de-vendee-bruno-retailleau-recrute-t-il-ses-collaborateurs-a-l-ices-de-philippe-de-villiers_8304780.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "AN46W1YvNmA",
-    "titre": "Il faut arrêter de nous prendre pour des poulets de l'année !",
-    "date": "2026-11-28T10:00:36+00:00",
+    "id": "4dtyWhcxBUk",
+    "titre": "Une association qui dit « il faut voter pour un tel » doit devenir un parti politique !",
+    "date": "2026-11-28T21:30:39+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "FQDcNjvFUS0",
-    "titre": "Facs dégradées : c'est une véritable honte !",
-    "date": "2026-11-28T10:00:28+00:00",
+    "id": "MZuzYaIXeFA",
+    "titre": "Je vais exiger de Renault une voiture à 6 000 euros !",
+    "date": "2026-11-28T20:30:34+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "ZbR4p4Pyjjg",
-    "titre": "Non, ce n'est pas fini : elle sera reconstruite, la maison, le plus vite possible !",
-    "date": "2026-11-28T07:00:31+00:00",
+    "id": "L5uxDNGmOlM",
+    "titre": "Si aller voir des électeurs, c'est faire de l'électoralisme, alors c'est quoi la solution ?",
+    "date": "2026-11-28T17:00:34+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -241,6 +233,12 @@
   ],
   "attal": [
    {
+    "id": "N6HAlCVA1Fc",
+    "titre": "Gabriel Attal sur LCI | Je réponds aux questions Margot Haddad.",
+    "date": "2026-11-28T21:09:27+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "IQ50exVP5rY",
     "titre": "Les buralistes sont des commerçants d'utilité locale. Je veux qu'ils restent ouverts.",
     "date": "2026-11-28T11:22:48+00:00",
@@ -250,12 +248,6 @@
     "id": "0ZFyrptWnJg",
     "titre": "Fier de notre drapeau français 🇫🇷",
     "date": "2026-11-27T19:47:24+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "jW8zp8BnN54",
-    "titre": "🔴 Je révèle combien je paye de loyer.",
-    "date": "2026-11-27T19:20:33+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -361,25 +353,31 @@
   ],
   "nathalie-arthaud": [
    {
-    "id": "4Qd2aAUOfso",
-    "titre": "À bas la répression contre les jeunes !",
-    "date": "2026-11-27T11:54:11+00:00",
+    "id": "2yeO-PJAu5c",
+    "titre": "\"Je suis pour le contrôle des travailleurs\" | Nathalie Arthaud sur BFM TV",
+    "date": "2026-11-28T20:51:13+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    },
    {
-    "id": "WHK_NPcvGtA",
-    "titre": "L'ordre capitaliste mondial, c'est la guerre ! | Éditorial de Nathalie Arthaud",
-    "date": "2026-11-23T18:43:35+00:00",
+    "id": "mEKAE0isgEA",
+    "titre": "La vraie démocratie sera quand les travailleurs décideront dans les entreprises",
+    "date": "2026-11-28T20:11:16+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    },
    {
-    "id": "HwU2uCKGWas",
-    "titre": "Alaa, poétesse venue de Gaza",
-    "date": "2026-11-21T07:13:33+00:00",
+    "id": "0kXt4QYRJig",
+    "titre": "Les jeunes ne baissent pas la tête ! #nathaliearthaud #blocusdeslycées #mouvementlycéen #greve",
+    "date": "2026-11-28T14:00:23+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "u6T8Bp_hzyQ",
+    "titre": "Annulation de l’élection présidentielle : l’annonce incroyable !",
+    "date": "2026-11-28T14:05:25+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "anmQ5g_FiFA",
     "titre": "Incroyable : Macron « perd la boule » en plein direct !",
@@ -390,12 +388,6 @@
     "id": "BPe5CoLARTQ",
     "titre": "Florian Philippot candidat en 2027 : mon projet pour la SANTÉ !",
     "date": "2026-11-27T17:16:42+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "-8LroFGaLNI",
-    "titre": "Coup de tonnerre : Macron et Zelensky c’est fini !",
-    "date": "2026-11-27T08:46:49+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
