@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T22:15+00:00",
+ "maj": "2026-11-29T12:43+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -103,25 +103,43 @@
   ],
   "le-pen": [
    {
-    "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+    "titre": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
     "source": "franceinfo",
-    "date": "2026-11-28T23:11:26+01:00",
-    "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-11-29T11:51:31+01:00",
+    "lien": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
-    "source": "Le Monde",
-    "date": "2026-11-28T15:52:22+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html"
+    "titre": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
+    "source": "franceinfo",
+    "date": "2026-11-29T11:28:44+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
+    "titre": "Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné",
+    "source": "franceinfo",
+    "date": "2026-11-29T09:00:42+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
     "source": "Le Monde",
-    "date": "2026-11-27T21:49:07+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html"
+    "date": "2026-11-29T05:30:09+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html"
+   },
+   {
+    "titre": "\"Si dénoncer des discriminations, c'est politique, oui nous sommes politiques\", répond la présidente du Planning familial à Marine Le Pen",
+    "source": "franceinfo",
+    "date": "2026-11-28T23:12:37+01:00",
+    "lien": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+    "source": "Le Monde",
+    "date": "2026-11-29T06:00:37+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html"
+   },
    {
     "titre": "Le baiser de la mort de Jean-Philippe Tanguy à David Lisnard",
     "source": "Libération",
@@ -143,22 +161,16 @@
   ],
   "melenchon": [
    {
-    "titre": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
-    "source": "franceinfo",
-    "date": "2026-11-28T11:59:01+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+    "source": "Le Monde",
+    "date": "2026-11-29T05:30:09+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html"
    },
    {
     "titre": "A Berlin, Jean-Luc Mélenchon défend «une grande remise à plat de la relation franco-allemande»",
     "source": "Libération",
     "date": "2026-11-28T08:02:19+00:00",
     "lien": "https://www.liberation.fr/politique/a-berlin-jean-luc-melenchon-defend-une-grande-remise-a-plat-de-la-relation-franco-allemande-20261128_RX3GFUQHEFHEJD5G6QP5VTXKIE/"
-   },
-   {
-    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon, en visite à Berlin, se défend de germanophobie : « Souvent nous sommes jaloux, mais nous ne le disons pas »",
-    "source": "Le Monde",
-    "date": "2026-11-28T05:30:08+01:00",
-    "lien": "https://www.lemonde.fr/international/article/2026/11/28/a-berlin-jean-luc-melenchon-se-defend-de-germanophobie-souvent-nous-sommes-jaloux-mais-nous-ne-le-disons-pas_6816060_3210.html"
    },
    {
     "titre": "Jean-Luc Mélenchon en Allemagne : pour Die Linke, l’allié français qu’on préfère cacher",
@@ -193,21 +205,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "4dtyWhcxBUk",
-    "titre": "Une association qui dit « il faut voter pour un tel » doit devenir un parti politique !",
-    "date": "2026-11-28T21:30:39+00:00",
+    "id": "z6ENAfCVjEk",
+    "titre": "Emmanuel Macron veut signer le cadre financier européen fin 2026 : c'est antidémocratique !",
+    "date": "2026-11-29T10:00:35+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "MZuzYaIXeFA",
-    "titre": "Je vais exiger de Renault une voiture à 6 000 euros !",
-    "date": "2026-11-28T20:30:34+00:00",
+    "id": "UihoVl8Sq7U",
+    "titre": "Ne désespérez pas : restez ce que vous êtes !",
+    "date": "2026-11-29T07:00:17+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "L5uxDNGmOlM",
-    "titre": "Si aller voir des électeurs, c'est faire de l'électoralisme, alors c'est quoi la solution ?",
-    "date": "2026-11-28T17:00:34+00:00",
+    "id": "71zQq2JtAfc",
+    "titre": "Si vous augmentez les salaires de 10 %, nous gelons l'augmentation des charges pendant 5 ans !",
+    "date": "2026-11-29T01:30:03+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -273,6 +285,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "oZTBzZLO9fM",
+    "titre": "Quelques mots sur la vision internationalede @david_lisnard",
+    "date": "2026-11-29T10:33:49+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "iXV8DxEkJqM",
     "titre": "\"Aujourd’hui, nous faisons payer nos retraites par nos petits-enfants\"",
     "date": "2026-11-27T19:15:09+00:00",
@@ -282,12 +300,6 @@
     "id": "xXazdq-xcmQ",
     "titre": "A Cannes, on a baissé la dette tout en créant des marges de manoeuvre supplémentaires.",
     "date": "2026-11-27T17:13:59+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "CGWLEAh-am4",
-    "titre": "\"Nous sommes méprisés, mais nous seront toujours déterminés\"",
-    "date": "2026-11-27T17:13:43+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
