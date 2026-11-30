@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T22:18+00:00",
+ "maj": "2026-11-30T14:39+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,64 +93,28 @@
   }
  ],
  "flux": {
-  "attal": [
+  "glucksmann": [
    {
-    "titre": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
-    "source": "Le Monde",
-    "date": "2026-11-28T22:22:33+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html"
+    "titre": "Pourquoi et comment Raphaël Glucksmann s’est retrouvé à faire de la figuration sur OSS 117",
+    "source": "Libération",
+    "date": "2026-11-30T10:08:54+00:00",
+    "lien": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/"
    }
   ],
   "le-pen": [
    {
-    "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+    "titre": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
     "source": "franceinfo",
-    "date": "2026-11-29T20:04:52+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-11-29T11:51:31+01:00",
-    "lien": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
-    "source": "franceinfo",
-    "date": "2026-11-29T11:28:44+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné",
-    "source": "franceinfo",
-    "date": "2026-11-29T09:00:42+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
-    "source": "Le Monde",
-    "date": "2026-11-29T05:30:09+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html"
+    "date": "2026-11-30T15:00:21+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "david-lisnard": [
    {
-    "titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+    "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
     "source": "Le Monde",
-    "date": "2026-11-29T06:00:37+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html"
-   },
-   {
-    "titre": "Le baiser de la mort de Jean-Philippe Tanguy à David Lisnard",
-    "source": "Libération",
-    "date": "2026-11-26T10:34:36+00:00",
-    "lien": "https://www.liberation.fr/politique/le-baiser-de-la-mort-de-jean-philippe-tanguy-a-david-lisnard-20261126_P7H33BM7AFDERHQLOKX6DZR76A/"
-   },
-   {
-    "titre": "David Lisnard : sa candidature va-t-elle faire pschitt ? Nos journalistes répondent dans «Chez Pol, l’émission»",
-    "source": "Libération",
-    "date": "2026-11-26T09:35:22+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/david-lisnard-sa-candidature-va-t-elle-faire-pschitt-nos-journalistes-repondent-dans-chez-pol-lemission-20261126_J7SZR5TAZNG43BSZ3BXQ5MGEEE/"
+    "date": "2026-11-30T14:30:05+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
    },
    {
     "titre": "« Il est déjà élu à l’applaudimètre »: dans les coulisses du match entre David Lisnard et Philippe Laurent pour la présidence de l’AMF",
@@ -161,10 +125,10 @@
   ],
   "melenchon": [
    {
-    "titre": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
+    "titre": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
     "source": "Le Monde",
-    "date": "2026-11-29T05:30:09+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html"
+    "date": "2026-11-30T12:00:06+01:00",
+    "lien": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html"
    },
    {
     "titre": "A Berlin, Jean-Luc Mélenchon défend «une grande remise à plat de la relation franco-allemande»",
@@ -193,33 +157,33 @@
     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-edouard-philippe-veut-depenser-mieux-pour-la-sante-une-fierte-francaise-20261126"
    }
   ],
-  "eric-zemmour": [
+  "retailleau": [
    {
-    "titre": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
-    "source": "franceinfo",
-    "date": "2026-11-29T19:50:20+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+    "source": "Le Monde",
+    "date": "2026-11-30T14:30:05+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "DsgZxa_XOPA",
-    "titre": "Il faut transformer les bureaux vides en logements !",
-    "date": "2026-11-29T21:30:21+00:00",
+    "id": "qWz6l5lDX-M",
+    "titre": "Bon voyage en Bretagne !",
+    "date": "2026-11-30T10:44:57+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "rF-V9PJW4WI",
-    "titre": "On leur a dit « fais un Bac+5, tu vas gagner des sous » : on leur a menti !",
-    "date": "2026-11-29T20:30:19+00:00",
+    "id": "Y2-UDOM-mdc",
+    "titre": "Outre-mer : la vie chère, c'est plus 15 à 20 % et un pouvoir d'achat inférieur de 20 à 35 % !",
+    "date": "2026-11-30T10:00:25+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "zAA_94wda9M",
-    "titre": "À Mayotte, près d'un habitant sur deux est étranger : l'immigration est hors de contrôle !",
-    "date": "2026-11-29T17:00:02+00:00",
+    "id": "XPASB8eiKtE",
+    "titre": "Bac pro : moi, j'ai deux enfants sur trois qui ont fait ça",
+    "date": "2026-11-30T10:00:23+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -245,6 +209,12 @@
   ],
   "attal": [
    {
+    "id": "wAoyb17gtxM",
+    "titre": "Ministre des Comptes publics, j'ai lancé la première opération Colbert. Il faut monter les curseurs.",
+    "date": "2026-11-30T11:01:42+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "N6HAlCVA1Fc",
     "titre": "Gabriel Attal sur LCI | Je réponds aux questions Margot Haddad.",
     "date": "2026-11-28T21:09:27+00:00",
@@ -254,12 +224,6 @@
     "id": "IQ50exVP5rY",
     "titre": "Les buralistes sont des commerçants d'utilité locale. Je veux qu'ils restent ouverts.",
     "date": "2026-11-28T11:22:48+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "0ZFyrptWnJg",
-    "titre": "Fier de notre drapeau français 🇫🇷",
-    "date": "2026-11-27T19:47:24+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -305,8 +269,14 @@
   ],
   "eric-zemmour": [
    {
+    "id": "gcZrylQVVas",
+    "titre": "Nous avons le seul programme de baisses des dépenses qui permette de combler le déficit public.",
+    "date": "2026-11-30T10:06:04+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
     "id": "88dXH9rZoXg",
-    "titre": "Eric Zemmour sur France Info : La violence est consubstantielle à la gauche",
+    "titre": "Éric Zemmour sur France Info : La violence est consubstantielle à la gauche",
     "date": "2026-11-29T18:56:54+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    },
@@ -314,12 +284,6 @@
     "id": "5Xq4r0hm6-4",
     "titre": "Mélenchon est mon ennemi politique.",
     "date": "2026-11-28T10:35:50+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "eChPv5BPwUw",
-    "titre": "Au premier tour, si on ne vote pas pour ses convictions, on ne le fera jamais.",
-    "date": "2026-11-27T12:38:37+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -365,6 +329,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "Pd-L6uxkRNM",
+    "titre": "La jeunesse rejette cette société #blocusdeslycées #mouvementlycéen #nathaliearthaud #greve #cac40",
+    "date": "2026-11-30T14:00:19+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "2yeO-PJAu5c",
     "titre": "\"Je suis pour le contrôle des travailleurs\" | Nathalie Arthaud sur BFM TV",
     "date": "2026-11-28T20:51:13+00:00",
@@ -375,31 +345,25 @@
     "titre": "La vraie démocratie sera quand les travailleurs décideront dans les entreprises",
     "date": "2026-11-28T20:11:16+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "0kXt4QYRJig",
-    "titre": "Les jeunes ne baissent pas la tête ! #nathaliearthaud #blocusdeslycées #mouvementlycéen #greve",
-    "date": "2026-11-28T14:00:23+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "aRur1Q5Ikzw",
+    "titre": "« On a les SMS ! » : la plus grosse divulgation de documents compromettants de l’Histoire !",
+    "date": "2026-11-30T14:01:10+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
+    "id": "57QRhhronUc",
+    "titre": "L’Europe va pouvoir « bloquer à distance » votre voiture !",
+    "date": "2026-11-30T09:19:13+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "m2mmLFOmU1s",
     "titre": "Poutine vs Macron : ce que j’ai découvert est incroyable !",
     "date": "2026-11-29T14:00:39+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "u6T8Bp_hzyQ",
-    "titre": "Annulation de l’élection présidentielle : l’annonce incroyable !",
-    "date": "2026-11-28T14:05:25+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "anmQ5g_FiFA",
-    "titre": "Incroyable : Macron « perd la boule » en plein direct !",
-    "date": "2026-11-27T19:10:19+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
