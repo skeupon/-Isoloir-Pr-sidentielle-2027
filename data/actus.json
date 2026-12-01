@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T14:39+00:00",
+ "maj": "2026-12-01T06:14+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -101,14 +101,6 @@
     "lien": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/"
    }
   ],
-  "le-pen": [
-   {
-    "titre": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-11-30T15:00:21+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html#xtor=RSS-3-%5Bpolitique%5D"
-   }
-  ],
   "david-lisnard": [
    {
     "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
@@ -124,6 +116,18 @@
    }
   ],
   "melenchon": [
+   {
+    "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+    "source": "franceinfo",
+    "date": "2026-11-30T21:55:12+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
+    "source": "Le Figaro",
+    "date": "2026-11-30T17:39:10+01:00",
+    "lien": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130"
+   },
    {
     "titre": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
     "source": "Le Monde",
@@ -141,12 +145,6 @@
     "source": "Libération",
     "date": "2026-11-27T15:03:38+00:00",
     "lien": "https://www.liberation.fr/politique/elections/jean-luc-melenchon-en-allemagne-pour-die-linke-lallie-francais-quon-prefere-cacher-20261126_UDVDINBZPRCRDIN5S6WUHQGERQ/"
-   },
-   {
-    "titre": "L’obsession antiallemande de Jean-Luc Mélenchon, en visite ce vendredi à Berlin",
-    "source": "Le Figaro",
-    "date": "2026-11-27T06:30:00+01:00",
-    "lien": "https://www.lefigaro.fr/politique/l-obsession-antiallemande-de-jean-luc-melenchon-en-visite-ce-vendredi-a-berlin-20261127"
    }
   ],
   "philippe": [
@@ -164,26 +162,52 @@
     "date": "2026-11-30T14:30:05+01:00",
     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
    }
+  ],
+  "marine-tondelier": [
+   {
+    "titre": "Marine Tondelier ouvre la voie à son retrait de la présidentielle de 2027",
+    "source": "Le Monde",
+    "date": "2026-12-01T05:00:13+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html"
+   },
+   {
+    "titre": "Marine Tondelier : ‘’Nous sommes tombés d’accord sur une coalition\" avec LFI",
+    "source": "franceinfo",
+    "date": "2026-11-30T21:59:38+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+    "source": "franceinfo",
+    "date": "2026-11-30T21:55:12+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
+    "source": "Le Monde",
+    "date": "2026-11-30T21:12:07+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
+   }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "qWz6l5lDX-M",
-    "titre": "Bon voyage en Bretagne !",
-    "date": "2026-11-30T10:44:57+00:00",
+    "id": "VopOGSIinnk",
+    "titre": "Le logement étudiant, c'est parfois insurmontable pour les parents.",
+    "date": "2026-12-01T06:00:09+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "Y2-UDOM-mdc",
-    "titre": "Outre-mer : la vie chère, c'est plus 15 à 20 % et un pouvoir d'achat inférieur de 20 à 35 % !",
-    "date": "2026-11-30T10:00:25+00:00",
+    "id": "GjAUQmXmbKE",
+    "titre": "Nous supprimerons des milliers de normes : la complexité administrative coûte 110 milliards !",
+    "date": "2026-12-01T05:00:17+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "XPASB8eiKtE",
-    "titre": "Bac pro : moi, j'ai deux enfants sur trois qui ont fait ça",
-    "date": "2026-11-30T10:00:23+00:00",
+    "id": "f-f3EbbpN1k",
+    "titre": "L'Ukraine n'a pas vocation à entrer dans l'Union européenne !",
+    "date": "2026-12-01T04:00:34+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -249,41 +273,41 @@
   ],
   "david-lisnard": [
    {
-    "id": "ydEu2Esn1LU",
-    "titre": "Vrai ou Faux ?",
-    "date": "2026-11-29T18:50:59+00:00",
+    "id": "rqcE79Isa3M",
+    "titre": "￼ Libérer la France avec @david_lisnard",
+    "date": "2026-11-30T18:51:46+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "Y2Jg-Hq2y4E",
-    "titre": "Pourquoi le système de retraite par répartition intégrale est mort.",
-    "date": "2026-11-29T17:19:00+00:00",
+    "id": "EEAOXbY3kUI",
+    "titre": "« Ce n'est plus le petit livre rouge de Mao, c'est le gros livre rouge. »",
+    "date": "2026-11-30T16:23:58+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "oZTBzZLO9fM",
-    "titre": "Quelques mots sur la vision internationalede @david_lisnard",
-    "date": "2026-11-29T10:33:49+00:00",
+    "id": "-et2OclWcaU",
+    "titre": "« 30% du budget de l'Education nationale n'est pas affecté aux élèves, mais aux retraites . »",
+    "date": "2026-11-30T15:27:13+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
    {
+    "id": "EP7rR1NBSG0",
+    "titre": "David Lisnard veut « accueillir moins pour accueillir mieux ». Moi, je veux l’immigration négative.",
+    "date": "2026-11-30T19:47:18+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "wPgJj3zk8oU",
+    "titre": "La victoire de la droite en Espagne nous donne une double leçon.",
+    "date": "2026-11-30T14:34:03+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
     "id": "gcZrylQVVas",
     "titre": "Nous avons le seul programme de baisses des dépenses qui permette de combler le déficit public.",
     "date": "2026-11-30T10:06:04+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "88dXH9rZoXg",
-    "titre": "Éric Zemmour sur France Info : La violence est consubstantielle à la gauche",
-    "date": "2026-11-29T18:56:54+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "5Xq4r0hm6-4",
-    "titre": "Mélenchon est mon ennemi politique.",
-    "date": "2026-11-28T10:35:50+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -309,21 +333,21 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "av9MxNagvy8",
+    "titre": "Pour cette élection, je suis le représentant des 55% de Français qui avaient voté « non » en 2005.",
+    "date": "2026-12-01T06:00:13+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
+    "id": "Mh0CZJYn9AM",
+    "titre": "VICTOIRE !",
+    "date": "2026-11-30T19:15:46+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "JdywussTe7A",
     "titre": "Emmanuel Macron a bafoué le Parlement en envoyant des soldats français en Ukraine !",
     "date": "2026-11-29T17:00:30+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "znoTnqclc_c",
-    "titre": "Revenons au gouvernement du peuple, par le peuple et pour le peuple !",
-    "date": "2026-11-29T15:53:33+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "wegS-0KyW60",
-    "titre": "L’INSEE le confirme : le PIB français entre en récession.",
-    "date": "2026-11-27T20:04:38+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
