@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T06:14+00:00",
+ "maj": "2026-12-02T13:19+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -101,50 +101,64 @@
     "lien": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/"
    }
   ],
-  "david-lisnard": [
+  "le-pen": [
    {
-    "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
-    "source": "Le Monde",
-    "date": "2026-11-30T14:30:05+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
+    "titre": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et Marine Le Pen de \"faire sortir\" la France de l'Otan",
+    "source": "franceinfo",
+    "date": "2026-12-02T12:24:27+01:00",
+    "lien": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "« Il est déjà élu à l’applaudimètre »: dans les coulisses du match entre David Lisnard et Philippe Laurent pour la présidence de l’AMF",
-    "source": "Le Figaro",
-    "date": "2026-11-24T19:52:21+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/il-est-deja-elu-a-l-applaudimetre-dans-les-coulisses-du-match-entre-david-lisnard-et-philippe-laurent-pour-la-presidence-de-l-amf-20261124"
+    "titre": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
+    "source": "Le Monde",
+    "date": "2026-12-02T11:26:18+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html"
+   }
+  ],
+  "david-lisnard": [
+   {
+    "titre": "Un sondage place pour la première fois David Lisnard en position de se qualifier au second tour de l'élection présidentielle, s'il est le candidat unique de la droite et du centre",
+    "source": "franceinfo",
+    "date": "2026-12-02T10:15:09+01:00",
+    "lien": "https://www.franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
+    "source": "Libération",
+    "date": "2026-12-01T19:43:00+00:00",
+    "lien": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/"
    }
   ],
   "melenchon": [
    {
-    "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+    "titre": "ÉDITO. Jean-Luc Mélenchon est-il vraiment le vote utile à gauche ?",
     "source": "franceinfo",
-    "date": "2026-11-30T21:55:12+01:00",
-    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-02T13:24:59+01:00",
+    "lien": "https://www.franceinfo.fr/politique/melenchon/edito-jean-luc-melenchon-est-il-vraiment-le-vote-utile-a-gauche_8311038.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
-    "source": "Le Figaro",
-    "date": "2026-11-30T17:39:10+01:00",
-    "lien": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130"
+    "titre": "Marine Tondelier  se rallie à Jean-Luc Mélenchon",
+    "source": "franceinfo",
+    "date": "2026-12-02T13:17:17+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
+    "titre": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et Marine Le Pen de \"faire sortir\" la France de l'Otan",
+    "source": "franceinfo",
+    "date": "2026-12-02T12:24:27+01:00",
+    "lien": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
     "source": "Le Monde",
-    "date": "2026-11-30T12:00:06+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html"
+    "date": "2026-12-02T11:26:18+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html"
    },
    {
-    "titre": "A Berlin, Jean-Luc Mélenchon défend «une grande remise à plat de la relation franco-allemande»",
-    "source": "Libération",
-    "date": "2026-11-28T08:02:19+00:00",
-    "lien": "https://www.liberation.fr/politique/a-berlin-jean-luc-melenchon-defend-une-grande-remise-a-plat-de-la-relation-franco-allemande-20261128_RX3GFUQHEFHEJD5G6QP5VTXKIE/"
-   },
-   {
-    "titre": "Jean-Luc Mélenchon en Allemagne : pour Die Linke, l’allié français qu’on préfère cacher",
-    "source": "Libération",
-    "date": "2026-11-27T15:03:38+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/jean-luc-melenchon-en-allemagne-pour-die-linke-lallie-francais-quon-prefere-cacher-20261126_UDVDINBZPRCRDIN5S6WUHQGERQ/"
+    "titre": "«Elle a mangé son chapeau» : Marine Tondelier enterre ses ambitions et offre une victoire symbolique à Jean-Luc Mélenchon",
+    "source": "Le Figaro",
+    "date": "2026-12-02T10:12:26+01:00",
+    "lien": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202"
    }
   ],
   "philippe": [
@@ -155,63 +169,67 @@
     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-edouard-philippe-veut-depenser-mieux-pour-la-sante-une-fierte-francaise-20261126"
    }
   ],
-  "retailleau": [
-   {
-    "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
-    "source": "Le Monde",
-    "date": "2026-11-30T14:30:05+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
-   }
-  ],
   "marine-tondelier": [
    {
-    "titre": "Marine Tondelier ouvre la voie à son retrait de la présidentielle de 2027",
-    "source": "Le Monde",
-    "date": "2026-12-01T05:00:13+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html"
-   },
-   {
-    "titre": "Marine Tondelier : ‘’Nous sommes tombés d’accord sur une coalition\" avec LFI",
+    "titre": "Marine Tondelier  se rallie à Jean-Luc Mélenchon",
     "source": "franceinfo",
-    "date": "2026-11-30T21:59:38+01:00",
-    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-02T13:17:17+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+    "titre": "«Elle a mangé son chapeau» : Marine Tondelier enterre ses ambitions et offre une victoire symbolique à Jean-Luc Mélenchon",
+    "source": "Le Figaro",
+    "date": "2026-12-02T10:12:26+01:00",
+    "lien": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202"
+   },
+   {
+    "titre": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
     "source": "franceinfo",
-    "date": "2026-11-30T21:55:12+01:00",
-    "lien": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-02T09:27:29+01:00",
+    "lien": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
-    "source": "Le Monde",
-    "date": "2026-11-30T21:12:07+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
+    "titre": "Ralliement à Mélenchon, Europe, Ukraine, antisémitisme, congé climatique... Le \"8h30 franceinfo\" de Marine Tondelier",
+    "source": "franceinfo",
+    "date": "2026-12-02T09:15:06+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/ralliement-a-melenchon-europe-ukraine-antisemitisme-conge-climatique-le-8h30-franceinfo-de-marine-tondelier_8287391.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : «Tonton flingueur» «pseudo-leader», «roi du cimetière»… Quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
+    "source": "Le Figaro",
+    "date": "2026-12-01T16:17:13+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "VopOGSIinnk",
-    "titre": "Le logement étudiant, c'est parfois insurmontable pour les parents.",
-    "date": "2026-12-01T06:00:09+00:00",
+    "id": "lfNi3ssI08k",
+    "titre": "Redonner de l'oxygène aux TPE : la CFE retirée et un impôt sur les sociétés progressif !",
+    "date": "2026-12-02T13:00:07+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "GjAUQmXmbKE",
-    "titre": "Nous supprimerons des milliers de normes : la complexité administrative coûte 110 milliards !",
-    "date": "2026-12-01T05:00:17+00:00",
+    "id": "fR3PVXB6m94",
+    "titre": "Vous n'êtes pas des victimes, vous êtes des héros ! | Marine Le Pen aux Jeunes Bleu Marine",
+    "date": "2026-12-02T12:56:01+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "f-f3EbbpN1k",
-    "titre": "L'Ukraine n'a pas vocation à entrer dans l'Union européenne !",
-    "date": "2026-12-01T04:00:34+00:00",
+    "id": "Aubjt4COGNI",
+    "titre": "Un ministère de plein exercice pour le tourisme | Marine Le Pen au Grand Oral du Tourisme",
+    "date": "2026-12-02T12:51:58+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "Cl4QJut0ws8",
+    "titre": "Ce qui vient de se passer en Espagne est une catastrophe européenne.",
+    "date": "2026-12-01T16:56:37+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "VwLIPCRzAJ8",
     "titre": "Nous allons établir le pouvoir politique du peuple.",
@@ -223,31 +241,25 @@
     "titre": "Conférence de Jean-Luc Mélenchon à Berlin",
     "date": "2026-11-27T21:56:41+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "Mdgt3VEbfEY",
-    "titre": "Conférence de Jean-Luc Mélenchon à Berlin",
-    "date": "2026-11-27T20:30:54+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
    {
-    "id": "wAoyb17gtxM",
-    "titre": "Ministre des Comptes publics, j'ai lancé la première opération Colbert. Il faut monter les curseurs.",
-    "date": "2026-11-30T11:01:42+00:00",
+    "id": "LDaARPG9CWY",
+    "titre": "Ensemble, prenons un temps d'avance. 🇫🇷",
+    "date": "2026-12-02T10:36:20+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "N6HAlCVA1Fc",
-    "titre": "Gabriel Attal sur LCI | Je réponds aux questions Margot Haddad.",
-    "date": "2026-11-28T21:09:27+00:00",
+    "id": "1keBITybQ4Y",
+    "titre": "EN DIRECT | Je vous présente ma vision pour que la France prenne un temps d'avance.",
+    "date": "2026-12-02T09:58:12+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "IQ50exVP5rY",
-    "titre": "Les buralistes sont des commerçants d'utilité locale. Je veux qu'ils restent ouverts.",
-    "date": "2026-11-28T11:22:48+00:00",
+    "id": "sNVQo-hkk-s",
+    "titre": "Si l'Ukraine tombe, c'est l'Union européenne derrière.",
+    "date": "2026-12-01T17:18:59+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -273,25 +285,31 @@
   ],
   "david-lisnard": [
    {
-    "id": "rqcE79Isa3M",
-    "titre": "￼ Libérer la France avec @david_lisnard",
-    "date": "2026-11-30T18:51:46+00:00",
+    "id": "dmOqK8vhGP8",
+    "titre": "« « Que pensez-vous de la fusionnucléaire ? »",
+    "date": "2026-12-02T12:32:49+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "EEAOXbY3kUI",
-    "titre": "« Ce n'est plus le petit livre rouge de Mao, c'est le gros livre rouge. »",
-    "date": "2026-11-30T16:23:58+00:00",
+    "id": "fka-Q1tRmRg",
+    "titre": "« 'C'est en allant vers la mer que le fleuve reste fidèle à sa source' disait Jean Jaurès. »",
+    "date": "2026-12-01T17:01:19+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "-et2OclWcaU",
-    "titre": "« 30% du budget de l'Education nationale n'est pas affecté aux élèves, mais aux retraites . »",
-    "date": "2026-11-30T15:27:13+00:00",
+    "id": "8ngeE4x5IA8",
+    "titre": "\"Plus de la moitié de la dette publique est détenue par des étrangers.\" @david_lisnard",
+    "date": "2026-12-01T14:43:27+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
+   {
+    "id": "eUnnxDJzQYY",
+    "titre": "Le trafic de drogue n’est pas seulement de la délinquance, c’est une conquête de territoire.",
+    "date": "2026-12-01T07:42:08+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
    {
     "id": "EP7rR1NBSG0",
     "titre": "David Lisnard veut « accueillir moins pour accueillir mieux ». Moi, je veux l’immigration négative.",
@@ -302,12 +320,6 @@
     "id": "wPgJj3zk8oU",
     "titre": "La victoire de la droite en Espagne nous donne une double leçon.",
     "date": "2026-11-30T14:34:03+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "gcZrylQVVas",
-    "titre": "Nous avons le seul programme de baisses des dépenses qui permette de combler le déficit public.",
-    "date": "2026-11-30T10:06:04+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -333,45 +345,51 @@
   ],
   "nicolas-dupont-aignan": [
    {
-    "id": "av9MxNagvy8",
-    "titre": "Pour cette élection, je suis le représentant des 55% de Français qui avaient voté « non » en 2005.",
-    "date": "2026-12-01T06:00:13+00:00",
+    "id": "6K4cTE8JOD0",
+    "titre": "Je ne participerai jamais à ce dîner de cons, avec les responsables du chaos actuel.",
+    "date": "2026-12-02T06:00:04+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    },
    {
-    "id": "Mh0CZJYn9AM",
-    "titre": "VICTOIRE !",
-    "date": "2026-11-30T19:15:46+00:00",
+    "id": "uad1Dz4EHww",
+    "titre": "Robert Ménard condamné pour avoir refusé de marier un ressortissant algérien sous OQTF.",
+    "date": "2026-12-01T18:58:07+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    },
    {
-    "id": "JdywussTe7A",
-    "titre": "Emmanuel Macron a bafoué le Parlement en envoyant des soldats français en Ukraine !",
-    "date": "2026-11-29T17:00:30+00:00",
+    "id": "xf02ohvTTPc",
+    "titre": "\"La primaire c'est un dîner de cons !\" · TF1, 01/12/2026",
+    "date": "2026-12-01T09:32:17+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
    {
+    "id": "QkqtgbhdxXI",
+    "titre": "La révolte des jeunes est un point de départ | Nathalie Arthaud sur BFM TV",
+    "date": "2026-12-01T21:22:29+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
+    "id": "O9nDopgiPlM",
+    "titre": "Est-il possible d'augmenter les salaires ? #lecampdestravailleurs #nathaliearthaud #greve #cac40",
+    "date": "2026-12-01T14:00:16+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "Pd-L6uxkRNM",
     "titre": "La jeunesse rejette cette société #blocusdeslycées #mouvementlycéen #nathaliearthaud #greve #cac40",
     "date": "2026-11-30T14:00:19+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "2yeO-PJAu5c",
-    "titre": "\"Je suis pour le contrôle des travailleurs\" | Nathalie Arthaud sur BFM TV",
-    "date": "2026-11-28T20:51:13+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "mEKAE0isgEA",
-    "titre": "La vraie démocratie sera quand les travailleurs décideront dans les entreprises",
-    "date": "2026-11-28T20:11:16+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "73tKhBP2BkQ",
+    "titre": "Décès de Jean-Michel Trogneux : ce qui se passe vraiment à l’Élysée !",
+    "date": "2026-12-01T14:00:23+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "aRur1Q5Ikzw",
     "titre": "« On a les SMS ! » : la plus grosse divulgation de documents compromettants de l’Histoire !",
@@ -382,12 +400,6 @@
     "id": "57QRhhronUc",
     "titre": "L’Europe va pouvoir « bloquer à distance » votre voiture !",
     "date": "2026-11-30T09:19:13+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "m2mmLFOmU1s",
-    "titre": "Poutine vs Macron : ce que j’ai découvert est incroyable !",
-    "date": "2026-11-29T14:00:39+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]

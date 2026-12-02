@@ -12,6 +12,14 @@ pour la France
 Redresser la France demande un cap, un ordre et du courage.
 Ce projet est le mien :
 radical parce que l'heure l'exige, sérieux parce que je serai prêt le premier jour.
+Les simulateurs
+Faites le calcul
+Ce que le projet change pour votre salaire et pour votre entreprise, chiffres à l'appui.
+Salariés
+Calculer mon gain
+Employeurs
+Chiffrer mon économie
+Tous les simulateurs
 Le projet, thème par thème
 Synthèse
 Mesures
@@ -52,6 +60,9 @@ Immigration
 Le projet
 Retraites
 7 mesures
+Le projet
+L'enseignement supérieur
+11 mesures
 Le projet
 Justice
 À venir
@@ -94,10 +105,6 @@ Le projet ·
 Ecologie
 L'homme n'est pas l'ennemi de la nature, il en est le premier gardien. Pour une France qui s'adapte, qui entretient et qui produit, non une France qui renonce.
 À venir
-Les simulateurs
-Faites le calcul
-Ce que le projet change pour votre salaire et pour votre entreprise, chiffres à l'appui.
-Faire le calcul
 La FAQ
 Les questions difficiles
 question
@@ -105,8 +112,8 @@ sur le projet, et la réponse du candidat, une par une.
 Toutes les questions fréquentes
 Trouver une mesure
 Tapez trois lettres : énergie, éducation, sécurité…
-133
-133
+144
+144
 Pour le peuple et par le peuple
 Éducation
 Travail
@@ -119,6 +126,7 @@ Comptes publics
 L'IA
 Immigration
 Retraites
+L'enseignement supérieur
 Justice
 À venir
 Sécurité
@@ -168,7 +176,7 @@ Pour le peuple et par le peuple
 Abaisser le seuil du référendum d'initiative partagée
 Pour le peuple et par le peuple
 Les
-133
+144
 mesures
 Avec votre accord, nous mesurons l'audience du site avec Google Analytics, qui dépose des cookies. Sans accord, le site n'appelle pas Google.
 Aucune publicité, aucun profilage. Votre choix est gardé six mois et se change à tout moment depuis « Cookies », en pied de page.
