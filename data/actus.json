@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T13:49+00:00",
+ "maj": "2026-12-04T22:49+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -109,30 +109,42 @@
   ],
   "glucksmann": [
    {
+    "titre": "Meeting de La Villette : Raphaël Glucksmann joue déjà gros",
+    "source": "Libération",
+    "date": "2026-12-04T19:05:04+00:00",
+    "lien": "https://www.liberation.fr/idees-et-debats/editorial/meeting-de-la-villette-raphael-glucksmann-joue-deja-gros-20261204_DPMTBJP6CFBGHIFDN5BTG2MGTU/"
+   },
+   {
+    "titre": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+    "source": "Libération",
+    "date": "2026-12-04T18:24:03+00:00",
+    "lien": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/"
+   },
+   {
+    "titre": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
+    "source": "franceinfo",
+    "date": "2026-12-04T17:22:04+01:00",
+    "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Raphaël Glucksmann, candidat à la présidentielle : «Qu’est-ce qui, dans mon projet, n’est pas de gauche ?»",
+    "source": "Libération",
+    "date": "2026-12-04T13:59:07+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/raphael-glucksmann-candidat-a-la-presidentielle-nous-attaquerons-le-coeur-du-nouveau-capitalisme-20261204_CV5EP33RGRFGFCAZ3G4NJOFFFA/"
+   },
+   {
     "titre": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
     "source": "Libération",
     "date": "2026-12-03T10:09:39+00:00",
     "lien": "https://www.liberation.fr/politique/elections/nayant-pas-reussi-a-convaincre-karim-bouamrane-retire-sa-candidature-a-lelection-presidentielle-et-se-rallie-a-raphael-glucksmann-20261203_LZ2MQOFVEJGVFED375C7IJ4VCM/"
-   },
-   {
-    "titre": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
-    "source": "Le Figaro",
-    "date": "2026-12-03T09:44:11+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203"
    }
   ],
   "le-pen": [
    {
-    "titre": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
-    "source": "Le Monde",
-    "date": "2026-12-04T10:00:05+01:00",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html"
-   },
-   {
-    "titre": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
+    "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
     "source": "franceinfo",
-    "date": "2026-12-04T07:10:14+01:00",
-    "lien": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-04T18:05:11+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "Du procureur Christian de Rocquigny à l’avocat de Marine Le Pen, enquête sur le mystérieux cercle Clovis",
@@ -143,37 +155,13 @@
   ],
   "david-lisnard": [
    {
-    "titre": "\"J'ai adhéré tout de suite à ses idées\" : comment David Lisnard séduit des électeurs de droite qui ne se sentaient \"pas vraiment représentés\"",
-    "source": "franceinfo",
-    "date": "2026-12-04T11:59:37+01:00",
-    "lien": "https://www.franceinfo.fr/elections/j-ai-adhere-tout-de-suite-a-ses-idees-comment-david-lisnard-seduit-des-electeurs-de-droite-qui-ne-se-sentaient-pas-vraiment-representes_8313945.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : la candidature de David Lisnard sème le trouble dans la campagne d’Edouard Philippe",
-    "source": "Le Monde",
-    "date": "2026-12-04T11:00:01+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html"
+    "titre": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
+    "source": "Libération",
+    "date": "2026-12-04T16:37:17+00:00",
+    "lien": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/"
    }
   ],
   "melenchon": [
-   {
-    "titre": "ÉDITO. Le vote Jean-Luc Mélenchon va-t-il pourrir le réveillon de Noël ?",
-    "source": "franceinfo",
-    "date": "2026-12-04T13:14:50+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/edito-le-vote-melenchon-va-t-il-pourrir-le-reveillon-de-noel_8314350.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
-    "source": "Le Monde",
-    "date": "2026-12-04T10:00:05+01:00",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html"
-   },
-   {
-    "titre": "EDITO. Jean-Luc Mélenchon veut \"tout conflictualiser\" dans la société : jusqu'au repas de Noël ?",
-    "source": "franceinfo",
-    "date": "2026-12-04T07:30:49+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-jean-luc-melenchon-veut-tout-conflictualiser-dans-la-societe-jusqu-au-repas-de-noel_8290994.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
     "source": "Le Figaro",
@@ -185,6 +173,38 @@
     "source": "Le Figaro",
     "date": "2026-12-02T10:12:26+01:00",
     "lien": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202"
+   },
+   {
+    "titre": "Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche",
+    "source": "Le Figaro",
+    "date": "2026-12-01T18:35:41+01:00",
+    "lien": "https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201"
+   },
+   {
+    "titre": "Présidentielle 2027 : «Tonton flingueur» «pseudo-leader», «roi du cimetière»… Quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
+    "source": "Le Figaro",
+    "date": "2026-12-01T16:17:13+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201"
+   },
+   {
+    "titre": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
+    "source": "Le Figaro",
+    "date": "2026-12-01T10:40:19+01:00",
+    "lien": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130"
+   }
+  ],
+  "philippe": [
+   {
+    "titre": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+    "source": "franceinfo",
+    "date": "2026-12-04T20:24:52+01:00",
+    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "\"Franc-Jeu\". Avec Édouard Philippe",
+    "source": "franceinfo",
+    "date": "2026-12-04T16:49:11+01:00",
+    "lien": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "retailleau": [
@@ -193,14 +213,6 @@
     "source": "Libération",
     "date": "2026-12-03T10:09:49+00:00",
     "lien": "https://www.liberation.fr/politique/voter-philippe-face-a-le-pen-bruno-retailleau-attend-de-voir-20261203_5RQR2JZCQVCN7NUKM66LXQFHWM/"
-   }
-  ],
-  "fabien-roussel": [
-   {
-    "titre": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
-    "source": "franceinfo",
-    "date": "2026-12-04T07:35:22+01:00",
-    "lien": "https://www.franceinfo.fr/politique/fabien-roussel/a-suivre-loic-de-la-mornais-fabien-roussel-candidat-pcf-a-la-presidentielle-promet-d-etre-sur-la-ligne-de-depart-en-avril-2027_8313786.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "marine-tondelier": [
@@ -227,21 +239,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "tA1bEPL9MKs",
-    "titre": "Si on change les décisions politiques, on peut espérer retrouver un cercle vertueux !",
-    "date": "2026-12-04T13:00:30+00:00",
+    "id": "2_Ts_IQS4mU",
+    "titre": "Le grand débat de BFMTV sur l'intelligence artificielle en intégralité | Marine Le Pen",
+    "date": "2026-12-04T16:46:47+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "uQ2LUVIM00Y",
-    "titre": "Certains voudraient nous faire échapper au débat de fond : nous allons résister !",
-    "date": "2026-12-04T10:15:24+00:00",
+    "id": "WJ_sI4iopRI",
+    "titre": "TVA à 5,5 % sur l'énergie et 0 % sur les produits de première nécessité !",
+    "date": "2026-12-04T16:00:16+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "E_hTTWr-w_c",
-    "titre": "Pas même un numéro de téléphone pour les touristes victimes d'insécurité !",
-    "date": "2026-12-04T10:00:22+00:00",
+    "id": "Qh7u_HnpwzM",
+    "titre": "EN DIRECT | Grand débat BFMTV sur l'intelligence artificielle | Marine Le Pen",
+    "date": "2026-12-04T15:30:46+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -267,25 +279,31 @@
   ],
   "attal": [
    {
+    "id": "Vbu57wVHZBw",
+    "titre": "Marine Le Pen n'a pas les bases.",
+    "date": "2026-12-04T18:06:02+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
+    "id": "LPDkEZeVsFo",
+    "titre": "Gabriel Attal I Débat face aux étudiants d'HEC",
+    "date": "2026-12-04T17:59:41+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "qGaabFkthY8",
-    "titre": "EN DIRECT | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.",
-    "date": "2026-12-04T13:25:31+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "HuQ7vUhs-QA",
-    "titre": "Gabriel Attal au Grand Oral du Tourisme",
-    "date": "2026-12-04T10:36:49+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "xD4O-K_3dl8",
-    "titre": "Zéro dent, mais déjà un placement. 👶📈",
-    "date": "2026-12-03T18:05:40+00:00",
+    "titre": "Gabriel Attal | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.",
+    "date": "2026-12-04T15:32:25+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
   "retailleau": [
+   {
+    "id": "I1IIrk0l_iY",
+    "titre": "Bruno Retailleau veut en finir avec la bureaucratie - Débat BFM",
+    "date": "2026-12-04T16:12:29+00:00",
+    "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
+   },
    {
     "id": "p929gMZUDxg",
     "titre": "De Gaulle : l’exigence de l’ordre",
@@ -296,12 +314,6 @@
     "id": "20QBW8eRyzs",
     "titre": "Je propose d'organiser 3 débats d'ici décembre",
     "date": "2026-11-04T11:48:29+00:00",
-    "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
-   },
-   {
-    "id": "NaOr1be9_tI",
-    "titre": "Bruno Retailleau face aux étudiants d’HEC",
-    "date": "2026-10-28T15:10:20+00:00",
     "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
    }
   ],
@@ -387,6 +399,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "xRCh59c9buI",
+    "titre": "La mobilisation de la jeunesse a semé les graines de la révolte #nathaliearthaud #mouvementlycéen",
+    "date": "2026-12-04T14:00:37+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "w3y6H3-rXWk",
     "titre": "Combien de morts au travail ? #nathaliearthaud #lecampdestravailleurs #greve",
     "date": "2026-12-03T14:00:29+00:00",
@@ -397,18 +415,18 @@
     "titre": "L'extrême-droite, un danger pour tous les travailleurs | Éditorial de Nathalie Arthaud",
     "date": "2026-12-02T19:31:25+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "QkqtgbhdxXI",
-    "titre": "La révolte des jeunes est un point de départ | Nathalie Arthaud sur BFM TV",
-    "date": "2026-12-01T21:22:29+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "OF-DqpC7VVM",
+    "titre": "Coup de tonnerre : Poutine vient de « régler le cas Macron » !",
+    "date": "2026-12-04T19:10:54+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "6qriJyY3VhE",
-    "titre": "Ça change tout : un « événement impensable » vient de chambouler la présidentielle !",
+    "titre": "Élection présidentielle : « l’impensable » vient de se produire !",
     "date": "2026-12-04T08:43:47+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },
@@ -416,12 +434,6 @@
     "id": "ijVoW1a4R4s",
     "titre": "« Macron ne savait pas qu’il était enregistré ! » : son plan est révélé et c’est accablant !",
     "date": "2026-12-03T14:00:13+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "JZX3Q_Yygz0",
-    "titre": "Kyria arrêtée ! Florian Philippot à ses côtés",
-    "date": "2026-12-03T10:25:20+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
