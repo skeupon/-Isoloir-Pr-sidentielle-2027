@@ -308,12 +308,45 @@ Téléchargez le livret
 Vos avis
 Consultation en cours
 Consultation
+Marianne doit-elle d'abord vous simplifier la vie ou créer de nouveaux emplois publics
+Simplifier mes démarches administratives
+Garantir les emplois dans l'administration
+Les deux sans hiérarchie
+Votez
+Consultation
 Défense
 L'IA de défense doit-elle d'abord protéger contre les cyberattaques ou contre les menaces extérieures
 Protéger nos réseaux et services publics
 Renforcer la défense militaire
 Les deux équitablement
-Votez
+Voir les mesures
+Consultation
+Les démarches administratives doivent-elles être simplifiées par l'IA ou rester sous contrôle humain
+Simplifier au maximum avec l'IA
+Garder un contrôle humain prioritaire
+Combiner les deux progressivement
+Voir les mesures
+Consultation
+L'IA
+L'IA administrative doit-elle d'abord réduire les démarches ou garantir l'emploi public
+Réduire les démarches administratives
+Préserver l'emploi public
+Les deux en même temps
+Voir les mesures
+Consultation
+L'IA
+Les assistants IA doivent-ils d'abord simplifier les démarches administratives ou créer de nouveaux emplois
+Simplifier les démarches des Français
+Créer des emplois qualifiés en IA
+Les deux simultanément
+Voir les mesures
+Consultation
+Défense
+L'IA de défense doit-elle d'abord protéger contre les cyberattaques ou contre les menaces extérieures
+Protéger nos réseaux et services publics
+Renforcer la défense militaire
+Les deux équitablement
+Voir les mesures
 Consultation
 Les démarches administratives doivent-elles être simplifiées par l'IA ou rester sous contrôle humain
 Simplifier au maximum avec l'IA
@@ -335,24 +368,11 @@ Créer des emplois qualifiés en IA
 Les deux simultanément
 Voir les mesures
 Consultation
-Les démarches administratives doivent-elles être simplifiées par l'IA ou rester sous contrôle humain
-Simplifier au maximum avec l'IA
-Garder un contrôle humain prioritaire
-Combiner les deux progressivement
-Voir les mesures
-Consultation
-L'IA
-L'IA administrative doit-elle d'abord réduire les démarches ou garantir l'emploi public
-Réduire les démarches administratives
-Préserver l'emploi public
-Les deux en même temps
-Voir les mesures
-Consultation
-L'IA
-Les assistants IA doivent-ils d'abord simplifier les démarches administratives ou créer de nouveaux emplois
-Simplifier les démarches des Français
-Créer des emplois qualifiés en IA
-Les deux simultanément
+Défense
+L'IA de défense doit-elle d'abord protéger contre les cyberattaques ou contre les menaces extérieures
+Protéger nos réseaux et services publics
+Renforcer la défense militaire
+Les deux équitablement
 Voir les mesures
 Consultation
 Les démarches administratives doivent-elles être simplifiées par l'IA ou rester sous contrôle humain
