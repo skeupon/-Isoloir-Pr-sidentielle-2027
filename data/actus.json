@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T22:49+00:00",
+ "maj": "2026-12-05T12:43+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -109,43 +109,37 @@
   ],
   "glucksmann": [
    {
-    "titre": "Meeting de La Villette : Raphaël Glucksmann joue déjà gros",
-    "source": "Libération",
-    "date": "2026-12-04T19:05:04+00:00",
-    "lien": "https://www.liberation.fr/idees-et-debats/editorial/meeting-de-la-villette-raphael-glucksmann-joue-deja-gros-20261204_DPMTBJP6CFBGHIFDN5BTG2MGTU/"
+    "titre": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
+    "source": "Le Monde",
+    "date": "2026-12-05T12:02:49+01:00",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html"
    },
    {
-    "titre": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
-    "source": "Libération",
-    "date": "2026-12-04T18:24:03+00:00",
-    "lien": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/"
-   },
-   {
-    "titre": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
+    "titre": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
     "source": "franceinfo",
-    "date": "2026-12-04T17:22:04+01:00",
-    "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-05T10:01:20+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Raphaël Glucksmann, candidat à la présidentielle : «Qu’est-ce qui, dans mon projet, n’est pas de gauche ?»",
-    "source": "Libération",
-    "date": "2026-12-04T13:59:07+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/raphael-glucksmann-candidat-a-la-presidentielle-nous-attaquerons-le-coeur-du-nouveau-capitalisme-20261204_CV5EP33RGRFGFCAZ3G4NJOFFFA/"
+    "titre": "François Hollande \"sème un peu de confusion à gauche\" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann",
+    "source": "franceinfo",
+    "date": "2026-12-05T09:36:04+01:00",
+    "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
-    "source": "Libération",
-    "date": "2026-12-03T10:09:39+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/nayant-pas-reussi-a-convaincre-karim-bouamrane-retire-sa-candidature-a-lelection-presidentielle-et-se-rallie-a-raphael-glucksmann-20261203_LZ2MQOFVEJGVFED375C7IJ4VCM/"
+    "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+    "source": "franceinfo",
+    "date": "2026-12-05T07:00:53+01:00",
+    "lien": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+    "source": "Le Monde",
+    "date": "2026-12-05T06:00:32+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
    }
   ],
   "le-pen": [
-   {
-    "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
-    "source": "franceinfo",
-    "date": "2026-12-04T18:05:11+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Du procureur Christian de Rocquigny à l’avocat de Marine Le Pen, enquête sur le mystérieux cercle Clovis",
     "source": "Libération",
@@ -155,6 +149,12 @@
   ],
   "david-lisnard": [
    {
+    "titre": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-05T07:00:22+01:00",
+    "lien": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
     "source": "Libération",
     "date": "2026-12-04T16:37:17+00:00",
@@ -163,34 +163,34 @@
   ],
   "melenchon": [
    {
-    "titre": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
-    "source": "Le Figaro",
-    "date": "2026-12-02T17:46:40+01:00",
-    "lien": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202"
+    "titre": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
+    "source": "franceinfo",
+    "date": "2026-12-05T13:37:08+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "«Elle a mangé son chapeau» : Marine Tondelier enterre ses ambitions et offre une victoire symbolique à Jean-Luc Mélenchon",
-    "source": "Le Figaro",
-    "date": "2026-12-02T10:12:26+01:00",
-    "lien": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202"
+    "titre": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
+    "source": "Le Monde",
+    "date": "2026-12-05T12:02:49+01:00",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html"
    },
    {
-    "titre": "Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche",
-    "source": "Le Figaro",
-    "date": "2026-12-01T18:35:41+01:00",
-    "lien": "https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201"
+    "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+    "source": "franceinfo",
+    "date": "2026-12-05T07:00:53+01:00",
+    "lien": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Présidentielle 2027 : «Tonton flingueur» «pseudo-leader», «roi du cimetière»… Quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
-    "source": "Le Figaro",
-    "date": "2026-12-01T16:17:13+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201"
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+    "source": "Le Monde",
+    "date": "2026-12-05T06:00:32+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
    },
    {
-    "titre": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
-    "source": "Le Figaro",
-    "date": "2026-12-01T10:40:19+01:00",
-    "lien": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130"
+    "titre": "Après avoir topé, les Ecologistes attendent que Jean-Luc Mélenchon «se transforme en Mitterrand»",
+    "source": "Libération",
+    "date": "2026-12-05T06:00:00+00:00",
+    "lien": "https://www.liberation.fr/politique/apres-avoir-tope-les-ecologistes-attendent-que-jean-luc-melenchon-se-transforme-en-mitterrand-20261205_IFGO44WCVBBYTLY5IBBGK7HPEA/"
    }
   ],
   "philippe": [
@@ -199,20 +199,46 @@
     "source": "franceinfo",
     "date": "2026-12-04T20:24:52+01:00",
     "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "\"Franc-Jeu\". Avec Édouard Philippe",
-    "source": "franceinfo",
-    "date": "2026-12-04T16:49:11+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "retailleau": [
    {
-    "titre": "Voter Philippe face à Le Pen ? Bruno Retailleau attend de voir",
-    "source": "Libération",
-    "date": "2026-12-03T10:09:49+00:00",
-    "lien": "https://www.liberation.fr/politique/voter-philippe-face-a-le-pen-bruno-retailleau-attend-de-voir-20261203_5RQR2JZCQVCN7NUKM66LXQFHWM/"
+    "titre": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
+    "source": "franceinfo",
+    "date": "2026-12-05T10:32:39+01:00",
+    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
+    "source": "Le Monde",
+    "date": "2026-12-05T10:19:52+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html"
+   },
+   {
+    "titre": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-05T10:02:19+01:00",
+    "lien": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-05T09:12:53+01:00",
+    "lien": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-05T07:00:22+01:00",
+    "lien": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
+  ],
+  "fabien-roussel": [
+   {
+    "titre": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
+    "source": "Le Monde",
+    "date": "2026-12-05T12:02:49+01:00",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html"
    }
   ],
   "marine-tondelier": [
@@ -239,21 +265,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "2_Ts_IQS4mU",
-    "titre": "Le grand débat de BFMTV sur l'intelligence artificielle en intégralité | Marine Le Pen",
-    "date": "2026-12-04T16:46:47+00:00",
+    "id": "Wq3np-CugIU",
+    "titre": "Les pénuries d'eau, on se les crée !",
+    "date": "2026-12-05T10:00:20+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "WJ_sI4iopRI",
-    "titre": "TVA à 5,5 % sur l'énergie et 0 % sur les produits de première nécessité !",
-    "date": "2026-12-04T16:00:16+00:00",
+    "id": "qgDi1oIfFPY",
+    "titre": "L'apprentissage et l'alternance : limités à Bac+3 !",
+    "date": "2026-12-05T09:30:19+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "Qh7u_HnpwzM",
-    "titre": "EN DIRECT | Grand débat BFMTV sur l'intelligence artificielle | Marine Le Pen",
-    "date": "2026-12-04T15:30:46+00:00",
+    "id": "bhR9Of76NyQ",
+    "titre": "Un yacht n'est pas un outil de travail !",
+    "date": "2026-12-05T08:30:25+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -319,6 +345,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "IrSF1wPINX8",
+    "titre": "À Dauphine, on a répondu du tac au tac ⚡️",
+    "date": "2026-12-05T10:41:54+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "uNZEV6DXg6w",
     "titre": "« Les ambiguïtés préélectorales font toujours les grandes trahisons postélectorales. »",
     "date": "2026-12-04T13:13:44+00:00",
@@ -329,15 +361,15 @@
     "titre": "Il faudrait sept budgets de la Justice pour rembourser les intérêts de la dette. @david_lisnard",
     "date": "2026-12-04T12:06:41+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "y8Dn6wJf01o",
-    "titre": "« Ce ne sont pas des statistiques. Ce sont des Français 🇫🇷 »",
-    "date": "2026-12-04T11:10:51+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
+   {
+    "id": "e7HBVqq_L0o",
+    "titre": "Eric Zemmour : J’ai besoin de vous pour 3 raisons !",
+    "date": "2026-12-05T10:44:04+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
    {
     "id": "BsqTY7cZ9aM",
     "titre": "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier.",
@@ -348,12 +380,6 @@
     "id": "MKKLuVACoaw",
     "titre": "Éric Zemmour avec vous à Bordeaux : Mes 3 priorités pour sauver la France.",
     "date": "2026-12-02T15:01:05+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "EP7rR1NBSG0",
-    "titre": "David Lisnard veut « accueillir moins pour accueillir mieux ». Moi, je veux l’immigration négative.",
-    "date": "2026-11-30T19:47:18+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
