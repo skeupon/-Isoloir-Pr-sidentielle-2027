@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T22:29+00:00",
+ "maj": "2026-12-06T12:41+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,6 +93,14 @@
   }
  ],
  "flux": {
+  "attal": [
+   {
+    "titre": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
+    "source": "franceinfo",
+    "date": "2026-12-06T10:34:07+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
+  ],
   "karim-bouamrane": [
    {
     "titre": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
@@ -103,100 +111,112 @@
   ],
   "glucksmann": [
    {
-    "titre": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
-    "source": "franceinfo",
-    "date": "2026-12-05T10:01:20+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "François Hollande \"sème un peu de confusion à gauche\" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann",
-    "source": "franceinfo",
-    "date": "2026-12-05T09:36:04+01:00",
-    "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
-    "source": "franceinfo",
-    "date": "2026-12-05T07:00:53+01:00",
-    "lien": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+    "titre": "EN DIRECT, présidentielle 2027 : Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann",
     "source": "Le Monde",
-    "date": "2026-12-05T06:00:32+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
+    "date": "2026-12-06T11:15:08+01:00",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html"
+   },
+   {
+    "titre": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
+    "source": "franceinfo",
+    "date": "2026-12-06T06:58:26+01:00",
+    "lien": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "Meeting de La Villette : Raphaël Glucksmann joue déjà gros",
     "source": "Libération",
     "date": "2026-12-04T19:05:04+00:00",
     "lien": "https://www.liberation.fr/idees-et-debats/editorial/meeting-de-la-villette-raphael-glucksmann-joue-deja-gros-20261204_DPMTBJP6CFBGHIFDN5BTG2MGTU/"
+   },
+   {
+    "titre": "Présidentielle : pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+    "source": "Libération",
+    "date": "2026-12-04T18:24:03+00:00",
+    "lien": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/"
+   },
+   {
+    "titre": "Raphaël Glucksmann, candidat à la présidentielle : «Qu’est-ce qui, dans mon projet, n’est pas de gauche ?»",
+    "source": "Libération",
+    "date": "2026-12-04T13:59:07+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/raphael-glucksmann-candidat-a-la-presidentielle-nous-attaquerons-le-coeur-du-nouveau-capitalisme-20261204_CV5EP33RGRFGFCAZ3G4NJOFFFA/"
    }
   ],
   "le-pen": [
    {
-    "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+    "titre": "“Le bracelet électronique sera le symbole d’une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen” selon Andréa Kotarac, porte-parole du Rassemblement National",
     "source": "franceinfo",
-    "date": "2026-12-05T23:24:36+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-06T13:00:02+01:00",
+    "lien": "https://www.franceinfo.fr/elections/le-bracelet-electronique-sera-le-symbole-d-une-obsession-qui-vise-a-freiner-la-dynamique-de-victoire-de-marine-le-pen-selon-andrea-kotarac-porte-parole-du-rassemblement-national_8317041.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
+    "titre": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
+    "source": "Libération",
+    "date": "2026-12-06T10:41:05+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/"
+   },
+   {
+    "titre": "Campagne de Marine Le Pen, climat politique, rapprochement stratégique avec Giorgia Meloni... Le \"8h30 franceinfo\" d'Andréa Kotarac",
+    "source": "franceinfo",
+    "date": "2026-12-06T10:26:06+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/campagne-de-marine-le-pen-climat-politique-rapprochement-strategique-avec-giorgia-meloni-le-8h30-franceinfo-d-andrea-kotarac_8272823.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+    "source": "franceinfo",
+    "date": "2026-12-06T07:19:40+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
     "source": "Le Monde",
-    "date": "2026-12-05T19:16:45+01:00",
-    "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html"
-   },
-   {
-    "titre": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
-    "source": "franceinfo",
-    "date": "2026-12-05T17:36:18+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-12-05T15:40:24+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-05T23:41:52+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html"
    }
   ],
   "david-lisnard": [
    {
-    "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+    "titre": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Kasbarian et du député néo-calédonien Nicolas Metzdorf",
+    "source": "Libération",
+    "date": "2026-12-06T11:42:45+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/"
+   },
+   {
+    "titre": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
     "source": "franceinfo",
-    "date": "2026-12-05T23:24:36+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-06T10:34:07+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+    "source": "franceinfo",
+    "date": "2026-12-06T08:30:35+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+    "source": "Le Monde",
+    "date": "2026-12-05T23:41:52+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html"
    },
    {
     "titre": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
     "source": "Libération",
     "date": "2026-12-05T18:09:28+00:00",
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
-   },
-   {
-    "titre": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
-    "source": "franceinfo",
-    "date": "2026-12-05T17:36:18+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
-    "source": "franceinfo",
-    "date": "2026-12-05T15:39:20+01:00",
-    "lien": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
-    "source": "Libération",
-    "date": "2026-12-04T16:37:17+00:00",
-    "lien": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/"
    }
   ],
   "melenchon": [
    {
-    "titre": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
+    "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+    "source": "franceinfo",
+    "date": "2026-12-06T08:30:35+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
     "source": "Le Monde",
-    "date": "2026-12-05T19:16:45+01:00",
-    "lien": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html"
+    "date": "2026-12-05T23:41:52+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html"
    },
    {
     "titre": "Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale » afin d’accèder au second tour de l’élection présidentielle",
@@ -215,44 +235,22 @@
     "source": "Libération",
     "date": "2026-12-05T18:09:28+00:00",
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
-   },
+   }
+  ],
+  "philippe": [
    {
-    "titre": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+    "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
     "source": "franceinfo",
-    "date": "2026-12-05T17:36:18+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-06T08:30:35+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "retailleau": [
-   {
-    "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-    "source": "franceinfo",
-    "date": "2026-12-05T14:48:53+01:00",
-    "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
-    "source": "franceinfo",
-    "date": "2026-12-05T10:32:39+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
     "source": "Le Monde",
     "date": "2026-12-05T10:19:52+01:00",
     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html"
-   },
-   {
-    "titre": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
-    "source": "franceinfo",
-    "date": "2026-12-05T10:02:19+01:00",
-    "lien": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Bruno Retailleau saisit le Conseil constitutionnel au sujet des dates de la présidentielle, dont le second tour est fixé au lendemain du 1er-Mai",
-    "source": "franceinfo",
-    "date": "2026-12-05T09:12:53+01:00",
-    "lien": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "marine-tondelier": [
@@ -279,41 +277,41 @@
  "videos": {
   "le-pen": [
    {
-    "id": "VURb3fGa3V8",
-    "titre": "Marine Le Pen : l'interview exclusive sur LCI depuis Rome en intégralité",
-    "date": "2026-12-05T20:45:52+00:00",
+    "id": "usKciX582n8",
+    "titre": "Vous avez l'air de crever de froid ?",
+    "date": "2026-12-06T12:30:26+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "HxX8kbwdwtg",
-    "titre": "La pression d'élever seule des enfants, je dois être la seule sur ce plateau à pouvoir en parler.",
-    "date": "2026-12-05T20:30:03+00:00",
+    "id": "jVCiSikpJS4",
+    "titre": "Il faut arrêter de prendre les gens pour des jambons !",
+    "date": "2026-12-06T10:30:13+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "UQXaQ-Ox_eE",
-    "titre": "🔴 EN DIRECT | Marine Le Pen à Rome avec Darius Rochebin (LCI)",
-    "date": "2026-12-05T19:34:49+00:00",
+    "id": "mdbIFFBCLm0",
+    "titre": "Les taxes sur les billets d'avion : des taxes idéologiques !",
+    "date": "2026-12-06T10:00:24+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
+    "id": "BjGAkw72OdE",
+    "titre": "En Espagne, les phalangistes et leurs défilés de nazis sont de retour !",
+    "date": "2026-12-06T10:42:31+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
+    "id": "_ttgQNi08fM",
+    "titre": "Regardez ce que veulent faire les super miléistes, Le Pen et Lisnard",
+    "date": "2026-12-06T06:53:52+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "sopWiBLzxsM",
     "titre": "Courage, bataille, victoire !",
     "date": "2026-12-05T19:15:04+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "kJW81kZwi3g",
-    "titre": "Le droit de vote à 16 ans est la meilleure solution à apporter face à l'abandon de la jeunesse.",
-    "date": "2026-12-05T18:43:40+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "ZCqgIuwBQ_w",
-    "titre": "La victoire est à notre portée !",
-    "date": "2026-12-05T18:10:16+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -359,6 +357,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "j4FnXjWGQcY",
+    "titre": "Gorafi ou bureaucratie ?",
+    "date": "2026-12-06T11:38:59+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "RN_-lNG3jHc",
     "titre": "« Le vrai danger de l'IA n'est pas dans l'Homme augmenté, mais dans l'Homme diminué »",
     "date": "2026-12-05T14:27:44+00:00",
@@ -369,31 +373,25 @@
     "titre": "À Dauphine, on a répondu du tac au tac ⚡️",
     "date": "2026-12-05T10:41:54+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "uNZEV6DXg6w",
-    "titre": "« Les ambiguïtés préélectorales font toujours les grandes trahisons postélectorales. »",
-    "date": "2026-12-04T13:13:44+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
    {
-    "id": "S1td38GwcWQ",
-    "titre": "Je ne céderai jamais face à l’extrême gauche !",
-    "date": "2026-12-05T18:55:44+00:00",
+    "id": "KZYxqoTTltU",
+    "titre": "Merci pour votre chaleureux accueil à Versailles !",
+    "date": "2026-12-06T12:32:59+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "_T3krOQ_gl0",
+    "titre": "L’extrême gauche veut empêcher le débat !",
+    "date": "2026-12-06T12:15:32+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    },
    {
     "id": "e7HBVqq_L0o",
     "titre": "Eric Zemmour : J’ai besoin de vous pour 3 raisons !",
     "date": "2026-12-05T10:44:04+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "BsqTY7cZ9aM",
-    "titre": "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier.",
-    "date": "2026-12-03T13:42:39+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
