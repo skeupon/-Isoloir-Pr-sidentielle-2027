@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T01:29+00:00",
+ "maj": "2026-12-09T17:26+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,26 +93,32 @@
   }
  ],
  "flux": {
-  "karim-bouamrane": [
+  "attal": [
    {
-    "titre": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
-    "source": "Le Figaro",
-    "date": "2026-12-03T09:44:11+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203"
+    "titre": "Il est impossible de gagner la présidentielle \"si on ne cherche pas à construire une coalition beaucoup plus large\", assure Gabriel Attal",
+    "source": "franceinfo",
+    "date": "2026-12-09T10:06:08+01:00",
+    "lien": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Budget, retraites, crise des lycéens, présidentielle... Le \"8h30 franceinfo\" de Gabriel Attal",
+    "source": "franceinfo",
+    "date": "2026-12-09T09:35:35+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "\"Les députés de mon groupe ne censureront pas\" le gouvernement, assure Gabriel Attal",
+    "source": "franceinfo",
+    "date": "2026-12-09T08:47:09+01:00",
+    "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-de-mon-groupe-ne-censureront-pas-le-gouvernement-assure-gabriel-attal_8321247.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "glucksmann": [
    {
-    "titre": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
-    "source": "franceinfo",
-    "date": "2026-12-08T20:10:48+01:00",
-    "lien": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Raphaël Glucksmann : on a analysé trois moments marquants de son discours à La Villette",
+    "titre": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
     "source": "Le Monde",
-    "date": "2026-12-08T15:58:35+01:00",
-    "lien": "https://www.lemonde.fr/politique/video/2026/12/08/raphael-glucksmann-on-a-analyse-trois-moments-marquants-de-son-discours-a-la-villette_6819498_823448.html"
+    "date": "2026-12-09T05:45:06+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-la-motion-de-censure-divise-les-deputes-ps-et-cree-des-tensions-avec-raphael-glucksmann_6819726_823448.html"
    },
    {
     "titre": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
@@ -135,28 +141,10 @@
   ],
   "le-pen": [
    {
-    "titre": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
-    "source": "franceinfo",
-    "date": "2026-12-09T00:07:19+01:00",
-    "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen modère son ton à l’endroit de l’Algérie et appelle à la « normalisation » des relations",
-    "source": "Le Monde",
-    "date": "2026-12-08T17:00:05+01:00",
-    "lien": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html"
-   },
-   {
-    "titre": "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?",
-    "source": "franceinfo",
-    "date": "2026-12-08T13:05:09+01:00",
-    "lien": "https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal",
-    "source": "franceinfo",
-    "date": "2026-12-08T09:10:29+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités, le gouvernement maintient son amendement",
+    "source": "Libération",
+    "date": "2026-12-09T08:35:00+00:00",
+    "lien": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/"
    },
    {
     "titre": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
@@ -167,48 +155,24 @@
   ],
   "david-lisnard": [
    {
-    "titre": "\"L'heure de vérité\". Avec David Lisnard",
+    "titre": "David Lisnard retire une aide de la ville de Cannes à un festival de cinéma LGBT+",
     "source": "franceinfo",
-    "date": "2026-12-08T16:13:53+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/l-heure-de-verite-avec-david-lisnard_8315673.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-09T12:33:29+01:00",
+    "lien": "https://www.franceinfo.fr/culture/cinema/david-lisnard-retire-une-aide-de-la-ville-de-cannes-a-un-festival-de-cinema-lgbt_8321487.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Présidentielle 2027 : selon un sondage Odoxa, David Lisnard l'emporterait au second tour face à Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-12-08T12:38:11+01:00",
-    "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-un-sondage-odoxa-donne-david-lisnard-vainqueur-au-second-tour-face-a-marine-le-pen-le-premier-depuis-mars-a-donner-le-rn-potentiellement-perdant_8319396.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "«Désordre» et «destruction» : François Bayrou attaque le programme de David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-06T15:47:21+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/desordre-et-destruction-francois-bayrou-attaque-le-programme-de-david-lisnard-20261206_H2N2K5CXHVFG5BMRK6UH6XTNJU/"
-   },
-   {
-    "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement, David Lisnard et Bruno Retailleau réclament la démission du député LFI Raphaël Arnault",
-    "source": "Libération",
-    "date": "2026-12-06T14:37:55+00:00",
-    "lien": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
-   },
-   {
-    "titre": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Guillaume Kasbarian et du député néo-calédonien Nicolas Metzdorf",
-    "source": "Libération",
-    "date": "2026-12-06T11:42:45+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/"
+    "titre": "David Lisnard, un libéral sur la ligne de départ de la présidentielle",
+    "source": "Le Monde",
+    "date": "2026-12-09T05:00:07+01:00",
+    "lien": "https://www.lemonde.fr/podcasts/article/2026/12/09/david-lisnard-un-liberal-sur-la-ligne-de-depart-de-la-presidentielle_6819718_5463015.html"
    }
   ],
   "melenchon": [
    {
-    "titre": "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?",
-    "source": "franceinfo",
-    "date": "2026-12-08T13:05:09+01:00",
-    "lien": "https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
-    "source": "franceinfo",
-    "date": "2026-12-08T08:22:17+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
+    "source": "Le Monde",
+    "date": "2026-12-09T06:30:17+01:00",
+    "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html"
    },
    {
     "titre": "En réponse aux critiques de Jean-Luc Mélenchon, BFMTV ne va plus inviter d’insoumis ces prochains jours",
@@ -221,26 +185,20 @@
     "source": "Le Figaro",
     "date": "2026-12-06T18:25:58+01:00",
     "lien": "https://www.lefigaro.fr/elections/presidentielles/certains-ont-du-mal-a-prononcer-mon-nom-raille-raphael-glucksmann-lors-de-son-premier-meeting-a-paris-visant-jean-luc-melenchon-20261206"
-   },
-   {
-    "titre": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
-    "source": "Libération",
-    "date": "2026-12-05T18:09:28+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/"
    }
   ],
   "retailleau": [
+   {
+    "titre": "Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président",
+    "source": "Le Monde",
+    "date": "2026-12-09T13:27:07+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html"
+   },
    {
     "titre": "Des recours et des procès : le double jeu de Bruno Retailleau vis-à-vis du Conseil constitutionnel",
     "source": "Libération",
     "date": "2026-12-07T10:38:22+00:00",
     "lien": "https://www.liberation.fr/politique/des-recours-et-des-proces-le-double-jeu-de-bruno-retailleau-vis-a-vis-du-conseil-constitutionnel-20261207_HRGGBW2O6VGBNHWOXVMNUDSPLI/"
-   },
-   {
-    "titre": "Mort de Quentin Deranque : le porte-parole du gouvernement, David Lisnard et Bruno Retailleau réclament la démission du député LFI Raphaël Arnault",
-    "source": "Libération",
-    "date": "2026-12-06T14:37:55+00:00",
-    "lien": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
    }
   ],
   "fabien-roussel": [
@@ -250,18 +208,16 @@
     "date": "2026-12-06T18:11:57+00:00",
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-roussel-maintient-sa-candidature-et-attaque-le-rn-qui-vote-comme-le-medef-20261206_ZSSWU3IFSFBPNJ7ZCVITYJGO2M/"
    }
-  ],
-  "marine-tondelier": [
-   {
-    "titre": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
-    "source": "Le Figaro",
-    "date": "2026-12-02T17:46:40+01:00",
-    "lien": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202"
-   }
   ]
  },
  "videos": {
   "le-pen": [
+   {
+    "id": "4YS2LAahuNQ",
+    "titre": "Je ne vois pas comment éviter que l'État joue les arbitres sur les prix !",
+    "date": "2026-12-09T16:15:34+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
    {
     "id": "XDWQgERvkKE",
     "titre": "Une association qui fait de la politique, ça s'appelle un parti politique !",
@@ -273,15 +229,15 @@
     "titre": "Des formations qui ne mènent à aucun emploi : c'est un mensonge !",
     "date": "2026-12-08T19:00:10+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "hjJ7wsHfdfU",
-    "titre": "La commande publique doit aller aux producteurs locaux !",
-    "date": "2026-12-08T15:30:12+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "Bl8cvGoHOgE",
+    "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
+    "date": "2026-12-09T07:19:22+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "WlG_valGL0A",
     "titre": "Meeting de Jean-Luc Mélenchon au Robert",
@@ -293,31 +249,25 @@
     "titre": "CNews : ce scandale public doit cesser !",
     "date": "2026-12-07T16:38:18+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "638zFN6AWb0",
-    "titre": "100 % de la presse économique appartient à 3 personnes",
-    "date": "2026-12-07T15:18:22+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
    {
-    "id": "Vbu57wVHZBw",
-    "titre": "Marine Le Pen n'a pas les bases.",
-    "date": "2026-12-04T18:06:02+00:00",
+    "id": "lyKfBej8j4E",
+    "titre": "Gabriel Attal est l'invité de France Info",
+    "date": "2026-12-09T17:17:52+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "LPDkEZeVsFo",
-    "titre": "Gabriel Attal I Débat face aux étudiants d'HEC",
-    "date": "2026-12-04T17:59:41+00:00",
+    "id": "tR5NQ60IPQE",
+    "titre": "Je défendrai toujours une laïcité qui protège chacun.",
+    "date": "2026-12-09T09:42:43+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "qGaabFkthY8",
-    "titre": "Gabriel Attal | Je débats sur l'IA face à Le Pen, Glucksmann, Philippe et Retailleau.",
-    "date": "2026-12-04T15:32:25+00:00",
+    "id": "Us7wCMMqvP4",
+    "titre": "Gabriel Attal sur France Info | Changer un modèle qui sacrifie l’avenir au présent",
+    "date": "2026-12-09T08:57:27+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -343,6 +293,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "w7QAyoJXRug",
+    "titre": "« C'est un vrai sujet, c'est un sujet grave »",
+    "date": "2026-12-09T09:32:53+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "WFeqrZX2I9g",
     "titre": "\"La France prélève 40% des droits de succession européens\" @david_lisnard",
     "date": "2026-12-08T17:00:39+00:00",
@@ -352,12 +308,6 @@
     "id": "MlozeG9skzQ",
     "titre": "« Fermer Fessenheim ? \"Non pas une erreur, mais une faute fondamentale.\"",
     "date": "2026-12-08T10:05:55+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "vFVWVl2cvAc",
-    "titre": "David Lisnard explique pourquoi il veut réduire la masse salariale de l’État jusqu'à 20 %",
-    "date": "2026-12-08T08:24:57+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -369,15 +319,15 @@
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    },
    {
-    "id": "TqQgjrN0bYQ",
-    "titre": "J’ai été journaliste 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression.",
-    "date": "2026-12-07T15:16:44+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
     "id": "pWnSVuHdxpo",
     "titre": "Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central",
     "date": "2026-12-07T10:40:04+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "KZYxqoTTltU",
+    "titre": "Merci pour votre chaleureux accueil à Versailles !",
+    "date": "2026-12-06T12:32:59+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -443,6 +393,12 @@
   ],
   "florian-philippot": [
    {
+    "id": "qdTuFo1JjjM",
+    "titre": "Black-out géant et confinement : ce qui arrive en France est fou !",
+    "date": "2026-12-09T14:00:10+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "iUqVdBgpoxA",
     "titre": "Lisnard, Le Pen, Mélenchon : la vérité éclate ! Un événement change tout !",
     "date": "2026-12-08T14:00:08+00:00",
@@ -452,12 +408,6 @@
     "id": "Vk7RbsmfhpE",
     "titre": "« Ursula se débarrasse de 4 enfants ! » : Tucker Carlson balance un énorme dossier en direct !",
     "date": "2026-12-07T14:00:21+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "1pRqhzFxauk",
-    "titre": "Les marins français en lutte contre l’UE ! Défense du pavillon français !",
-    "date": "2026-12-07T07:41:02+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
