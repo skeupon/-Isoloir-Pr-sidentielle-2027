@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:59+00:00",
+ "maj": "2026-12-11T20:14+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -109,86 +109,100 @@
   ],
   "le-pen": [
    {
-    "titre": "Budget : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen",
-    "source": "Le Figaro",
-    "date": "2026-12-10T18:11:25+01:00",
-    "lien": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-durcit-encore-la-copie-et-refuse-de-ceder-a-marine-le-pen-20261210"
-   },
-   {
-    "titre": "Procès du RN en cassation : le parquet général préconise de ne pas transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel",
+    "titre": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
     "source": "franceinfo",
-    "date": "2026-12-10T11:42:22+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-11T17:23:31+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités, le gouvernement maintient son amendement",
-    "source": "Libération",
-    "date": "2026-12-09T08:35:00+00:00",
-    "lien": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/"
+    "titre": "Affaire des assistants parlementaires européens du Front national : quelles suites pour Marine Le Pen maintenant que le calendrier judiciaire est précisé ?",
+    "source": "Le Monde",
+    "date": "2026-12-11T16:30:01+01:00",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/11/affaire-des-assistants-parlementaires-europeens-du-front-national-quelles-suites-pour-marine-le-pen-maintenant-que-le-calendrier-judiciaire-est-precise_6820718_3224.html"
+   },
+   {
+    "titre": "ÉDITO. Marine Le Pen : le dilemme judiciaire",
+    "source": "franceinfo",
+    "date": "2026-12-11T13:31:36+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-le-dilemme-judiciaire_8325210.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+    "source": "Le Figaro",
+    "date": "2026-12-11T11:42:46+01:00",
+    "lien": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211"
+   },
+   {
+    "titre": "Présidentielle 2027 : confrontée aux sondages flatteurs pour David Lisnard, Marine Le Pen affecte le calme et ses proches sortent l’artillerie lourde",
+    "source": "Le Monde",
+    "date": "2026-12-11T11:04:06+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html"
    }
   ],
   "david-lisnard": [
    {
-    "titre": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
-    "source": "franceinfo",
-    "date": "2026-12-10T18:00:02+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+    "source": "Le Figaro",
+    "date": "2026-12-11T20:01:08+01:00",
+    "lien": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211"
    },
    {
-    "titre": "L'ours en peluche qui roule pour David Lisnard",
-    "source": "franceinfo",
-    "date": "2026-12-10T11:51:19+01:00",
-    "lien": "https://www.franceinfo.fr/politique/david-lisnard/l-ours-en-peluche-qui-roule-pour-david-lisnard_8323398.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
+    "titre": "David Lisnard, l’ami des patrons qui se la joue proche du peuple",
     "source": "Libération",
-    "date": "2026-12-10T11:45:13+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/"
+    "date": "2026-12-11T18:28:40+00:00",
+    "lien": "https://www.liberation.fr/idees-et-debats/editorial/david-lisnard-lami-des-patrons-qui-se-la-joue-proche-du-peuple-20261211_ZQWSYGE7W5GUHMD44VXZKU76WI/"
    },
    {
-    "titre": "Suspicion de bots, vidéos IA et stratégie agressive : comment la «bulle David Lisnard» a gonflé en deux mois",
+    "titre": "Présidentielle 2027 : confrontée aux sondages flatteurs pour David Lisnard, Marine Le Pen affecte le calme et ses proches sortent l’artillerie lourde",
+    "source": "Le Monde",
+    "date": "2026-12-11T11:04:06+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html"
+   },
+   {
+    "titre": "«L’Heure de vérité» : David Lisnard cartonne à la télé dans l’indifférence feinte de ses rivaux de droite",
     "source": "Libération",
-    "date": "2026-12-10T09:43:46+00:00",
-    "lien": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/"
+    "date": "2026-12-11T10:47:53+00:00",
+    "lien": "https://www.liberation.fr/politique/david-lisnard-cartonne-a-la-tele-dans-lindifference-feinte-de-ses-rivaux-de-droite-20261211_3UBMHTXO25CKDFMUDP3B4VSKGI/"
    },
    {
-    "titre": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
-    "source": "franceinfo",
-    "date": "2026-12-10T09:43:34+01:00",
-    "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
+    "source": "Libération",
+    "date": "2026-12-11T06:57:19+00:00",
+    "lien": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/"
    }
   ],
   "melenchon": [
    {
-    "titre": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
-    "source": "Le Monde",
-    "date": "2026-12-10T18:35:22+01:00",
-    "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html"
-   },
-   {
-    "titre": "Les Ecologistes sidérés devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+    "titre": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
     "source": "Libération",
     "date": "2026-12-10T18:12:07+00:00",
     "lien": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/"
    },
    {
-    "titre": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
-    "source": "franceinfo",
-    "date": "2026-12-10T17:02:43+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
+    "source": "Libération",
+    "date": "2026-12-09T20:07:48+00:00",
+    "lien": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/"
    },
    {
-    "titre": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
+    "titre": "«Certains ont du mal à prononcer mon nom», raille Raphaël Glucksmann lors de son premier meeting à Paris, visant Jean-Luc Mélenchon",
+    "source": "Le Figaro",
+    "date": "2026-12-06T18:25:58+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/certains-ont-du-mal-a-prononcer-mon-nom-raille-raphael-glucksmann-lors-de-son-premier-meeting-a-paris-visant-jean-luc-melenchon-20261206"
+   }
+  ],
+  "philippe": [
+   {
+    "titre": "Édouard Philippe voit-il filer sa campagne ?",
     "source": "franceinfo",
-    "date": "2026-12-10T16:40:35+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-11T19:00:02+01:00",
+    "lien": "https://www.franceinfo.fr/elections/edouard-philippe-voit-il-filer-sa-campagne_8325681.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
+    "titre": "Édouard Philippe, le syndrome Juppé ou un destin à la Chirac ? \"On/Off\", épisode 13",
     "source": "franceinfo",
-    "date": "2026-12-10T16:04:34+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-11T16:58:00+01:00",
+    "lien": "https://www.franceinfo.fr/elections/edouard-philippe-le-syndrome-juppe-ou-chirac-on-off-episode-13_8324883.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "retailleau": [
@@ -203,29 +217,35 @@
  "videos": {
   "le-pen": [
    {
-    "id": "S20_JYtID90",
-    "titre": "Une ultra minorité idéologique",
-    "date": "2026-12-10T13:30:25+00:00",
+    "id": "ZsffAalwl6o",
+    "titre": "Une mère protectrice",
+    "date": "2026-12-11T20:00:32+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "Ae_IKDHvMHA",
-    "titre": "Je suis une française comme tous les autres.",
-    "date": "2026-12-10T13:26:49+00:00",
+    "id": "yjG88xBdfrU",
+    "titre": "Marine et les étrangers qui travaillent",
+    "date": "2026-12-11T14:00:33+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "o27lyyUvfbE",
-    "titre": "La responsabilité du dernier vendeur",
-    "date": "2026-12-10T12:30:17+00:00",
+    "id": "Y3fpWcjrMYk",
+    "titre": "Le débat en famille, c'est sacré",
+    "date": "2026-12-11T08:00:07+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
+    "id": "T-POg4_wJ6g",
+    "titre": "David Lisnard, c'est Javier Milei en personne ! Écoutez ce qu'il dit !",
+    "date": "2026-12-11T08:34:31+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "Bl8cvGoHOgE",
     "titre": "Conférence de Jean-Luc Mélenchon sur le moment politique",
-    "date": "2026-12-09T07:19:22+00:00",
+    "date": "2026-12-10T20:13:44+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
@@ -233,15 +253,15 @@
     "titre": "Meeting de Jean-Luc Mélenchon au Robert",
     "date": "2026-12-08T15:28:01+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "gydXeEkCF4A",
-    "titre": "CNews : ce scandale public doit cesser !",
-    "date": "2026-12-07T16:38:18+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
+   {
+    "id": "OKb8YhPtgCA",
+    "titre": "🫶️️️️️️ sur vous ça vous, ça fait pas de mal d’aimer la France.",
+    "date": "2026-12-11T09:27:03+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
    {
     "id": "eA5TXPJlf7M",
     "titre": "Podcast Aktionnaire",
@@ -252,12 +272,6 @@
     "id": "lyKfBej8j4E",
     "titre": "Gabriel Attal est l'invité de France Info",
     "date": "2026-12-09T17:17:52+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "tR5NQ60IPQE",
-    "titre": "Je défendrai toujours une laïcité qui protège chacun.",
-    "date": "2026-12-09T09:42:43+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -283,25 +297,31 @@
   ],
   "david-lisnard": [
    {
-    "id": "imF70srQbJ0",
-    "titre": "Gorafi ou bureaucratie ?",
-    "date": "2026-12-10T14:08:01+00:00",
+    "id": "pRliULeCo9Q",
+    "titre": "« Dans un pays prospère, libre, il faut de la liberté, il faut de la sécurité »",
+    "date": "2026-12-11T19:13:40+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "byalRuQ20ts",
-    "titre": "« Le Patron de la France » @david_lisnard",
-    "date": "2026-12-10T10:45:07+00:00",
+    "id": "ofxO43Dnpkg",
+    "titre": "« Il est temps que l’Algérie, le régime, respecte la France aussi dans sa dignité »",
+    "date": "2026-12-11T17:13:31+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "CdrLnwj0tPM",
-    "titre": "« je suis libéral, et les policiers ont des armes à feu »",
-    "date": "2026-12-10T08:16:47+00:00",
+    "id": "XRhzGLY8IXE",
+    "titre": "« L'enjeu, c'est de permettre aux gamins des quartiers les plus difficiles »",
+    "date": "2026-12-11T15:02:02+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
+   {
+    "id": "Hygi8Z7RgrQ",
+    "titre": "🥨 Rendez-vous ce samedi 12 décembre m, à 15h, à Colmar,",
+    "date": "2026-12-10T19:05:12+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
    {
     "id": "vMyJd0B4_Z0",
     "titre": "Je réponds à cet étudiant de Sciences Po ! 😅",
@@ -312,12 +332,6 @@
     "id": "TqQgjrN0bYQ",
     "titre": "J’ai été journaliste 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression.",
     "date": "2026-12-07T15:16:44+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "pWnSVuHdxpo",
-    "titre": "Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central",
-    "date": "2026-12-07T10:40:04+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -343,6 +357,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "TFIyWG0nNTo",
+    "titre": "La prison numérique – L’euro numérique menace nos libertés !",
+    "date": "2026-12-11T17:31:17+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "IWWxHld0NII",
     "titre": "🗳️ SOMMES-NOUS ENCORE EN DÉMOCRATIE❓",
     "date": "2026-12-10T17:42:33+00:00",
@@ -353,15 +373,15 @@
     "titre": "Les malades et les retraités n’iront pas casser les vitrines…",
     "date": "2026-12-09T20:06:01+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "kHX-hv6gqrg",
-    "titre": "32ème recours au 49.3 sous la Macronie.",
-    "date": "2026-12-08T20:17:10+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "tkezFXHfaso",
+    "titre": "Défendre des idées de lutte #nathaliearthaud #lecampdestravailleurs",
+    "date": "2026-12-11T14:00:12+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "b58cl816ILw",
     "titre": "Le Pen : une préférence... patronale | Éditorial de Nathalie Arthaud",
@@ -373,31 +393,25 @@
     "titre": "La guerre est produite par le capitalisme #nathaliearthaud #lecampdestravailleurs",
     "date": "2026-12-06T14:00:10+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "mxTlFCCQC44",
-    "titre": "Les travailleurs chinois ont les mêmes intérêts que nous #nathaliearthaud #lecampdestravailleurs",
-    "date": "2026-12-05T14:00:15+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "ObCGRn3x4o8",
+    "titre": "« Je ne pensais pas vivre ça un jour ! » : débat hallucinant sur CNews !",
+    "date": "2026-12-11T13:59:34+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
+    "id": "KjuA3CAy53U",
+    "titre": "Coup de tonnerre : Poutine vient de fracasser Macron en plein direct !",
+    "date": "2026-12-10T19:07:45+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "H1HJ8BZ_65E",
     "titre": "Florian Philippot 2027 : projet pour LA PROTECTION DE L’ENFANCE !",
     "date": "2026-12-10T16:30:26+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "Y-dlWATju88",
-    "titre": "Annulation de l’élection présidentielle : le Conseil d’État vient de cracher le morceau !",
-    "date": "2026-12-10T08:46:41+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "qdTuFo1JjjM",
-    "titre": "Black-out géant et confinement : ce qui arrive en France est fou !",
-    "date": "2026-12-09T14:00:10+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]

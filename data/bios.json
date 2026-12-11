@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:59+00:00",
+ "maj": "2026-12-11T20:14+00:00",
  "source": "Wikidata (données sous licence CC0)",
  "fiches": {
   "nathalie-arthaud": {
@@ -574,6 +574,11 @@
     {
      "poste": "conseiller général des Alpes-Maritimes",
      "debut": 2008,
+     "fin": null
+    },
+    {
+     "poste": "président",
+     "debut": null,
      "fin": null
     }
    ],
