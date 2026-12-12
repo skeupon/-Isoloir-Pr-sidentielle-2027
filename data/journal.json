@@ -496,10 +496,18 @@
    "candidat": "retailleau",
    "url": "https://www.avecretailleau.fr/projet/theme/retraites",
    "resume": null
+  },
+  {
+   "date": "2026-12-12T19:00+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+   "resume": null
   }
  ],
  "empreintes": {
-  "https://www.avecretailleau.fr/projet/theme/retraites": "e3863a08a9a495ff007f4b4fb211b52e1e4f5c3c872a2df44f0ee03c992b1b15",
+  "https://www.avecretailleau.fr/projet/theme/retraites": "b02c6d2b2f01cac5538229a7fe0158a3be1d71734e2538d4456bf76b0b3d2a83",
   "https://www.avecretailleau.fr/projet/theme/logement": "fbbba9b391e662d661d2c061aa354cae446d9bcc228e4887a95e8ebfcf8b10f8",
   "https://www.avecretailleau.fr/projet/theme/electricite": "1e9f65f3f38d65b73c21de8774018be81a85acbceb5cb3f7fe585b04dc508803",
   "https://www.avecretailleau.fr/projet/theme/l-ia": "9bc5f63d5a04318858de668807ef4ea28e2f5d560adc23af5138c01cfff7ab38",
