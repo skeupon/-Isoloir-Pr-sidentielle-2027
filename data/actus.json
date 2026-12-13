@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T19:00+00:00",
+ "maj": "2026-12-13T18:34+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,6 +93,14 @@
   }
  ],
  "flux": {
+  "attal": [
+   {
+    "titre": "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
+    "source": "franceinfo",
+    "date": "2026-12-13T07:02:42+01:00",
+    "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
+  ],
   "glucksmann": [
    {
     "titre": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
@@ -103,6 +111,18 @@
   ],
   "le-pen": [
    {
+    "titre": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
+    "source": "franceinfo",
+    "date": "2026-12-12T23:51:39+01:00",
+    "lien": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
+    "source": "Libération",
+    "date": "2026-12-12T20:07:02+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/"
+   },
+   {
     "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
     "source": "Le Figaro",
     "date": "2026-12-11T11:42:46+01:00",
@@ -111,123 +131,129 @@
   ],
   "david-lisnard": [
    {
-    "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
-    "source": "Le Monde",
-    "date": "2026-12-12T19:02:56+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html"
-   },
-   {
-    "titre": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli,  coordinateur du projet présidentiel de David Lisnard",
+    "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
     "source": "franceinfo",
-    "date": "2026-12-12T12:16:18+01:00",
-    "lien": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-13T18:56:14+01:00",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Présidentielle 2027 : la rupture libérale floue et démagogique de David Lisnard",
-    "source": "Le Monde",
-    "date": "2026-12-12T11:30:00+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html"
-   },
-   {
-    "titre": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+    "titre": "REPORTAGE. \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
     "source": "franceinfo",
-    "date": "2026-12-12T09:49:17+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-13T18:55:29+01:00",
+    "lien": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Sur le plateau de Millevaches, à la recherche des «camps d’entraînement terroristes» fantasmés par David Lisnard",
+    "titre": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre les Ecologistes et LFI... retrouvez les dernières informations de la campagne",
+    "source": "Le Monde",
+    "date": "2026-12-13T18:33:55+01:00",
+    "lien": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html"
+   },
+   {
+    "titre": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
     "source": "Libération",
-    "date": "2026-12-12T09:09:00+00:00",
-    "lien": "https://www.liberation.fr/societe/sur-le-plateau-de-millevaches-a-la-recherche-des-camps-dentrainement-terroristes-fantasmes-par-david-lisnard-20261212_3LUNI6IFZZCIVG3OCSXC3AOEJM/"
+    "date": "2026-12-13T18:26:56+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/"
+   },
+   {
+    "titre": "VIDEO. A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
+    "source": "franceinfo",
+    "date": "2026-12-13T16:55:56+01:00",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "melenchon": [
    {
-    "titre": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
+    "titre": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon",
     "source": "franceinfo",
-    "date": "2026-12-12T19:24:50+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-13T19:07:55+01:00",
+    "lien": "https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
-    "source": "franceinfo",
-    "date": "2026-12-12T17:41:57+01:00",
-    "lien": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
+    "source": "Le Monde",
+    "date": "2026-12-13T19:06:57+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
    },
    {
-    "titre": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+    "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
     "source": "franceinfo",
-    "date": "2026-12-12T08:19:08+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-13T18:56:14+01:00",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+    "titre": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
     "source": "Libération",
-    "date": "2026-12-10T18:12:07+00:00",
-    "lien": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/"
-   }
-  ],
-  "philippe": [
+    "date": "2026-12-13T18:26:56+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/"
+   },
    {
-    "titre": "Édouard Philippe voit-il filer sa campagne ?",
-    "source": "franceinfo",
-    "date": "2026-12-11T19:00:02+01:00",
-    "lien": "https://www.franceinfo.fr/elections/edouard-philippe-voit-il-filer-sa-campagne_8325681.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du PS et misent sur Jean-Luc Mélenchon",
+    "source": "Le Monde",
+    "date": "2026-12-13T15:04:58+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html"
    }
   ],
   "natacha-polony": [
    {
     "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
     "source": "Le Figaro",
-    "date": "2026-12-12T19:15:23+01:00",
+    "date": "2026-12-13T07:39:11+01:00",
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    },
    {
-    "titre": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-    "source": "franceinfo",
-    "date": "2026-12-12T17:28:59+00:00",
-    "lien": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+    "source": "Libération",
+    "date": "2026-12-12T20:22:16+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/"
+   }
+  ],
+  "marine-tondelier": [
+   {
+    "titre": "Vidéo - Présidentielle 2027 : l’annonce par Marine Tondelier du retrait de sa candidature",
+    "source": "Le Monde",
+    "date": "2026-12-13T12:15:20+01:00",
+    "lien": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "Gwr4bKbU0Jg",
-    "titre": "Mayotte : l'urgence, c'est l'insécurité, l'immigration, l'eau et les déchets | Marine Le Pen",
-    "date": "2026-12-12T17:31:42+00:00",
+    "id": "KhhZB_bCrbQ",
+    "titre": "Mayotte est la France ! | Marine Le Pen en meeting à Bouéni",
+    "date": "2026-12-13T16:28:08+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "mWntp1_vW38",
-    "titre": "Merci de votre accueil à Mayotte !",
-    "date": "2026-12-12T12:26:44+00:00",
+    "id": "VSM3adjW4dU",
+    "titre": "Marine Le Pen : le problème numéro un des services publics à Mayotte, c'est l'immigration",
+    "date": "2026-12-13T10:09:14+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "RQB8nvbMjQs",
-    "titre": "Une femme de conviction",
-    "date": "2026-12-12T09:00:04+00:00",
+    "id": "T79RecXTXGo",
+    "titre": "Rendre le pouvoir au peuple",
+    "date": "2026-12-13T09:00:24+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
-    "id": "dkDlj6IPoqg",
-    "titre": "Je souhaite bonne chance à Macron pour sa tournée d'excuses aux Outre-mer.",
-    "date": "2026-12-12T08:38:46+00:00",
+    "id": "gkmGaqpo1Wk",
+    "titre": "Nous allons modifier la représentativité patronale.",
+    "date": "2026-12-13T15:54:32+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "qElkTczcPJ0",
-    "titre": "Je souhaite bonne chance à Macron pour sa tournée d'excuses aux territoires dits d’Outre-mer",
-    "date": "2026-12-12T07:21:08+00:00",
+    "id": "XrcK6HQc_j4",
+    "titre": "Le narcotrafic est le premier problème de sécurité en Martinique.",
+    "date": "2026-12-13T12:30:26+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "T-POg4_wJ6g",
-    "titre": "David Lisnard, c'est Javier Milei en personne ! Écoutez ce qu'il dit !",
-    "date": "2026-12-11T08:34:31+00:00",
+    "id": "GM4wOffhdOo",
+    "titre": "Jean-Luc Mélenchon au JT de Martinique La 1ère",
+    "date": "2026-12-13T07:06:10+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -273,41 +299,41 @@
   ],
   "david-lisnard": [
    {
-    "id": "4rL_kD4NglY",
-    "titre": "« Les grands perdants, c'est les plus modestes. »",
-    "date": "2026-12-12T17:08:50+00:00",
+    "id": "q-xGVHW5mRM",
+    "titre": "🔴 EN DIRECT | Meeting de David Lisnard à Lyon",
+    "date": "2026-12-13T16:48:42+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "LpIWAKjDZwM",
-    "titre": "« J'ai eu une fiche de paie (...) Je sais faire une caisse. »",
-    "date": "2026-12-12T14:37:38+00:00",
+    "id": "yR5fzvGmoYQ",
+    "titre": "À l’hôpital de Cannes, la bureaucratie a ralenti le changement informatique à dix-huit mois.",
+    "date": "2026-12-13T11:13:40+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "d2NcZO3pjhc",
-    "titre": "« Il ne faut pas devenir belligérant. »@david_lisnard dans L'Heure de vérité.",
-    "date": "2026-12-12T11:39:58+00:00",
+    "id": "kSu_3O9AeVY",
+    "titre": "« Je pense que la cause féministe est essentielle, parce qu'il y a encore des plafonds de verre. »",
+    "date": "2026-12-13T10:18:07+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
    {
+    "id": "sdFWllhe3jw",
+    "titre": "🎄Quel bonheur de partager avec vous la joie du marché de Noël de Riquewihr, au cœur de l’Alsace.",
+    "date": "2026-12-13T16:50:39+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "imuElUD1RiM",
+    "titre": "Éric Zemmour avec vous à Colmar : Il faut saigner les normes et les impôts.",
+    "date": "2026-12-13T08:39:08+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
     "id": "kGrMhRvXcwI",
     "titre": "🥨 Merci aux Alsaciens pour leur bel accueil aujourd’hui à Colmar.",
     "date": "2026-12-12T17:59:10+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "Hygi8Z7RgrQ",
-    "titre": "🥨 Rendez-vous ce samedi 12 décembre m, à 15h, à Colmar,",
-    "date": "2026-12-10T19:05:12+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "vMyJd0B4_Z0",
-    "titre": "Je réponds à cet étudiant de Sciences Po ! 😅",
-    "date": "2026-12-08T14:08:12+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -333,6 +359,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "jRsa7yGPCDQ",
+    "titre": "Euro numérique : évitons cette prison !",
+    "date": "2026-12-13T16:30:17+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "TFIyWG0nNTo",
     "titre": "La prison numérique – L’euro numérique menace nos libertés !",
     "date": "2026-12-11T17:31:17+00:00",
@@ -343,15 +375,15 @@
     "titre": "🗳️ SOMMES-NOUS ENCORE EN DÉMOCRATIE❓",
     "date": "2026-12-10T17:42:33+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "pN1mQVWsjog",
-    "titre": "Les malades et les retraités n’iront pas casser les vitrines…",
-    "date": "2026-12-09T20:06:01+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "NoC03cD-NDc",
+    "titre": "L'objectif de Lutte Ouvrière : implanter les idées communistes dans la classe ouvrière",
+    "date": "2026-12-13T14:00:35+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "Hn6hf6eCo9g",
     "titre": "Militer dans les entreprises #lecampdestravailleurs #nathaliearthaud",
@@ -363,15 +395,15 @@
     "titre": "Défendre des idées de lutte #nathaliearthaud #lecampdestravailleurs",
     "date": "2026-12-11T14:00:12+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "b58cl816ILw",
-    "titre": "Le Pen : une préférence... patronale | Éditorial de Nathalie Arthaud",
-    "date": "2026-12-07T19:17:07+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "lYXdMHPDBjQ",
+    "titre": "« Torpillé ! » : Trump et Poutine « s’occupent du cas Macron » !",
+    "date": "2026-12-13T14:00:01+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "0AncopF2Lqs",
     "titre": "« C’est la panique à Paris et Berlin ! » : la bombe explose en direct !",
@@ -382,12 +414,6 @@
     "id": "ODtuawEs-J4",
     "titre": "Euro numérique : l’annonce folle de Christine Lagarde !",
     "date": "2026-12-12T08:09:28+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "ObCGRn3x4o8",
-    "titre": "« Je ne pensais pas vivre ça un jour ! » : débat hallucinant sur CNews !",
-    "date": "2026-12-11T13:59:34+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
