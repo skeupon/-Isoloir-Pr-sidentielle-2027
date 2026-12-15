@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T20:06+00:00",
+ "maj": "2026-12-15T23:54+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,15 +93,19 @@
   }
  ],
  "flux": {
-  "attal": [
-   {
-    "titre": "EN DIRECT, présidentielle 2027 : Gabriel Attal prend acte que la primaire n’aura « pas lieu » et maintient sa candidature",
-    "source": "Le Monde",
-    "date": "2026-12-14T18:36:52+01:00",
-    "lien": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html"
-   }
-  ],
   "le-pen": [
+   {
+    "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+    "source": "Libération",
+    "date": "2026-12-15T19:48:19+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
+   },
+   {
+    "titre": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
+    "source": "Le Monde",
+    "date": "2026-12-15T18:12:45+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html"
+   },
    {
     "titre": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
     "source": "Libération",
@@ -117,43 +121,37 @@
   ],
   "david-lisnard": [
    {
-    "titre": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
-    "source": "franceinfo",
-    "date": "2026-12-14T19:58:15+01:00",
-    "lien": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+    "source": "Le Monde",
+    "date": "2026-12-15T17:53:41+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html"
    },
    {
-    "titre": "La file d'attente pour la signature du livre de David Lisnard",
-    "source": "franceinfo",
-    "date": "2026-12-14T16:16:13+01:00",
-    "lien": "https://www.franceinfo.fr/politique/david-lisnard/la-file-d-attente-pour-la-signature-du-livre-de-david-lisnard_8328978.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
+    "source": "Le Figaro",
+    "date": "2026-12-15T17:21:41+01:00",
+    "lien": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215"
    },
    {
-    "titre": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
-    "source": "franceinfo",
-    "date": "2026-12-14T15:28:50+01:00",
-    "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/david-lisnard-gagne-en-popularite-grace-aux-reseaux-sociaux_8328903.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
+    "source": "Le Monde",
+    "date": "2026-12-15T16:52:10+01:00",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html"
    },
    {
-    "titre": "David Lisnard ou la fin programmée de l’Ecole de la République",
+    "titre": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
+    "source": "Le Monde",
+    "date": "2026-12-15T14:53:17+01:00",
+    "lien": "https://www.lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html"
+   },
+   {
+    "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
     "source": "Libération",
-    "date": "2026-12-14T13:00:00+00:00",
-    "lien": "https://www.liberation.fr/idees-et-debats/tribunes/david-lisnard-ou-la-fin-programmee-de-lecole-de-la-republique-20261214_OAJKQL7TTBB6PM5IO4LOI3ERZA/"
-   },
-   {
-    "titre": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
-    "source": "franceinfo",
-    "date": "2026-12-14T12:38:34+01:00",
-    "lien": "https://www.franceinfo.fr/elections/david-lisnard-veut-reduire-la-depense-publique-de-200-mds-d-euros-an-gabirel-zucman-professeur-d-economie-a-l-ens_8328687.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-15T10:19:05+00:00",
+    "lien": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
    }
   ],
   "melenchon": [
-   {
-    "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
-    "source": "franceinfo",
-    "date": "2026-12-14T20:37:19+01:00",
-    "lien": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
     "source": "Libération",
@@ -161,22 +159,10 @@
     "lien": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
    },
    {
-    "titre": "ÉDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
-    "source": "franceinfo",
-    "date": "2026-12-14T13:58:08+01:00",
-    "lien": "https://www.franceinfo.fr/politique/melenchon/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8328783.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "Quand l’ancienne porte-parole de Ségolène Royal se pointe au meeting de Jean-Luc Mélenchon",
     "source": "Libération",
     "date": "2026-12-14T11:16:36+00:00",
     "lien": "https://www.liberation.fr/politique/quand-lancienne-porte-parole-de-segolene-royal-se-pointe-au-meeting-de-jean-luc-melenchon-20261214_RUPZP4L56BH2FMUNBRQTNV5MKQ/"
-   },
-   {
-    "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
-    "source": "Le Monde",
-    "date": "2026-12-13T19:06:56+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
    }
   ],
   "natacha-polony": [
@@ -193,12 +179,26 @@
     "lien": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/"
    }
   ],
+  "retailleau": [
+   {
+    "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
+    "source": "Libération",
+    "date": "2026-12-15T10:19:05+00:00",
+    "lien": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
+   }
+  ],
   "marine-tondelier": [
    {
-    "titre": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
-    "source": "franceinfo",
-    "date": "2026-12-14T20:37:19+01:00",
-    "lien": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
+    "source": "Libération",
+    "date": "2026-12-15T21:06:54+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/"
+   },
+   {
+    "titre": "Marine Tondelier cause toujours, ça n’intéresse pas LFI",
+    "source": "Libération",
+    "date": "2026-12-15T10:40:13+00:00",
+    "lien": "https://www.liberation.fr/politique/marine-tondelier-cause-toujours-ca-ninteresse-pas-lfi-20261215_3DOOWUOLQRFRBPYCNFLRLQNVAI/"
    },
    {
     "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
@@ -211,45 +211,51 @@
  "videos": {
   "le-pen": [
    {
-    "id": "W2SPE1Zeky8",
-    "titre": "Le lien est évident entre l'immigration clandestine massive et la montée des violences",
-    "date": "2026-12-14T18:45:27+00:00",
+    "id": "MQ1vQrrOu2g",
+    "titre": "Ça fait dix ans qu'on se bat pour Mayotte",
+    "date": "2026-12-15T23:30:16+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "gQL9wbSDUVU",
-    "titre": "Non à l'Ukraine dans l'UE",
-    "date": "2026-12-14T18:00:33+00:00",
+    "id": "4FDMdOEzZIE",
+    "titre": "Vie chère, logement, sécurité : Marine Le Pen en meeting à La Réunion",
+    "date": "2026-12-15T22:42:59+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "3LUeAuNhCwQ",
-    "titre": "À très vite Mayotte, et si les Français le veulent, comme présidente de la République ! 🇫🇷",
-    "date": "2026-12-14T17:14:11+00:00",
+    "id": "8mWSKxgAa_k",
+    "titre": "Il faut élever la voix à l'égard des Comores",
+    "date": "2026-12-15T21:30:10+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
-    "id": "PIihG-nsDvY",
-    "titre": "J'accuse M. Lisnard de vouloir saccager la Sécurité sociale.",
-    "date": "2026-12-14T17:02:52+00:00",
+    "id": "RkO9d-lLo-A",
+    "titre": "L'ultra-libéral M. Lisnard veut le marché partout !",
+    "date": "2026-12-15T16:32:17+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "XiuOX3sbl4w",
-    "titre": "C'est un événement historique !",
-    "date": "2026-12-14T15:53:37+00:00",
+    "id": "Sneh8kPza5Y",
+    "titre": "La liberté : une insoumission permanente",
+    "date": "2026-12-15T11:45:15+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "XdlqFzuKNSY",
-    "titre": "Vous êtiez plus de 3000 au meeting au Robert en Martinique !",
-    "date": "2026-12-14T11:59:56+00:00",
+    "id": "H5Bo2uBVkk8",
+    "titre": "La cannelle en Martinique, les retrouvailles avec des saveurs d'enfance ✨️",
+    "date": "2026-12-15T08:44:10+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
+   {
+    "id": "ASWaXFBvtq4",
+    "titre": "Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau",
+    "date": "2026-12-15T10:30:43+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
    {
     "id": "OKb8YhPtgCA",
     "titre": "🫶️️️️️️ sur vous ça vous, ça fait pas de mal d’aimer la France.",
@@ -261,15 +267,15 @@
     "titre": "Podcast Aktionnaire",
     "date": "2026-12-09T18:18:01+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "lyKfBej8j4E",
-    "titre": "Gabriel Attal est l'invité de France Info",
-    "date": "2026-12-09T17:17:52+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
   "retailleau": [
+   {
+    "id": "HLfRRTImHFw",
+    "titre": "Conférence de presse sur la protection de l'enfance",
+    "date": "2026-12-15T21:58:16+00:00",
+    "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
+   },
    {
     "id": "e3ytDdNExe4",
     "titre": "Bruno Retailleau face à Darius Rochebin sur LCI",
@@ -281,51 +287,45 @@
     "titre": "Bruno Retailleau veut en finir avec la bureaucratie - Débat BFM",
     "date": "2026-12-04T16:12:29+00:00",
     "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
-   },
-   {
-    "id": "p929gMZUDxg",
-    "titre": "De Gaulle : l’exigence de l’ordre",
-    "date": "2026-11-09T21:11:24+00:00",
-    "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
    }
   ],
   "david-lisnard": [
    {
-    "id": "ULRQjmDuzII",
-    "titre": "« Un plan national de lutte contre les violences sur les enfants »",
-    "date": "2026-12-14T19:33:54+00:00",
+    "id": "b9Z6GhC9-uo",
+    "titre": "Outre-mer : empêchés d’être proches de leurs voisins",
+    "date": "2026-12-15T19:54:45+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "YlZWJAeYzi4",
-    "titre": "\"Ma candidature est une candidature de rupture, de vérité et de liberté.\"",
-    "date": "2026-12-14T18:38:10+00:00",
+    "id": "EYta4Elmrho",
+    "titre": "6 millions de Français 100 médecin  traitant",
+    "date": "2026-12-15T19:53:54+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "66mYmCVctPI",
-    "titre": "Déserts médicaux : qui doit organiser les soins ?",
-    "date": "2026-12-14T16:33:53+00:00",
+    "id": "2PdbtUfjuHI",
+    "titre": "Quand l'État règle la facture des destructions, ce sont aujourd'hui les Français",
+    "date": "2026-12-15T16:00:19+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
    {
+    "id": "2AnDgd6Z2Po",
+    "titre": "⚽️ Jeune je jouais au football, ailier droit ou avant-centre.",
+    "date": "2026-12-15T19:11:27+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "4V--S9UtpGM",
+    "titre": "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+    "date": "2026-12-15T10:55:47+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
     "id": "AtseAu1Jc0o",
     "titre": "Je ne serai jamais un vassal qui attend son poste.",
     "date": "2026-12-14T15:55:13+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "Xh_Xkg8YJUM",
-    "titre": "À table ! 🍽️",
-    "date": "2026-12-13T19:50:37+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "sdFWllhe3jw",
-    "titre": "🎄Quel bonheur de partager avec vous la joie du marché de Noël de Riquewihr, au cœur de l’Alsace.",
-    "date": "2026-12-13T16:50:39+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -371,6 +371,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "j62cJwdDFns",
+    "titre": "L'avenir se jouera dans les luttes que nous mènerons #nathaliearthaud #lecampdestravailleurs #greve",
+    "date": "2026-12-15T14:00:24+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "Ob0FkKwFdkM",
     "titre": "Contre les porte-voix du grand patronat, le camp des travailleurs ! | Éditorial de Nathalie Arthaud",
     "date": "2026-12-14T19:53:08+00:00",
@@ -381,18 +387,18 @@
     "titre": "Nous continuons le combat #nathaliearthaud #lecampdestravailleurs",
     "date": "2026-12-14T14:00:07+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "NkLVJX_S6cU",
-    "titre": "\"Les étrangers ne sont pas ceux que l'on dit\" #nathaliearthaud #greve #lecampdestravailleurs",
-    "date": "2026-12-14T06:30:38+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "t6AHBMBg-ok",
+    "titre": "Lisnard, Le Pen, Mélenchon : tout vient de basculer !",
+    "date": "2026-12-15T14:00:04+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "AR8plmj-f2M",
-    "titre": "« Macron est en panique ! » : Poutine lui envoie un message très spécial !",
+    "titre": "« Macron était terrorisé ! » : Poutine lui envoie une lettre très spéciale !…",
     "date": "2026-12-14T14:00:18+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },
@@ -400,12 +406,6 @@
     "id": "lYXdMHPDBjQ",
     "titre": "« Torpillé ! » : Trump et Poutine « s’occupent du cas Macron » !",
     "date": "2026-12-13T14:00:01+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "0AncopF2Lqs",
-    "titre": "« C’est la panique à Paris et Berlin ! » : la bombe explose en direct !",
-    "date": "2026-12-12T13:01:10+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]

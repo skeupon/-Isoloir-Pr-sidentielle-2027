@@ -29,7 +29,7 @@ Pour le peuple et par le peuple
 12 mesures
 Le projet
 Éducation
-11 mesures
+10 mesures
 Le projet
 Travail
 6 mesures
@@ -59,6 +59,9 @@ Immigration
 13 mesures
 Le projet
 Retraites
+7 mesures
+Le projet
+Protéger nos enfants
 7 mesures
 Le projet
 L'enseignement supérieur
@@ -112,8 +115,8 @@ sur le projet, et la réponse du candidat, une par une.
 Toutes les questions fréquentes
 Trouver une mesure
 Tapez trois lettres : énergie, éducation, sécurité…
-144
-144
+150
+150
 Pour le peuple et par le peuple
 Éducation
 Travail
@@ -126,6 +129,7 @@ Comptes publics
 L'IA
 Immigration
 Retraites
+Protéger nos enfants
 L'enseignement supérieur
 Justice
 À venir
@@ -176,7 +180,7 @@ Pour le peuple et par le peuple
 Abaisser le seuil du référendum d'initiative partagée
 Pour le peuple et par le peuple
 Les
-144
+150
 mesures
 Avec votre accord, nous mesurons l'audience du site avec Google Analytics, qui dépose des cookies. Sans accord, le site n'appelle pas Google.
 Aucune publicité, aucun profilage. Votre choix est gardé six mois et se change à tout moment depuis « Cookies », en pied de page.

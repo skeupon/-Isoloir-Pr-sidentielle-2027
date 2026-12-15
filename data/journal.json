@@ -504,13 +504,45 @@
    "candidat": "retailleau",
    "url": "https://www.avecretailleau.fr/projet/theme/retraites",
    "resume": null
+  },
+  {
+   "date": "2026-12-15T23:54+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet",
+   "resume": null
+  },
+  {
+   "date": "2026-12-15T23:54+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+   "resume": null
+  },
+  {
+   "date": "2026-12-15T23:54+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet/theme/logement",
+   "resume": null
+  },
+  {
+   "date": "2026-12-15T23:54+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet/theme/l-ia",
+   "resume": null
   }
  ],
  "empreintes": {
-  "https://www.avecretailleau.fr/projet/theme/retraites": "b02c6d2b2f01cac5538229a7fe0158a3be1d71734e2538d4456bf76b0b3d2a83",
-  "https://www.avecretailleau.fr/projet/theme/logement": "fbbba9b391e662d661d2c061aa354cae446d9bcc228e4887a95e8ebfcf8b10f8",
+  "https://www.avecretailleau.fr/projet/theme/retraites": "6fae762b7281a4e2db9c0a7fa0599e1f9d26cc0396f6e03783ebd79e03a14be0",
+  "https://www.avecretailleau.fr/projet/theme/logement": "a4792b753b19b3e31e62e9dbb42a5e3b86c7ca6526d2c56634c88fa8a635b479",
   "https://www.avecretailleau.fr/projet/theme/electricite": "1e9f65f3f38d65b73c21de8774018be81a85acbceb5cb3f7fe585b04dc508803",
-  "https://www.avecretailleau.fr/projet/theme/l-ia": "9bc5f63d5a04318858de668807ef4ea28e2f5d560adc23af5138c01cfff7ab38",
-  "https://www.avecretailleau.fr/projet": "9f2b1e543ed883c2118c5192a850d28fbdaecb908072b77600f8d0367c84dbd3"
+  "https://www.avecretailleau.fr/projet/theme/l-ia": "7365b1cf994a5e4946ff2960a1421f33797992131521bbcb338d6956f382794f",
+  "https://www.avecretailleau.fr/projet": "ab1f646c1ea2e6db98fe9f84b9762208232726ebbc863c37f2002ae83449703c"
  }
 }

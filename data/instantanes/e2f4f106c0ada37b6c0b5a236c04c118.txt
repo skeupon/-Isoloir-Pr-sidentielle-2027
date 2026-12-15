@@ -51,49 +51,48 @@ L'IA
 Data centers souverains
 Construire nos data centers souverains
 Voir la mesure
-100
 Le projet
 L'IA
 IA en entreprise
 Équiper les entreprises françaises en intelligence artificielle
 Voir la mesure
-101
+100
 Le projet
 L'IA
 Statut des cadres
 Ouvrir un statut d'indépendant aux cadres les plus qualifiés
 Voir la mesure
-102
+101
 Le projet
 L'IA
 État simplifié
 Simplifier les démarches et réduire les tâches administratives grâce à l’IA
 Voir la mesure
-103
+102
 Le projet
 L'IA
 L'IA
 Créer Marianne, l'assistant administratif de chaque Français
 Voir la mesure
-104
+103
 Le projet
 L'IA
 Buy European First
 Acheter européen pour les besoins numériques essentiels de l’État
 Voir la mesure
-105
+104
 Le projet
 L'IA
 IA de défense
 Multiplier par cinq les moyens de l’IA de défense
 Voir la mesure
-106
+105
 Le projet
 L'IA
 Cybersécurité
 Protéger les services publics et les entreprises contre les cyberattaques
 Voir la mesure
-107
+106
 Le projet
 L'IA
 Guerre informationnelle
@@ -134,49 +133,48 @@ L'IA
 Data centers souverains
 Construire nos data centers souverains
 Voir la mesure
-100
 Le projet
 L'IA
 IA en entreprise
 Équiper les entreprises françaises en intelligence artificielle
 Voir la mesure
-101
+100
 Le projet
 L'IA
 Statut des cadres
 Ouvrir un statut d'indépendant aux cadres les plus qualifiés
 Voir la mesure
-102
+101
 Le projet
 L'IA
 État simplifié
 Simplifier les démarches et réduire les tâches administratives grâce à l’IA
 Voir la mesure
-103
+102
 Le projet
 L'IA
 L'IA
 Créer Marianne, l'assistant administratif de chaque Français
 Voir la mesure
-104
+103
 Le projet
 L'IA
 Buy European First
 Acheter européen pour les besoins numériques essentiels de l’État
 Voir la mesure
-105
+104
 Le projet
 L'IA
 IA de défense
 Multiplier par cinq les moyens de l’IA de défense
 Voir la mesure
-106
+105
 Le projet
 L'IA
 Cybersécurité
 Protéger les services publics et les entreprises contre les cyberattaques
 Voir la mesure
-107
+106
 Le projet
 L'IA
 Guerre informationnelle
@@ -217,49 +215,48 @@ L'IA
 Data centers souverains
 Construire nos data centers souverains
 Voir la mesure
-100
 Le projet
 L'IA
 IA en entreprise
 Équiper les entreprises françaises en intelligence artificielle
 Voir la mesure
-101
+100
 Le projet
 L'IA
 Statut des cadres
 Ouvrir un statut d'indépendant aux cadres les plus qualifiés
 Voir la mesure
-102
+101
 Le projet
 L'IA
 État simplifié
 Simplifier les démarches et réduire les tâches administratives grâce à l’IA
 Voir la mesure
-103
+102
 Le projet
 L'IA
 L'IA
 Créer Marianne, l'assistant administratif de chaque Français
 Voir la mesure
-104
+103
 Le projet
 L'IA
 Buy European First
 Acheter européen pour les besoins numériques essentiels de l’État
 Voir la mesure
-105
+104
 Le projet
 L'IA
 IA de défense
 Multiplier par cinq les moyens de l’IA de défense
 Voir la mesure
-106
+105
 Le projet
 L'IA
 Cybersécurité
 Protéger les services publics et les entreprises contre les cyberattaques
 Voir la mesure
-107
+106
 Le projet
 L'IA
 Guerre informationnelle
