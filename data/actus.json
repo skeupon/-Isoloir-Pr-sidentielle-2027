@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T23:54+00:00",
+ "maj": "2026-12-16T14:56+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,39 +93,83 @@
   }
  ],
  "flux": {
+  "attal": [
+   {
+    "titre": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
+    "source": "franceinfo",
+    "date": "2026-12-16T06:01:42+01:00",
+    "lien": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
+    "source": "Le Monde",
+    "date": "2026-12-16T05:00:08+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-edouard-philippe-et-gabriel-attal-lestes-par-leur-statut-d-heritiers-d-emmanuel-macron_6822128_823448.html"
+   }
+  ],
+  "olivier-becht": [
+   {
+    "titre": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
+    "source": "Le Monde",
+    "date": "2026-12-16T11:00:10+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html"
+   }
+  ],
+  "xavier-bertrand": [
+   {
+    "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
+    "source": "Libération",
+    "date": "2026-12-16T10:17:10+00:00",
+    "lien": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/"
+   }
+  ],
+  "glucksmann": [
+   {
+    "titre": "Comment Raphaël Glucksmann prépare déjà sa rentrée",
+    "source": "Libération",
+    "date": "2026-12-16T10:42:02+00:00",
+    "lien": "https://www.liberation.fr/politique/comment-raphael-glucksmann-prepare-deja-sa-rentree-20261216_C53MS7GT3VCPFB3BHYVD4ZUBAQ/"
+   },
+   {
+    "titre": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
+    "source": "Libération",
+    "date": "2026-12-16T05:52:00+00:00",
+    "lien": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/"
+   }
+  ],
   "le-pen": [
    {
-    "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+    "titre": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
     "source": "Libération",
-    "date": "2026-12-15T19:48:19+00:00",
+    "date": "2026-12-16T14:43:55+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/"
+   },
+   {
+    "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+    "source": "Libération",
+    "date": "2026-12-16T14:19:44+00:00",
     "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
    },
    {
-    "titre": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
-    "source": "Le Monde",
-    "date": "2026-12-15T18:12:45+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html"
+    "titre": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
+    "source": "franceinfo",
+    "date": "2026-12-16T14:00:02+01:00",
+    "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
-    "source": "Libération",
-    "date": "2026-12-12T20:07:02+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/"
+    "titre": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
+    "source": "franceinfo",
+    "date": "2026-12-16T11:42:23+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
-    "source": "Le Figaro",
-    "date": "2026-12-11T11:42:46+01:00",
-    "lien": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211"
+    "titre": "Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
+    "source": "franceinfo",
+    "date": "2026-12-16T10:49:55+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "david-lisnard": [
-   {
-    "titre": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
-    "source": "Le Monde",
-    "date": "2026-12-15T17:53:41+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html"
-   },
    {
     "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
     "source": "Le Figaro",
@@ -133,22 +177,28 @@
     "lien": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215"
    },
    {
-    "titre": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
-    "source": "Le Monde",
-    "date": "2026-12-15T16:52:10+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html"
-   },
-   {
-    "titre": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
-    "source": "Le Monde",
-    "date": "2026-12-15T14:53:17+01:00",
-    "lien": "https://www.lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html"
-   },
-   {
     "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
     "source": "Libération",
     "date": "2026-12-15T10:19:05+00:00",
     "lien": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
+   },
+   {
+    "titre": "David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
+    "source": "Libération",
+    "date": "2026-12-15T09:27:34+00:00",
+    "lien": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/"
+   },
+   {
+    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+    "source": "Le Figaro",
+    "date": "2026-12-15T06:00:00+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
+   },
+   {
+    "titre": "David Lisnard ou la fin programmée de l’Ecole de la République",
+    "source": "Libération",
+    "date": "2026-12-14T13:00:00+00:00",
+    "lien": "https://www.liberation.fr/idees-et-debats/tribunes/david-lisnard-ou-la-fin-programmee-de-lecole-de-la-republique-20261214_OAJKQL7TTBB6PM5IO4LOI3ERZA/"
    }
   ],
   "melenchon": [
@@ -189,6 +239,12 @@
   ],
   "marine-tondelier": [
    {
+    "titre": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
+    "source": "Le Monde",
+    "date": "2026-12-16T06:22:13+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html"
+   },
+   {
     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
     "source": "Libération",
     "date": "2026-12-15T21:06:54+00:00",
@@ -211,41 +267,41 @@
  "videos": {
   "le-pen": [
    {
-    "id": "MQ1vQrrOu2g",
-    "titre": "Ça fait dix ans qu'on se bat pour Mayotte",
-    "date": "2026-12-15T23:30:16+00:00",
+    "id": "5H3F6yuDjdE",
+    "titre": "Lisnard, la liberté du renard dans le poulailler",
+    "date": "2026-12-16T13:10:27+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "4FDMdOEzZIE",
-    "titre": "Vie chère, logement, sécurité : Marine Le Pen en meeting à La Réunion",
-    "date": "2026-12-15T22:42:59+00:00",
+    "id": "8pf3rN-K7dc",
+    "titre": "Toute norme qui n'est pas utile est toxique",
+    "date": "2026-12-16T12:30:35+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "8mWSKxgAa_k",
-    "titre": "Il faut élever la voix à l'égard des Comores",
-    "date": "2026-12-15T21:30:10+00:00",
+    "id": "3nKa41qIv40",
+    "titre": "Cette fois-ci, on va gagner",
+    "date": "2026-12-16T12:30:03+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
+    "id": "Cfbkil2Hf6Q",
+    "titre": "J’espère être un bon appui pour le peuple de Guadeloupe",
+    "date": "2026-12-16T09:20:42+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
+    "id": "Tnf0teRuD5U",
+    "titre": "Guadeloupe : merci pour l'accueil !",
+    "date": "2026-12-16T07:44:10+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "RkO9d-lLo-A",
     "titre": "L'ultra-libéral M. Lisnard veut le marché partout !",
     "date": "2026-12-15T16:32:17+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "Sneh8kPza5Y",
-    "titre": "La liberté : une insoumission permanente",
-    "date": "2026-12-15T11:45:15+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "H5Bo2uBVkk8",
-    "titre": "La cannelle en Martinique, les retrouvailles avec des saveurs d'enfance ✨️",
-    "date": "2026-12-15T08:44:10+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -291,21 +347,21 @@
   ],
   "david-lisnard": [
    {
+    "id": "wicA4aB9Jwo",
+    "titre": "« Plus de liberté pour les Français, et un système protecteur, notamment pour les plus modestes. »",
+    "date": "2026-12-16T13:07:11+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
+    "id": "catieS_Ugi8",
+    "titre": "« Ce qui est scandaleux, c'est qu'un jeune homme soit mort par la violence »",
+    "date": "2026-12-16T11:32:30+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "b9Z6GhC9-uo",
     "titre": "Outre-mer : empêchés d’être proches de leurs voisins",
     "date": "2026-12-15T19:54:45+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "EYta4Elmrho",
-    "titre": "6 millions de Français 100 médecin  traitant",
-    "date": "2026-12-15T19:53:54+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "2PdbtUfjuHI",
-    "titre": "Quand l'État règle la facture des destructions, ce sont aujourd'hui les Français",
-    "date": "2026-12-15T16:00:19+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -317,15 +373,15 @@
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    },
    {
-    "id": "4V--S9UtpGM",
-    "titre": "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
-    "date": "2026-12-15T10:55:47+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
     "id": "AtseAu1Jc0o",
     "titre": "Je ne serai jamais un vassal qui attend son poste.",
     "date": "2026-12-14T15:55:13+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
+   {
+    "id": "Xh_Xkg8YJUM",
+    "titre": "À table ! 🍽️",
+    "date": "2026-12-13T19:50:37+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -351,6 +407,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "3Z_G9IB0xjE",
+    "titre": "\"Osez penser par vous-mêmes !\" · Cnews · Objectif Élysée 2027, 15/12/2026",
+    "date": "2026-12-16T10:42:41+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "9Hjgim6ubnw",
     "titre": "Les concessionnaires autoroutiers menacent d’augmenter les péages.",
     "date": "2026-12-14T17:33:51+00:00",
@@ -361,15 +423,15 @@
     "titre": "Euro numérique : évitons cette prison !",
     "date": "2026-12-13T16:30:17+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "TFIyWG0nNTo",
-    "titre": "La prison numérique – L’euro numérique menace nos libertés !",
-    "date": "2026-12-11T17:31:17+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "T2e1OwOamfQ",
+    "titre": "Aux jeunes révoltés : prenez contact avec nous pour discuter ! #nathaliearthaud",
+    "date": "2026-12-16T14:00:30+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "j62cJwdDFns",
     "titre": "L'avenir se jouera dans les luttes que nous mènerons #nathaliearthaud #lecampdestravailleurs #greve",
@@ -381,15 +443,15 @@
     "titre": "Contre les porte-voix du grand patronat, le camp des travailleurs ! | Éditorial de Nathalie Arthaud",
     "date": "2026-12-14T19:53:08+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "TYIonyczgEs",
-    "titre": "Nous continuons le combat #nathaliearthaud #lecampdestravailleurs",
-    "date": "2026-12-14T14:00:07+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "-abM9PquhP4",
+    "titre": "« Humiliation générale ! » : Macron craque en plein G20 à Miami !",
+    "date": "2026-12-16T14:00:44+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "t6AHBMBg-ok",
     "titre": "Lisnard, Le Pen, Mélenchon : tout vient de basculer !",
@@ -400,12 +462,6 @@
     "id": "AR8plmj-f2M",
     "titre": "« Macron était terrorisé ! » : Poutine lui envoie une lettre très spéciale !…",
     "date": "2026-12-14T14:00:18+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "lYXdMHPDBjQ",
-    "titre": "« Torpillé ! » : Trump et Poutine « s’occupent du cas Macron » !",
-    "date": "2026-12-13T14:00:01+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
