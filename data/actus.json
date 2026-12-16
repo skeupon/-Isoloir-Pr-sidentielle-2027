@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T14:56+00:00",
+ "maj": "2026-12-16T22:48+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,20 +93,6 @@
   }
  ],
  "flux": {
-  "attal": [
-   {
-    "titre": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
-    "source": "franceinfo",
-    "date": "2026-12-16T06:01:42+01:00",
-    "lien": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
-    "source": "Le Monde",
-    "date": "2026-12-16T05:00:08+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-edouard-philippe-et-gabriel-attal-lestes-par-leur-statut-d-heritiers-d-emmanuel-macron_6822128_823448.html"
-   }
-  ],
   "olivier-becht": [
    {
     "titre": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
@@ -139,37 +125,43 @@
   ],
   "le-pen": [
    {
-    "titre": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
-    "source": "Libération",
-    "date": "2026-12-16T14:43:55+00:00",
-    "lien": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/"
+    "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+    "source": "franceinfo",
+    "date": "2026-12-16T22:56:28+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+    "source": "franceinfo",
+    "date": "2026-12-16T21:56:23+01:00",
+    "lien": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+    "source": "Le Monde",
+    "date": "2026-12-16T21:34:46+01:00",
+    "lien": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
+   },
+   {
+    "titre": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
+    "source": "franceinfo",
+    "date": "2026-12-16T20:58:38+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
     "source": "Libération",
     "date": "2026-12-16T14:19:44+00:00",
     "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
-   },
-   {
-    "titre": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-12-16T14:00:02+01:00",
-    "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
-    "source": "franceinfo",
-    "date": "2026-12-16T11:42:23+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
-    "source": "franceinfo",
-    "date": "2026-12-16T10:49:55+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
+    "source": "franceinfo",
+    "date": "2026-12-16T17:51:46+01:00",
+    "lien": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
     "source": "Le Figaro",
@@ -193,12 +185,6 @@
     "source": "Le Figaro",
     "date": "2026-12-15T06:00:00+01:00",
     "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
-   },
-   {
-    "titre": "David Lisnard ou la fin programmée de l’Ecole de la République",
-    "source": "Libération",
-    "date": "2026-12-14T13:00:00+00:00",
-    "lien": "https://www.liberation.fr/idees-et-debats/tribunes/david-lisnard-ou-la-fin-programmee-de-lecole-de-la-republique-20261214_OAJKQL7TTBB6PM5IO4LOI3ERZA/"
    }
   ],
   "melenchon": [
@@ -221,15 +207,15 @@
     "source": "Le Figaro",
     "date": "2026-12-13T07:39:11+01:00",
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
-   },
-   {
-    "titre": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
-    "source": "Libération",
-    "date": "2026-12-12T20:22:16+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/"
    }
   ],
   "retailleau": [
+   {
+    "titre": "Présence du RN à l'hommage à Ginette Kolinka : \"On ne fait pas de la politique sur le dos des morts\", fustige Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
+    "source": "franceinfo",
+    "date": "2026-12-16T20:20:35+01:00",
+    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/presence-du-rn-a-l-hommage-a-ginette-kolinka-on-ne-fait-pas-de-la-politique-sur-le-dos-des-morts-juge-pierre-henri-dumont-porte-parole-de-bruno-retailleau_8332488.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
     "source": "Libération",
@@ -238,12 +224,6 @@
    }
   ],
   "marine-tondelier": [
-   {
-    "titre": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
-    "source": "Le Monde",
-    "date": "2026-12-16T06:22:13+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html"
-   },
    {
     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
     "source": "Libération",
@@ -267,41 +247,41 @@
  "videos": {
   "le-pen": [
    {
-    "id": "5H3F6yuDjdE",
-    "titre": "Lisnard, la liberté du renard dans le poulailler",
-    "date": "2026-12-16T13:10:27+00:00",
+    "id": "YUyXs5QZpb0",
+    "titre": "Accueil aux drapeaux à Mayotte",
+    "date": "2026-12-16T22:17:38+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "8pf3rN-K7dc",
-    "titre": "Toute norme qui n'est pas utile est toxique",
-    "date": "2026-12-16T12:30:35+00:00",
+    "id": "7po0Q5M-oGk",
+    "titre": "La neutralité pour les associations subventionnées",
+    "date": "2026-12-16T20:00:09+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "3nKa41qIv40",
-    "titre": "Cette fois-ci, on va gagner",
-    "date": "2026-12-16T12:30:03+00:00",
+    "id": "SZJGuH9ES-M",
+    "titre": "Je suis prête à tous les sacrifices pour les Français | Marine Le Pen sur BFMTV",
+    "date": "2026-12-16T19:55:45+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
-    "id": "Cfbkil2Hf6Q",
-    "titre": "J’espère être un bon appui pour le peuple de Guadeloupe",
-    "date": "2026-12-16T09:20:42+00:00",
+    "id": "a9N2HHy1vBw",
+    "titre": "N’oublions jamais le message de Ginette Kolinka.",
+    "date": "2026-12-16T19:39:47+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "Tnf0teRuD5U",
-    "titre": "Guadeloupe : merci pour l'accueil !",
-    "date": "2026-12-16T07:44:10+00:00",
+    "id": "0dAzDkysT0s",
+    "titre": "Jean-Luc Mélenchon invité de RCI Guadeloupe",
+    "date": "2026-12-16T19:32:59+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    },
    {
-    "id": "RkO9d-lLo-A",
-    "titre": "L'ultra-libéral M. Lisnard veut le marché partout !",
-    "date": "2026-12-15T16:32:17+00:00",
+    "id": "8WxT6Ti2bdQ",
+    "titre": "N’oublions jamais le message de Ginette Kolinka",
+    "date": "2026-12-16T18:59:21+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -347,21 +327,21 @@
   ],
   "david-lisnard": [
    {
+    "id": "BGgsN6_ekmQ",
+    "titre": "\"Il faut dire stop.\"",
+    "date": "2026-12-16T21:09:47+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
+    "id": "i9od3t6Wu5g",
+    "titre": "« Cette France de la majorité silencieuse, cette France à laquelle j'appartiens. »",
+    "date": "2026-12-16T19:30:14+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "wicA4aB9Jwo",
     "titre": "« Plus de liberté pour les Français, et un système protecteur, notamment pour les plus modestes. »",
     "date": "2026-12-16T13:07:11+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "catieS_Ugi8",
-    "titre": "« Ce qui est scandaleux, c'est qu'un jeune homme soit mort par la violence »",
-    "date": "2026-12-16T11:32:30+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "b9Z6GhC9-uo",
-    "titre": "Outre-mer : empêchés d’être proches de leurs voisins",
-    "date": "2026-12-15T19:54:45+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -407,6 +387,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "TqZF8-P13EU",
+    "titre": "La police VEUT LUTTER contre le narcotrafic, mai le gouvernement ne lui en donne pas les moyens…",
+    "date": "2026-12-16T20:15:05+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "3Z_G9IB0xjE",
     "titre": "\"Osez penser par vous-mêmes !\" · Cnews · Objectif Élysée 2027, 15/12/2026",
     "date": "2026-12-16T10:42:41+00:00",
@@ -416,12 +402,6 @@
     "id": "9Hjgim6ubnw",
     "titre": "Les concessionnaires autoroutiers menacent d’augmenter les péages.",
     "date": "2026-12-14T17:33:51+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "jRsa7yGPCDQ",
-    "titre": "Euro numérique : évitons cette prison !",
-    "date": "2026-12-13T16:30:17+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
