@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T22:48+00:00",
+ "maj": "2026-12-17T10:38+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,14 +93,6 @@
   }
  ],
  "flux": {
-  "olivier-becht": [
-   {
-    "titre": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
-    "source": "Le Monde",
-    "date": "2026-12-16T11:00:10+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html"
-   }
-  ],
   "xavier-bertrand": [
    {
     "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
@@ -125,21 +117,27 @@
   ],
   "le-pen": [
    {
+    "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+    "source": "franceinfo",
+    "date": "2026-12-17T09:56:18+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-17T08:04:58+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
     "source": "franceinfo",
     "date": "2026-12-16T22:56:28+01:00",
     "lien": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
-    "source": "franceinfo",
-    "date": "2026-12-16T21:56:23+01:00",
-    "lien": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
     "source": "Le Monde",
-    "date": "2026-12-16T21:34:46+01:00",
+    "date": "2026-12-16T21:34:42+01:00",
     "lien": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
    },
    {
@@ -147,20 +145,14 @@
     "source": "franceinfo",
     "date": "2026-12-16T20:58:38+01:00",
     "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
-    "source": "Libération",
-    "date": "2026-12-16T14:19:44+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
    }
   ],
   "david-lisnard": [
    {
-    "titre": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
-    "source": "franceinfo",
-    "date": "2026-12-16T17:51:46+01:00",
-    "lien": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Ode à la Sécurité sociale, part de l’identité française que David Lisnard veut détruire",
+    "source": "Libération",
+    "date": "2026-12-17T05:12:00+00:00",
+    "lien": "https://www.liberation.fr/politique/ode-a-la-securite-sociale-part-de-lidentite-francaise-que-david-lisnard-veut-detruire-20261217_J4IYJK7INJETLFBDNL3XGBUYCA/"
    },
    {
     "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
@@ -189,16 +181,28 @@
   ],
   "melenchon": [
    {
+    "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+    "source": "franceinfo",
+    "date": "2026-12-17T09:56:18+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
+    "source": "franceinfo",
+    "date": "2026-12-17T09:54:08+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
+    "source": "Le Monde",
+    "date": "2026-12-17T09:34:05+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html"
+   },
+   {
     "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
     "source": "Libération",
     "date": "2026-12-14T16:30:05+00:00",
     "lien": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
-   },
-   {
-    "titre": "Quand l’ancienne porte-parole de Ségolène Royal se pointe au meeting de Jean-Luc Mélenchon",
-    "source": "Libération",
-    "date": "2026-12-14T11:16:36+00:00",
-    "lien": "https://www.liberation.fr/politique/quand-lancienne-porte-parole-de-segolene-royal-se-pointe-au-meeting-de-jean-luc-melenchon-20261214_RUPZP4L56BH2FMUNBRQTNV5MKQ/"
    }
   ],
   "natacha-polony": [
@@ -210,12 +214,6 @@
    }
   ],
   "retailleau": [
-   {
-    "titre": "Présence du RN à l'hommage à Ginette Kolinka : \"On ne fait pas de la politique sur le dos des morts\", fustige Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
-    "source": "franceinfo",
-    "date": "2026-12-16T20:20:35+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/presence-du-rn-a-l-hommage-a-ginette-kolinka-on-ne-fait-pas-de-la-politique-sur-le-dos-des-morts-juge-pierre-henri-dumont-porte-parole-de-bruno-retailleau_8332488.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
     "source": "Libération",
@@ -247,41 +245,41 @@
  "videos": {
   "le-pen": [
    {
-    "id": "YUyXs5QZpb0",
-    "titre": "Accueil aux drapeaux à Mayotte",
-    "date": "2026-12-16T22:17:38+00:00",
+    "id": "WM2IRTDjeNc",
+    "titre": "L'Élysée pas une jouissance",
+    "date": "2026-12-17T09:00:04+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "7po0Q5M-oGk",
-    "titre": "La neutralité pour les associations subventionnées",
-    "date": "2026-12-16T20:00:09+00:00",
+    "id": "cxnRTZtzbxc",
+    "titre": "Il faut juste changer le conducteur",
+    "date": "2026-12-17T07:20:09+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "SZJGuH9ES-M",
-    "titre": "Je suis prête à tous les sacrifices pour les Français | Marine Le Pen sur BFMTV",
-    "date": "2026-12-16T19:55:45+00:00",
+    "id": "h9TjKeLyKSs",
+    "titre": "Tout changer ici",
+    "date": "2026-12-17T06:23:30+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
    {
+    "id": "g1UU6IXtjoU",
+    "titre": "Eau en Guadeloupe : nous mettrons en œuvre un projet d'intérêt national !",
+    "date": "2026-12-17T08:31:38+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
+    "id": "EQWLfaRb_QA",
+    "titre": "Jean-Luc Mélenchon au JT de Guadeloupe La 1ère",
+    "date": "2026-12-17T07:14:10+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "a9N2HHy1vBw",
     "titre": "N’oublions jamais le message de Ginette Kolinka.",
     "date": "2026-12-16T19:39:47+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "0dAzDkysT0s",
-    "titre": "Jean-Luc Mélenchon invité de RCI Guadeloupe",
-    "date": "2026-12-16T19:32:59+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "8WxT6Ti2bdQ",
-    "titre": "N’oublions jamais le message de Ginette Kolinka",
-    "date": "2026-12-16T18:59:21+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -387,6 +385,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "f4tm9dn27TA",
+    "titre": "« L’État au service du peuple » : voilà l’idée politique qui a guidé tous les grands hommes.",
+    "date": "2026-12-17T07:30:01+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "TqZF8-P13EU",
     "titre": "La police VEUT LUTTER contre le narcotrafic, mai le gouvernement ne lui en donne pas les moyens…",
     "date": "2026-12-16T20:15:05+00:00",
@@ -397,15 +401,15 @@
     "titre": "\"Osez penser par vous-mêmes !\" · Cnews · Objectif Élysée 2027, 15/12/2026",
     "date": "2026-12-16T10:42:41+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "9Hjgim6ubnw",
-    "titre": "Les concessionnaires autoroutiers menacent d’augmenter les péages.",
-    "date": "2026-12-14T17:33:51+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "_Ynwa4gz-5E",
+    "titre": "Jeunes, révoltés ? Organisez-vous ! | Nathalie Arthaud",
+    "date": "2026-12-17T07:23:32+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "T2e1OwOamfQ",
     "titre": "Aux jeunes révoltés : prenez contact avec nous pour discuter ! #nathaliearthaud",
@@ -416,12 +420,6 @@
     "id": "j62cJwdDFns",
     "titre": "L'avenir se jouera dans les luttes que nous mènerons #nathaliearthaud #lecampdestravailleurs #greve",
     "date": "2026-12-15T14:00:24+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "Ob0FkKwFdkM",
-    "titre": "Contre les porte-voix du grand patronat, le camp des travailleurs ! | Éditorial de Nathalie Arthaud",
-    "date": "2026-12-14T19:53:08+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
