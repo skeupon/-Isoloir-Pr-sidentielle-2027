@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T10:38+00:00",
+ "maj": "2026-12-17T20:04+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,6 +93,14 @@
   }
  ],
  "flux": {
+  "olivier-becht": [
+   {
+    "titre": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
+    "source": "franceinfo",
+    "date": "2026-12-17T20:27:51+01:00",
+    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D"
+   }
+  ],
   "xavier-bertrand": [
    {
     "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
@@ -102,6 +110,18 @@
    }
   ],
   "glucksmann": [
+   {
+    "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+    "source": "Le Monde",
+    "date": "2026-12-17T20:53:04+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html"
+   },
+   {
+    "titre": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
+    "source": "Libération",
+    "date": "2026-12-17T19:15:04+00:00",
+    "lien": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/"
+   },
    {
     "titre": "Comment Raphaël Glucksmann prépare déjà sa rentrée",
     "source": "Libération",
@@ -117,37 +137,49 @@
   ],
   "le-pen": [
    {
+    "titre": "\"Le calendrier judiciaire va heurter de plein fouet le calendrier électoral\" : Marine Le Pen toujours sous pression après le rejet de sa QPC",
+    "source": "franceinfo",
+    "date": "2026-12-17T15:49:17+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
     "source": "franceinfo",
     "date": "2026-12-17T09:56:18+01:00",
     "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
-    "source": "franceinfo",
-    "date": "2026-12-17T08:04:58+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+    "source": "Libération",
+    "date": "2026-12-16T14:19:44+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
    },
    {
-    "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
-    "source": "franceinfo",
-    "date": "2026-12-16T22:56:28+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
+    "source": "Libération",
+    "date": "2026-12-16T06:00:00+00:00",
+    "lien": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/"
    },
    {
-    "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
-    "source": "Le Monde",
-    "date": "2026-12-16T21:34:42+01:00",
-    "lien": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
-   },
-   {
-    "titre": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
-    "source": "franceinfo",
-    "date": "2026-12-16T20:58:38+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+    "source": "Le Figaro",
+    "date": "2026-12-11T11:42:46+01:00",
+    "lien": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
+    "source": "franceinfo",
+    "date": "2026-12-17T20:55:32+01:00",
+    "lien": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
+    "source": "Libération",
+    "date": "2026-12-17T16:00:00+00:00",
+    "lien": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/"
+   },
    {
     "titre": "Ode à la Sécurité sociale, part de l’identité française que David Lisnard veut détruire",
     "source": "Libération",
@@ -161,18 +193,6 @@
     "lien": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215"
    },
    {
-    "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
-    "source": "Libération",
-    "date": "2026-12-15T10:19:05+00:00",
-    "lien": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
-   },
-   {
-    "titre": "David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
-    "source": "Libération",
-    "date": "2026-12-15T09:27:34+00:00",
-    "lien": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/"
-   },
-   {
     "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
     "source": "Le Figaro",
     "date": "2026-12-15T06:00:00+01:00",
@@ -181,28 +201,16 @@
   ],
   "melenchon": [
    {
+    "titre": "Éric Dupond-Moretti s'exprime sur l'antisémitisme attribué à Jean-Luc Mélenchon",
+    "source": "franceinfo",
+    "date": "2026-12-17T12:08:27+01:00",
+    "lien": "https://www.franceinfo.fr/politique/eric-dupond-moretti-s-exprime-sur-l-antisemitisme-attribue-a-jean-luc-melenchon_8333478.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
     "source": "franceinfo",
     "date": "2026-12-17T09:56:18+01:00",
     "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
-    "source": "franceinfo",
-    "date": "2026-12-17T09:54:08+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
-    "source": "Le Monde",
-    "date": "2026-12-17T09:34:05+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html"
-   },
-   {
-    "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
-    "source": "Libération",
-    "date": "2026-12-14T16:30:05+00:00",
-    "lien": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
    }
   ],
   "natacha-polony": [
@@ -213,53 +221,33 @@
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    }
   ],
-  "retailleau": [
-   {
-    "titre": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
-    "source": "Libération",
-    "date": "2026-12-15T10:19:05+00:00",
-    "lien": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/"
-   }
-  ],
   "marine-tondelier": [
    {
     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
     "source": "Libération",
     "date": "2026-12-15T21:06:54+00:00",
     "lien": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/"
-   },
-   {
-    "titre": "Marine Tondelier cause toujours, ça n’intéresse pas LFI",
-    "source": "Libération",
-    "date": "2026-12-15T10:40:13+00:00",
-    "lien": "https://www.liberation.fr/politique/marine-tondelier-cause-toujours-ca-ninteresse-pas-lfi-20261215_3DOOWUOLQRFRBPYCNFLRLQNVAI/"
-   },
-   {
-    "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
-    "source": "Libération",
-    "date": "2026-12-14T16:30:05+00:00",
-    "lien": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "WM2IRTDjeNc",
-    "titre": "L'Élysée pas une jouissance",
-    "date": "2026-12-17T09:00:04+00:00",
+    "id": "PPsZXkJ6fQ4",
+    "titre": "Je redonnerai à la jeunesse Mahoraise foi en l’avenir ! 🇾🇹🇫🇷",
+    "date": "2026-12-17T17:41:20+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "cxnRTZtzbxc",
-    "titre": "Il faut juste changer le conducteur",
-    "date": "2026-12-17T07:20:09+00:00",
+    "id": "vSKIkXqLt0c",
+    "titre": "Je vous emmène à La Réunion : mes trois jours avec les Réunionnais",
+    "date": "2026-12-17T16:02:16+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "h9TjKeLyKSs",
-    "titre": "Tout changer ici",
-    "date": "2026-12-17T06:23:30+00:00",
+    "id": "y0DKKSNcMfE",
+    "titre": "Je vous emmène à Mayotte : mes trois jours avec les Mahorais",
+    "date": "2026-12-17T15:55:18+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -325,6 +313,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "lxzkPzNSEsk",
+    "titre": "La première liberté que je rendrai aux Français, ce sera _____La liberté de gagner sa vie.",
+    "date": "2026-12-17T13:05:46+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "BGgsN6_ekmQ",
     "titre": "\"Il faut dire stop.\"",
     "date": "2026-12-16T21:09:47+00:00",
@@ -335,15 +329,15 @@
     "titre": "« Cette France de la majorité silencieuse, cette France à laquelle j'appartiens. »",
     "date": "2026-12-16T19:30:14+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "wicA4aB9Jwo",
-    "titre": "« Plus de liberté pour les Français, et un système protecteur, notamment pour les plus modestes. »",
-    "date": "2026-12-16T13:07:11+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
+   {
+    "id": "5rY2lb6O0pk",
+    "titre": "Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l'humanité",
+    "date": "2026-12-17T11:06:18+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
    {
     "id": "2AnDgd6Z2Po",
     "titre": "⚽️ Jeune je jouais au football, ailier droit ou avant-centre.",
@@ -354,12 +348,6 @@
     "id": "AtseAu1Jc0o",
     "titre": "Je ne serai jamais un vassal qui attend son poste.",
     "date": "2026-12-14T15:55:13+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "Xh_Xkg8YJUM",
-    "titre": "À table ! 🍽️",
-    "date": "2026-12-13T19:50:37+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -385,6 +373,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "kOVwaMMd1MI",
+    "titre": "L’UE fonce dans le mur, accélère et klaxonne.",
+    "date": "2026-12-17T18:34:24+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "f4tm9dn27TA",
     "titre": "« L’État au service du peuple » : voilà l’idée politique qui a guidé tous les grands hommes.",
     "date": "2026-12-17T07:30:01+00:00",
@@ -395,15 +389,15 @@
     "titre": "La police VEUT LUTTER contre le narcotrafic, mai le gouvernement ne lui en donne pas les moyens…",
     "date": "2026-12-16T20:15:05+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "3Z_G9IB0xjE",
-    "titre": "\"Osez penser par vous-mêmes !\" · Cnews · Objectif Élysée 2027, 15/12/2026",
-    "date": "2026-12-16T10:42:41+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "cJ1D8uMpp9I",
+    "titre": "Lisnard, serviteur des patrons #nathaliearthaud #lecampdestravailleurs #cac40",
+    "date": "2026-12-17T14:00:17+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "_Ynwa4gz-5E",
     "titre": "Jeunes, révoltés ? Organisez-vous ! | Nathalie Arthaud",
@@ -415,15 +409,15 @@
     "titre": "Aux jeunes révoltés : prenez contact avec nous pour discuter ! #nathaliearthaud",
     "date": "2026-12-16T14:00:30+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "j62cJwdDFns",
-    "titre": "L'avenir se jouera dans les luttes que nous mènerons #nathaliearthaud #lecampdestravailleurs #greve",
-    "date": "2026-12-15T14:00:24+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "6jYuUMixOg8",
+    "titre": "« Chaos le 19 décembre ?! » : ce que j’ai découvert est incroyable !",
+    "date": "2026-12-17T14:01:47+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "-abM9PquhP4",
     "titre": "« Humiliation générale ! » : Macron craque en plein G20 à Miami !",
@@ -434,12 +428,6 @@
     "id": "t6AHBMBg-ok",
     "titre": "Lisnard, Le Pen, Mélenchon : tout vient de basculer !",
     "date": "2026-12-15T14:00:04+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "AR8plmj-f2M",
-    "titre": "« Macron était terrorisé ! » : Poutine lui envoie une lettre très spéciale !…",
-    "date": "2026-12-14T14:00:18+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
