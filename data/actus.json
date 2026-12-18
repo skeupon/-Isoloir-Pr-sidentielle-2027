@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T10:07+00:00",
+ "maj": "2026-12-18T20:10+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,46 +93,36 @@
   }
  ],
  "flux": {
-  "olivier-becht": [
-   {
-    "titre": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
-    "source": "franceinfo",
-    "date": "2026-12-17T20:27:51+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D"
-   }
-  ],
-  "xavier-bertrand": [
-   {
-    "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
-    "source": "Libération",
-    "date": "2026-12-16T10:17:10+00:00",
-    "lien": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/"
-   }
-  ],
   "glucksmann": [
+   {
+    "titre": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
+    "source": "Libération",
+    "date": "2026-12-18T15:42:48+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/"
+   },
+   {
+    "titre": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
+    "source": "Le Monde",
+    "date": "2026-12-18T14:36:22+01:00",
+    "lien": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html"
+   },
+   {
+    "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-18T14:32:53+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
+    "source": "Libération",
+    "date": "2026-12-18T12:50:12+00:00",
+    "lien": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/"
+   },
    {
     "titre": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
     "source": "Libération",
     "date": "2026-12-18T09:10:16+00:00",
     "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
-   },
-   {
-    "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-    "source": "Le Monde",
-    "date": "2026-12-17T20:53:04+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html"
-   },
-   {
-    "titre": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
-    "source": "Libération",
-    "date": "2026-12-17T19:15:04+00:00",
-    "lien": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/"
-   },
-   {
-    "titre": "Comment Raphaël Glucksmann prépare déjà sa rentrée",
-    "source": "Libération",
-    "date": "2026-12-16T10:42:02+00:00",
-    "lien": "https://www.liberation.fr/politique/comment-raphael-glucksmann-prepare-deja-sa-rentree-20261216_C53MS7GT3VCPFB3BHYVD4ZUBAQ/"
    }
   ],
   "le-pen": [
@@ -143,12 +133,6 @@
     "lien": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/"
    },
    {
-    "titre": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
-    "source": "Libération",
-    "date": "2026-12-16T06:00:00+00:00",
-    "lien": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/"
-   },
-   {
     "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
     "source": "Le Figaro",
     "date": "2026-12-11T11:42:46+01:00",
@@ -157,9 +141,21 @@
   ],
   "david-lisnard": [
    {
+    "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+    "source": "Le Figaro",
+    "date": "2026-12-18T14:46:05+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
+   },
+   {
+    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+    "source": "Le Figaro",
+    "date": "2026-12-18T12:00:25+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
+   },
+   {
     "titre": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
     "source": "franceinfo",
-    "date": "2026-12-18T09:39:24+01:00",
+    "date": "2026-12-18T11:38:15+01:00",
     "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
@@ -173,23 +169,11 @@
     "source": "franceinfo",
     "date": "2026-12-18T05:49:28+01:00",
     "lien": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
-    "source": "franceinfo",
-    "date": "2026-12-17T20:55:32+01:00",
-    "lien": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
-    "source": "Libération",
-    "date": "2026-12-17T16:00:00+00:00",
-    "lien": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/"
    }
   ],
   "melenchon": [
    {
-    "titre": "Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+    "titre": "Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
     "source": "Le Monde",
     "date": "2026-12-18T10:00:07+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
@@ -203,47 +187,49 @@
   ],
   "natacha-polony": [
    {
-    "titre": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
-    "source": "franceinfo",
-    "date": "2026-12-17T22:56:24+01:00",
-    "lien": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
-    "source": "franceinfo",
-    "date": "2026-12-17T22:22:12+01:00",
-    "lien": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
     "source": "Le Figaro",
     "date": "2026-12-13T07:39:11+01:00",
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
+   }
+  ],
+  "retailleau": [
+   {
+    "titre": "Présidentielle 2027 : à Nîmes, Bruno Retailleau présente son projet en petit comité, mais veut encore y croire",
+    "source": "Le Monde",
+    "date": "2026-12-18T18:51:04+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-a-nimes-bruno-retailleau-presente-son-projet-en-petit-comite-mais-veut-encore-y-croire_6822874_823448.html"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "W1gcYU7tUTc",
-    "titre": "Je suis comme toutes les Françaises",
-    "date": "2026-12-18T09:00:00+00:00",
+    "id": "8wFxKTCNWcY",
+    "titre": "Fière des filières pro",
+    "date": "2026-12-18T20:00:13+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "1bCPw10WxXo",
-    "titre": "Jamais j'ai entendu dire la Creuse coûte tant",
-    "date": "2026-12-18T06:40:04+00:00",
+    "id": "OokNZ2XWmkQ",
+    "titre": "🔴 EN DIRECT | Discours de Marine Le Pen à l'occasion du Grand Banquet de Colmar",
+    "date": "2026-12-18T19:48:04+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "BniItxx8e04",
-    "titre": "Les retraites seront indexées sur l'inflation",
-    "date": "2026-12-18T06:23:19+00:00",
+    "id": "xiSQLkl_6oM",
+    "titre": "Marine Le Pen : la géothermie doit trouver une place beaucoup plus importante en France",
+    "date": "2026-12-18T18:23:42+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "6rlf7IsmaEM",
+    "titre": "Selon l’ARCOM, au mois d’octobre, nous avons eu 8h58 de temps de parole sur BFM TV. Le RN ? 32h42...",
+    "date": "2026-12-18T11:46:31+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "Ork0sOfrGHo",
     "titre": "Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau",
@@ -254,12 +240,6 @@
     "id": "g1UU6IXtjoU",
     "titre": "Eau en Guadeloupe : nous mettrons en œuvre un projet d'intérêt national !",
     "date": "2026-12-17T08:31:38+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "EQWLfaRb_QA",
-    "titre": "Jean-Luc Mélenchon au JT de Guadeloupe La 1ère",
-    "date": "2026-12-17T07:14:10+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -305,25 +285,31 @@
   ],
   "david-lisnard": [
    {
-    "id": "nLujI6HuH24",
-    "titre": "Votre retraite, transmissible à vos enfants ? C'est ce que propose David Lisnard",
-    "date": "2026-12-17T20:00:19+00:00",
+    "id": "IO7Fisaxxgk",
+    "titre": "«Ceux qui se disent antiracistes mais pratiquent l’antisémitisme plongent le pays dans les ténèbres»",
+    "date": "2026-12-18T20:00:05+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "lxzkPzNSEsk",
-    "titre": "La première liberté que je rendrai aux Français, ce sera _____La liberté de gagner sa vie.",
-    "date": "2026-12-17T13:05:46+00:00",
+    "id": "qjqAfpFafnQ",
+    "titre": "« La France est votre patrie, votre nation. Faites-la gagner avec nous. »",
+    "date": "2026-12-18T17:00:19+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    },
    {
-    "id": "BGgsN6_ekmQ",
-    "titre": "\"Il faut dire stop.\"",
-    "date": "2026-12-16T21:09:47+00:00",
+    "id": "nJ3dulLbGnw",
+    "titre": "Vrai ✅ ou faux ❌ : faut-il arrêter le nucléaire pour décarbonner ?",
+    "date": "2026-12-18T11:46:54+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
   "eric-zemmour": [
+   {
+    "id": "eYzWoeR1giY",
+    "titre": "La peine exécutée sera enfin celle que la loi prévoit.",
+    "date": "2026-12-18T19:27:51+00:00",
+    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
+   },
    {
     "id": "5rY2lb6O0pk",
     "titre": "Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l'humanité",
@@ -334,12 +320,6 @@
     "id": "2AnDgd6Z2Po",
     "titre": "⚽️ Jeune je jouais au football, ailier droit ou avant-centre.",
     "date": "2026-12-15T19:11:27+00:00",
-    "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
-   },
-   {
-    "id": "AtseAu1Jc0o",
-    "titre": "Je ne serai jamais un vassal qui attend son poste.",
-    "date": "2026-12-14T15:55:13+00:00",
     "chaine": "UCjTbZBXEw-gplUAnMXLYHpg"
    }
   ],
@@ -365,6 +345,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "PrtCpBrFZHc",
+    "titre": "Les 27 chefs d'États à Bruxelles : le sommet de tous les dangers !",
+    "date": "2026-12-18T16:42:19+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "Fwb5dt2XLUg",
     "titre": "Je veux rendre aux Français le volant de la voiture France…",
     "date": "2026-12-18T07:30:33+00:00",
@@ -375,38 +361,38 @@
     "titre": "L’UE fonce dans le mur, accélère et klaxonne.",
     "date": "2026-12-17T18:34:24+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "f4tm9dn27TA",
-    "titre": "« L’État au service du peuple » : voilà l’idée politique qui a guidé tous les grands hommes.",
-    "date": "2026-12-17T07:30:01+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "0mEXCkPBDCo",
+    "titre": "Le mépris de l'État pour les besoins des travailleurs #nathaliearthaud #lecampdestravailleurs",
+    "date": "2026-12-18T19:00:25+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
+    "id": "8ncFysuHaEk",
+    "titre": "Les travailleurs immigrés sont nos frères et nos soeurs de classe !",
+    "date": "2026-12-18T13:20:45+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "cJ1D8uMpp9I",
     "titre": "Lisnard, serviteur des patrons #nathaliearthaud #lecampdestravailleurs #cac40",
     "date": "2026-12-17T14:00:17+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "_Ynwa4gz-5E",
-    "titre": "Jeunes, révoltés ? Organisez-vous ! | Nathalie Arthaud",
-    "date": "2026-12-17T07:23:32+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "T2e1OwOamfQ",
-    "titre": "Aux jeunes révoltés : prenez contact avec nous pour discuter ! #nathaliearthaud",
-    "date": "2026-12-16T14:00:30+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "1bZ2FBsX5TU",
+    "titre": "Incroyable : un Général français balance tout sur Macron !",
+    "date": "2026-12-18T19:12:28+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "XufHP_3kL7E",
-    "titre": "Affaire Epstein : la vérité éclate, les Macron en fuite ?!",
+    "titre": "Coup de tonnerre dans l’affaire Epstein : l’Élysée panique !",
     "date": "2026-12-18T08:48:06+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },
@@ -414,12 +400,6 @@
     "id": "6jYuUMixOg8",
     "titre": "« Chaos le 19 décembre ! » : ce que j’ai découvert est incroyable !",
     "date": "2026-12-17T14:01:47+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "-abM9PquhP4",
-    "titre": "« Humiliation générale ! » : Macron craque en plein G20 à Miami !",
-    "date": "2026-12-16T14:00:44+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
