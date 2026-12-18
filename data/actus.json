@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T20:04+00:00",
+ "maj": "2026-12-18T10:07+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -111,6 +111,12 @@
   ],
   "glucksmann": [
    {
+    "titre": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
+    "source": "Libération",
+    "date": "2026-12-18T09:10:16+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
+   },
+   {
     "titre": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
     "source": "Le Monde",
     "date": "2026-12-17T20:53:04+01:00",
@@ -127,27 +133,9 @@
     "source": "Libération",
     "date": "2026-12-16T10:42:02+00:00",
     "lien": "https://www.liberation.fr/politique/comment-raphael-glucksmann-prepare-deja-sa-rentree-20261216_C53MS7GT3VCPFB3BHYVD4ZUBAQ/"
-   },
-   {
-    "titre": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
-    "source": "Libération",
-    "date": "2026-12-16T05:52:00+00:00",
-    "lien": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/"
    }
   ],
   "le-pen": [
-   {
-    "titre": "\"Le calendrier judiciaire va heurter de plein fouet le calendrier électoral\" : Marine Le Pen toujours sous pression après le rejet de sa QPC",
-    "source": "franceinfo",
-    "date": "2026-12-17T15:49:17+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/le-calendrier-judiciaire-va-heurter-de-plein-fouet-le-calendrier-electoral-marine-le-pen-toujours-sous-pression-apres-le-rejet-de-sa-qpc_8333628.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
-    "source": "franceinfo",
-    "date": "2026-12-17T09:56:18+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
    {
     "titre": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
     "source": "Libération",
@@ -169,6 +157,24 @@
   ],
   "david-lisnard": [
    {
+    "titre": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+    "source": "franceinfo",
+    "date": "2026-12-18T09:39:24+01:00",
+    "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle : David Lisnard et la stratégie des petits riens",
+    "source": "Libération",
+    "date": "2026-12-18T08:21:53+00:00",
+    "lien": "https://www.liberation.fr/politique/presidentielle-david-lisnard-et-la-strategie-des-petits-riens-20261218_UZFLG6MR7RDY5AAASI26JZTZ6A/"
+   },
+   {
+    "titre": "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+    "source": "franceinfo",
+    "date": "2026-12-18T05:49:28+01:00",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
     "source": "franceinfo",
     "date": "2026-12-17T20:55:32+01:00",
@@ -179,79 +185,71 @@
     "source": "Libération",
     "date": "2026-12-17T16:00:00+00:00",
     "lien": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/"
-   },
-   {
-    "titre": "Ode à la Sécurité sociale, part de l’identité française que David Lisnard veut détruire",
-    "source": "Libération",
-    "date": "2026-12-17T05:12:00+00:00",
-    "lien": "https://www.liberation.fr/politique/ode-a-la-securite-sociale-part-de-lidentite-francaise-que-david-lisnard-veut-detruire-20261217_J4IYJK7INJETLFBDNL3XGBUYCA/"
-   },
-   {
-    "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
-    "source": "Le Figaro",
-    "date": "2026-12-15T17:21:41+01:00",
-    "lien": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215"
-   },
-   {
-    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
-    "source": "Le Figaro",
-    "date": "2026-12-15T06:00:00+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
    }
   ],
   "melenchon": [
    {
-    "titre": "Éric Dupond-Moretti s'exprime sur l'antisémitisme attribué à Jean-Luc Mélenchon",
-    "source": "franceinfo",
-    "date": "2026-12-17T12:08:27+01:00",
-    "lien": "https://www.franceinfo.fr/politique/eric-dupond-moretti-s-exprime-sur-l-antisemitisme-attribue-a-jean-luc-melenchon_8333478.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+    "source": "Le Monde",
+    "date": "2026-12-18T10:00:07+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
    },
    {
-    "titre": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+    "titre": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
     "source": "franceinfo",
-    "date": "2026-12-17T09:56:18+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-18T07:03:04+01:00",
+    "lien": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "natacha-polony": [
+   {
+    "titre": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+    "source": "franceinfo",
+    "date": "2026-12-17T22:56:24+01:00",
+    "lien": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+    "source": "franceinfo",
+    "date": "2026-12-17T22:22:12+01:00",
+    "lien": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
     "source": "Le Figaro",
     "date": "2026-12-13T07:39:11+01:00",
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    }
-  ],
-  "marine-tondelier": [
-   {
-    "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
-    "source": "Libération",
-    "date": "2026-12-15T21:06:54+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/"
-   }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "PPsZXkJ6fQ4",
-    "titre": "Je redonnerai à la jeunesse Mahoraise foi en l’avenir ! 🇾🇹🇫🇷",
-    "date": "2026-12-17T17:41:20+00:00",
+    "id": "W1gcYU7tUTc",
+    "titre": "Je suis comme toutes les Françaises",
+    "date": "2026-12-18T09:00:00+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "vSKIkXqLt0c",
-    "titre": "Je vous emmène à La Réunion : mes trois jours avec les Réunionnais",
-    "date": "2026-12-17T16:02:16+00:00",
+    "id": "1bCPw10WxXo",
+    "titre": "Jamais j'ai entendu dire la Creuse coûte tant",
+    "date": "2026-12-18T06:40:04+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "y0DKKSNcMfE",
-    "titre": "Je vous emmène à Mayotte : mes trois jours avec les Mahorais",
-    "date": "2026-12-17T15:55:18+00:00",
+    "id": "BniItxx8e04",
+    "titre": "Les retraites seront indexées sur l'inflation",
+    "date": "2026-12-18T06:23:19+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "Ork0sOfrGHo",
+    "titre": "Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau",
+    "date": "2026-12-18T06:59:51+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "g1UU6IXtjoU",
     "titre": "Eau en Guadeloupe : nous mettrons en œuvre un projet d'intérêt national !",
@@ -263,31 +261,25 @@
     "titre": "Jean-Luc Mélenchon au JT de Guadeloupe La 1ère",
     "date": "2026-12-17T07:14:10+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "a9N2HHy1vBw",
-    "titre": "N’oublions jamais le message de Ginette Kolinka.",
-    "date": "2026-12-16T19:39:47+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
    {
+    "id": "VcPlD2S8ewA",
+    "titre": "Hier soir, dans le train de nuit pour Kyiv.",
+    "date": "2026-12-18T09:15:11+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
+    "id": "wvZnzbcp6Jg",
+    "titre": "Il faut poursuivre et amplifier le soutien à l’Ukraine 🇺🇦",
+    "date": "2026-12-18T01:08:00+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "ASWaXFBvtq4",
     "titre": "Gabriel Attal sur RTL I Je réponds aux questions de Céline Landreau",
     "date": "2026-12-15T10:30:43+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "OKb8YhPtgCA",
-    "titre": "🫶️️️️️️ sur vous ça vous, ça fait pas de mal d’aimer la France.",
-    "date": "2026-12-11T09:27:03+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "eA5TXPJlf7M",
-    "titre": "Podcast Aktionnaire",
-    "date": "2026-12-09T18:18:01+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -313,6 +305,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "nLujI6HuH24",
+    "titre": "Votre retraite, transmissible à vos enfants ? C'est ce que propose David Lisnard",
+    "date": "2026-12-17T20:00:19+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "lxzkPzNSEsk",
     "titre": "La première liberté que je rendrai aux Français, ce sera _____La liberté de gagner sa vie.",
     "date": "2026-12-17T13:05:46+00:00",
@@ -322,12 +320,6 @@
     "id": "BGgsN6_ekmQ",
     "titre": "\"Il faut dire stop.\"",
     "date": "2026-12-16T21:09:47+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "i9od3t6Wu5g",
-    "titre": "« Cette France de la majorité silencieuse, cette France à laquelle j'appartiens. »",
-    "date": "2026-12-16T19:30:14+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -373,6 +365,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "Fwb5dt2XLUg",
+    "titre": "Je veux rendre aux Français le volant de la voiture France…",
+    "date": "2026-12-18T07:30:33+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "kOVwaMMd1MI",
     "titre": "L’UE fonce dans le mur, accélère et klaxonne.",
     "date": "2026-12-17T18:34:24+00:00",
@@ -382,12 +380,6 @@
     "id": "f4tm9dn27TA",
     "titre": "« L’État au service du peuple » : voilà l’idée politique qui a guidé tous les grands hommes.",
     "date": "2026-12-17T07:30:01+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "TqZF8-P13EU",
-    "titre": "La police VEUT LUTTER contre le narcotrafic, mai le gouvernement ne lui en donne pas les moyens…",
-    "date": "2026-12-16T20:15:05+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
@@ -413,8 +405,14 @@
   ],
   "florian-philippot": [
    {
+    "id": "XufHP_3kL7E",
+    "titre": "Affaire Epstein : la vérité éclate, les Macron en fuite ?!",
+    "date": "2026-12-18T08:48:06+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "6jYuUMixOg8",
-    "titre": "« Chaos le 19 décembre ?! » : ce que j’ai découvert est incroyable !",
+    "titre": "« Chaos le 19 décembre ! » : ce que j’ai découvert est incroyable !",
     "date": "2026-12-17T14:01:47+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },
@@ -422,12 +420,6 @@
     "id": "-abM9PquhP4",
     "titre": "« Humiliation générale ! » : Macron craque en plein G20 à Miami !",
     "date": "2026-12-16T14:00:44+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "t6AHBMBg-ok",
-    "titre": "Lisnard, Le Pen, Mélenchon : tout vient de basculer !",
-    "date": "2026-12-15T14:00:04+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
