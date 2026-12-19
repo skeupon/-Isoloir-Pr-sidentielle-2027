@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T09:41+00:00",
+ "maj": "2026-12-19T19:23+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -103,6 +103,12 @@
   ],
   "glucksmann": [
    {
+    "titre": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
+    "source": "Libération",
+    "date": "2026-12-19T12:07:00+00:00",
+    "lien": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/"
+   },
+   {
     "titre": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
     "source": "Libération",
     "date": "2026-12-18T15:42:48+00:00",
@@ -125,12 +131,6 @@
     "source": "Libération",
     "date": "2026-12-18T09:10:16+00:00",
     "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
-   },
-   {
-    "titre": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
-    "source": "Libération",
-    "date": "2026-12-17T19:15:04+00:00",
-    "lien": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/"
    }
   ],
   "le-pen": [
@@ -161,22 +161,22 @@
     "lien": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html"
    },
    {
-    "titre": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
-    "source": "Le Monde",
-    "date": "2026-12-19T04:00:11+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html"
-   },
-   {
-    "titre": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
-    "source": "Le Monde",
-    "date": "2026-12-19T02:30:06+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html"
-   },
-   {
     "titre": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
     "source": "franceinfo",
     "date": "2026-12-18T21:10:02+01:00",
     "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+    "source": "Le Figaro",
+    "date": "2026-12-18T14:46:05+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
+   },
+   {
+    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+    "source": "Le Figaro",
+    "date": "2026-12-18T12:00:25+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
    }
   ],
   "natacha-polony": [
@@ -186,38 +186,36 @@
     "date": "2026-12-13T07:39:11+01:00",
     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    }
-  ],
-  "retailleau": [
-   {
-    "titre": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
-    "source": "Le Monde",
-    "date": "2026-12-19T00:48:55+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html"
-   }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "Rw6hU6OQ-9U",
-    "titre": "Je suis contre l'hystérisation des émissions",
-    "date": "2026-12-19T09:00:39+00:00",
+    "id": "WbOeZvsM6WQ",
+    "titre": "Mayotte, les gouvernants ne font qu'en parler",
+    "date": "2026-12-19T16:30:03+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "r-XOPsQmu5w",
-    "titre": "Je ne vais pas supprimer votre surrémunération",
-    "date": "2026-12-19T07:40:29+00:00",
+    "id": "TFOEl18ibvY",
+    "titre": "Soyez fiers de dire Joyeux Noël ! | Marine Le Pen à Colmar",
+    "date": "2026-12-19T13:39:43+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "dsKsp0771_s",
-    "titre": "On étouffe nos entreprises sous les normes européennes",
-    "date": "2026-12-19T06:23:15+00:00",
+    "id": "nDVCP_Ret50",
+    "titre": "Je rétablirai le suramortissement pour l'industrie",
+    "date": "2026-12-19T11:41:12+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "98JeQNxYcrU",
+    "titre": "Les députés du RN ont voté contre la reconnaissance de l'esclavage comme crime contre l'humanité.",
+    "date": "2026-12-19T09:39:53+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "6rlf7IsmaEM",
     "titre": "Selon l’ARCOM, au mois d’octobre, nous avons eu 8h58 de temps de parole sur BFM TV. Le RN ? 32h42...",
@@ -229,31 +227,25 @@
     "titre": "Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau",
     "date": "2026-12-18T06:59:51+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "g1UU6IXtjoU",
-    "titre": "Eau en Guadeloupe : nous mettrons en œuvre un projet d'intérêt national !",
-    "date": "2026-12-17T08:31:38+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
    {
+    "id": "c6LJ8hl9o4M",
+    "titre": "Je laisse mon téléphone à Natalia, ukrainienne.",
+    "date": "2026-12-19T18:34:30+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
+    "id": "ee14uJIO4S4",
+    "titre": "Pour la victoire. За перемогу. 🇫🇷🇺🇦",
+    "date": "2026-12-19T18:30:48+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "qOlVhue84Jg",
     "titre": "Gabriel Attal sur BFMTV I Je réponds aux questions de Naoufel El Khaouafi, depuis Kyiv, en Ukraine.",
     "date": "2026-12-18T20:17:04+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "VcPlD2S8ewA",
-    "titre": "Hier soir, dans le train de nuit pour Kyiv.",
-    "date": "2026-12-18T09:15:11+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "wvZnzbcp6Jg",
-    "titre": "Il faut poursuivre et amplifier le soutien à l’Ukraine 🇺🇦",
-    "date": "2026-12-18T01:08:00+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -279,6 +271,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "qAG9lA5RtoE",
+    "titre": "le statut de la fonction publique empêche toute réforme de l'administration ?",
+    "date": "2026-12-19T14:10:43+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "IO7Fisaxxgk",
     "titre": "«Ceux qui se disent antiracistes mais pratiquent l’antisémitisme plongent le pays dans les ténèbres»",
     "date": "2026-12-18T20:00:05+00:00",
@@ -288,12 +286,6 @@
     "id": "qjqAfpFafnQ",
     "titre": "« La France est votre patrie, votre nation. Faites-la gagner avec nous. »",
     "date": "2026-12-18T17:00:19+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "nJ3dulLbGnw",
-    "titre": "Vrai ✅ ou faux ❌ : faut-il arrêter le nucléaire pour décarbonner ?",
-    "date": "2026-12-18T11:46:54+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -339,6 +331,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "VplOSr2RuZc",
+    "titre": "Venez nombreux découvrir le marché de Noël de Yerres en Essonne !",
+    "date": "2026-12-19T17:30:32+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "PrtCpBrFZHc",
     "titre": "Les 27 chefs d'États à Bruxelles : le sommet de tous les dangers !",
     "date": "2026-12-18T16:42:19+00:00",
@@ -349,51 +347,45 @@
     "titre": "Je veux rendre aux Français le volant de la voiture France…",
     "date": "2026-12-18T07:30:33+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "kOVwaMMd1MI",
-    "titre": "L’UE fonce dans le mur, accélère et klaxonne.",
-    "date": "2026-12-17T18:34:24+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "zuPfP73XGmQ",
+    "titre": "Le front unique ouvrier #nathaliearthaud #lecampdestravailleurs #cac40 #greve",
+    "date": "2026-12-19T18:00:14+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
+    "id": "225D5KhXR1g",
+    "titre": "Contre l'école payante, pour plus de moyens dans l'éducation ! #nathaliearthaud #mouvementlycéen",
+    "date": "2026-12-19T14:00:16+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "0mEXCkPBDCo",
     "titre": "Le mépris de l'État pour les besoins des travailleurs #nathaliearthaud #lecampdestravailleurs",
     "date": "2026-12-18T19:00:25+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "8ncFysuHaEk",
-    "titre": "Les travailleurs immigrés sont nos frères et nos soeurs de classe !",
-    "date": "2026-12-18T13:20:45+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "cJ1D8uMpp9I",
-    "titre": "Lisnard, serviteur des patrons #nathaliearthaud #lecampdestravailleurs #cac40",
-    "date": "2026-12-17T14:00:17+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "AAYve5jhEF4",
+    "titre": "Présidentielle : mon projet sur L’IMMIGRATION !",
+    "date": "2026-12-19T18:13:12+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
+    "id": "Xt9a_vZ2MC4",
+    "titre": "« L’impensable se produit ! » : grosse surprise dans l’élection présidentielle !",
+    "date": "2026-12-19T14:00:06+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "1bZ2FBsX5TU",
     "titre": "Incroyable : un Général français balance « le dossier Macron » !",
     "date": "2026-12-18T19:12:28+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "XufHP_3kL7E",
-    "titre": "Coup de tonnerre dans l’affaire Epstein : l’Élysée panique !",
-    "date": "2026-12-18T08:48:06+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "6jYuUMixOg8",
-    "titre": "« Chaos le 19 décembre ! » : ce que j’ai découvert est incroyable !",
-    "date": "2026-12-17T14:01:47+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
