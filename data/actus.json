@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T09:46+00:00",
+ "maj": "2026-12-20T19:40+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -155,6 +155,24 @@
   ],
   "david-lisnard": [
    {
+    "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
+    "source": "Libération",
+    "date": "2026-12-20T14:19:18+00:00",
+    "lien": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/"
+   },
+   {
+    "titre": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
+    "source": "Libération",
+    "date": "2026-12-20T13:32:06+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
+   },
+   {
+    "titre": "Présidentielle 2027 : bousculé par la percée de David Lisnard, Edouard Philippe continue de faire le pari du sérieux",
+    "source": "Le Monde",
+    "date": "2026-12-20T10:58:55+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html"
+   },
+   {
     "titre": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
     "source": "Le Monde",
     "date": "2026-12-20T09:30:04+01:00",
@@ -165,27 +183,21 @@
     "source": "Le Monde",
     "date": "2026-12-20T06:00:21+01:00",
     "lien": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html"
-   },
-   {
-    "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-    "source": "Le Monde",
-    "date": "2026-12-20T06:00:21+01:00",
-    "lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
-   },
-   {
-    "titre": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
-    "source": "franceinfo",
-    "date": "2026-12-19T20:27:39+01:00",
-    "lien": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
-    "source": "franceinfo",
-    "date": "2026-12-19T09:36:04+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "melenchon": [
+   {
+    "titre": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+    "source": "Le Monde",
+    "date": "2026-12-20T11:18:39+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html"
+   },
+   {
+    "titre": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+    "source": "franceinfo",
+    "date": "2026-12-20T11:09:20+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
     "source": "franceinfo",
@@ -205,21 +217,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "RkyjYLsZ5d4",
-    "titre": "Des radars et des forces navales pour protéger nos côtes",
-    "date": "2026-12-20T06:23:10+00:00",
+    "id": "4iePtnlq-Do",
+    "titre": "Dans quel pays sommes-nous pour que des sapins de Noël soient brûlés ?",
+    "date": "2026-12-20T19:00:30+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "uz7nSz13FN4",
-    "titre": "Le gouvernement comorien organise la prise de Mayotte",
-    "date": "2026-12-20T06:20:04+00:00",
+    "id": "F2bA-bhFiD0",
+    "titre": "Tu m'as reconnue ? On est voisins !",
+    "date": "2026-12-20T18:00:17+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "GQHZAs8C-SU",
-    "titre": "Climatisé, je me fais embaucher",
-    "date": "2026-12-19T23:37:33+00:00",
+    "id": "4oVHT5ii3_s",
+    "titre": "Les Françaises chantent et dansent",
+    "date": "2026-12-20T12:30:32+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -245,21 +257,21 @@
   ],
   "attal": [
    {
-    "id": "vIDMBEojUts",
-    "titre": "GABRIEL ATTAL À LA TÉLÉVISION UKRAINIENNE | LE SOUTIEN DE LA FRANCE À L'UKRAINE",
-    "date": "2026-12-19T19:35:11+00:00",
+    "id": "ojZoqdcTt7s",
+    "titre": "Marine Le Pen's victory would be disastrous for France, for Europe and for Ukraine.",
+    "date": "2026-12-20T19:15:03+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "c6LJ8hl9o4M",
-    "titre": "Je laisse mon téléphone à Natalia, ukrainienne.",
-    "date": "2026-12-19T18:34:30+00:00",
+    "id": "bPo1HaErlLI",
+    "titre": "The Ukrainian people are the heroes of Europe.",
+    "date": "2026-12-20T16:30:16+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    },
    {
-    "id": "ee14uJIO4S4",
-    "titre": "Pour la victoire. За перемогу. 🇫🇷🇺🇦",
-    "date": "2026-12-19T18:30:48+00:00",
+    "id": "M-G-p2skKgM",
+    "titre": "Each time I come back to France, I am even more determined to support Ukraine.",
+    "date": "2026-12-20T14:44:16+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -285,21 +297,21 @@
   ],
   "david-lisnard": [
    {
+    "id": "4oTyuu1_fGA",
+    "titre": "La France doit redevenir une superpuissance éducative.",
+    "date": "2026-12-20T15:14:26+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
+    "id": "nIOPn4OZz2s",
+    "titre": "« Il y aura moins d'argent public pour le logement, mais il y aura plus de logements. »",
+    "date": "2026-12-20T10:11:53+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "JIjC28PpyNI",
     "titre": "« Je ne connais pas un patron, un employeur qui ne veut pas garder ses bons salariés. »",
     "date": "2026-12-19T19:42:29+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "qAG9lA5RtoE",
-    "titre": "le statut de la fonction publique empêche toute réforme de l'administration ?",
-    "date": "2026-12-19T14:10:43+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "IO7Fisaxxgk",
-    "titre": "«Ceux qui se disent antiracistes mais pratiquent l’antisémitisme plongent le pays dans les ténèbres»",
-    "date": "2026-12-18T20:00:05+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -345,6 +357,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "MZd3cBqW1VM",
+    "titre": "\"Présidentielle 2027 : parlons enfin des vrais sujets !\" · BFM TV, 18/12/2026",
+    "date": "2026-12-20T16:33:36+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "02RKEuvLoKw",
     "titre": "« Mon pays ce n’est pas la France, c’est la France libre »",
     "date": "2026-12-20T07:30:12+00:00",
@@ -355,15 +373,15 @@
     "titre": "Venez nombreux découvrir le marché de Noël de Yerres en Essonne !",
     "date": "2026-12-19T17:30:32+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "PrtCpBrFZHc",
-    "titre": "Les 27 chefs d'États à Bruxelles : le sommet de tous les dangers !",
-    "date": "2026-12-18T16:42:19+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "vcpaBRIBh68",
+    "titre": "\"Liberté, Égalité, Fraternité\" ? #nathaliearthaud #lecampdestravailleurs #greve",
+    "date": "2026-12-20T14:00:03+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "zuPfP73XGmQ",
     "titre": "Le front unique ouvrier #nathaliearthaud #lecampdestravailleurs #cac40 #greve",
@@ -375,15 +393,15 @@
     "titre": "Contre l'école payante, pour plus de moyens dans l'éducation ! #nathaliearthaud #mouvementlycéen",
     "date": "2026-12-19T14:00:16+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "0mEXCkPBDCo",
-    "titre": "Le mépris de l'État pour les besoins des travailleurs #nathaliearthaud #lecampdestravailleurs",
-    "date": "2026-12-18T19:00:25+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "5vcXDOpG1uo",
+    "titre": "« Les millions cachés de Brigitte et Macron » : la vérité éclate !",
+    "date": "2026-12-20T14:00:43+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "AAYve5jhEF4",
     "titre": "Présidentielle : mon projet sur L’IMMIGRATION !",
@@ -394,12 +412,6 @@
     "id": "Xt9a_vZ2MC4",
     "titre": "« L’impensable se produit ! » : grosse surprise dans l’élection présidentielle !",
     "date": "2026-12-19T14:00:06+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "1bZ2FBsX5TU",
-    "titre": "Incroyable : un Général français balance « le dossier Macron » !",
-    "date": "2026-12-18T19:12:28+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
