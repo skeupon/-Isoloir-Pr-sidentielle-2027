@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T19:23+00:00",
+ "maj": "2026-12-20T09:46+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -103,6 +103,12 @@
   ],
   "glucksmann": [
    {
+    "titre": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+    "source": "Le Monde",
+    "date": "2026-12-20T05:30:07+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html"
+   },
+   {
     "titre": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
     "source": "Libération",
     "date": "2026-12-19T12:07:00+00:00",
@@ -113,12 +119,6 @@
     "source": "Libération",
     "date": "2026-12-18T15:42:48+00:00",
     "lien": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/"
-   },
-   {
-    "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
-    "source": "franceinfo",
-    "date": "2026-12-18T14:32:53+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
@@ -135,6 +135,12 @@
   ],
   "le-pen": [
    {
+    "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+    "source": "franceinfo",
+    "date": "2026-12-20T10:00:52+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
     "source": "franceinfo",
     "date": "2026-12-19T08:39:55+01:00",
@@ -149,34 +155,42 @@
   ],
   "david-lisnard": [
    {
+    "titre": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
+    "source": "Le Monde",
+    "date": "2026-12-20T09:30:04+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html"
+   },
+   {
+    "titre": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+    "source": "Le Monde",
+    "date": "2026-12-20T06:00:21+01:00",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html"
+   },
+   {
+    "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+    "source": "Le Monde",
+    "date": "2026-12-20T06:00:21+01:00",
+    "lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+   },
+   {
+    "titre": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+    "source": "franceinfo",
+    "date": "2026-12-19T20:27:39+01:00",
+    "lien": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
     "source": "franceinfo",
     "date": "2026-12-19T09:36:04+01:00",
     "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
+   }
+  ],
+  "melenchon": [
    {
-    "titre": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
-    "source": "Le Monde",
-    "date": "2026-12-19T05:30:06+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html"
-   },
-   {
-    "titre": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
+    "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
     "source": "franceinfo",
-    "date": "2026-12-18T21:10:02+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
-    "source": "Le Figaro",
-    "date": "2026-12-18T14:46:05+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
-   },
-   {
-    "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
-    "source": "Le Figaro",
-    "date": "2026-12-18T12:00:25+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215"
+    "date": "2026-12-20T10:00:52+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "natacha-polony": [
@@ -191,21 +205,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "WbOeZvsM6WQ",
-    "titre": "Mayotte, les gouvernants ne font qu'en parler",
-    "date": "2026-12-19T16:30:03+00:00",
+    "id": "RkyjYLsZ5d4",
+    "titre": "Des radars et des forces navales pour protéger nos côtes",
+    "date": "2026-12-20T06:23:10+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "TFOEl18ibvY",
-    "titre": "Soyez fiers de dire Joyeux Noël ! | Marine Le Pen à Colmar",
-    "date": "2026-12-19T13:39:43+00:00",
+    "id": "uz7nSz13FN4",
+    "titre": "Le gouvernement comorien organise la prise de Mayotte",
+    "date": "2026-12-20T06:20:04+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "nDVCP_Ret50",
-    "titre": "Je rétablirai le suramortissement pour l'industrie",
-    "date": "2026-12-19T11:41:12+00:00",
+    "id": "GQHZAs8C-SU",
+    "titre": "Climatisé, je me fais embaucher",
+    "date": "2026-12-19T23:37:33+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -231,6 +245,12 @@
   ],
   "attal": [
    {
+    "id": "vIDMBEojUts",
+    "titre": "GABRIEL ATTAL À LA TÉLÉVISION UKRAINIENNE | LE SOUTIEN DE LA FRANCE À L'UKRAINE",
+    "date": "2026-12-19T19:35:11+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "c6LJ8hl9o4M",
     "titre": "Je laisse mon téléphone à Natalia, ukrainienne.",
     "date": "2026-12-19T18:34:30+00:00",
@@ -240,12 +260,6 @@
     "id": "ee14uJIO4S4",
     "titre": "Pour la victoire. За перемогу. 🇫🇷🇺🇦",
     "date": "2026-12-19T18:30:48+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "qOlVhue84Jg",
-    "titre": "Gabriel Attal sur BFMTV I Je réponds aux questions de Naoufel El Khaouafi, depuis Kyiv, en Ukraine.",
-    "date": "2026-12-18T20:17:04+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -271,6 +285,12 @@
   ],
   "david-lisnard": [
    {
+    "id": "JIjC28PpyNI",
+    "titre": "« Je ne connais pas un patron, un employeur qui ne veut pas garder ses bons salariés. »",
+    "date": "2026-12-19T19:42:29+00:00",
+    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
+   },
+   {
     "id": "qAG9lA5RtoE",
     "titre": "le statut de la fonction publique empêche toute réforme de l'administration ?",
     "date": "2026-12-19T14:10:43+00:00",
@@ -280,12 +300,6 @@
     "id": "IO7Fisaxxgk",
     "titre": "«Ceux qui se disent antiracistes mais pratiquent l’antisémitisme plongent le pays dans les ténèbres»",
     "date": "2026-12-18T20:00:05+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "qjqAfpFafnQ",
-    "titre": "« La France est votre patrie, votre nation. Faites-la gagner avec nous. »",
-    "date": "2026-12-18T17:00:19+00:00",
     "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
    }
   ],
@@ -331,6 +345,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "02RKEuvLoKw",
+    "titre": "« Mon pays ce n’est pas la France, c’est la France libre »",
+    "date": "2026-12-20T07:30:12+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "VplOSr2RuZc",
     "titre": "Venez nombreux découvrir le marché de Noël de Yerres en Essonne !",
     "date": "2026-12-19T17:30:32+00:00",
@@ -340,12 +360,6 @@
     "id": "PrtCpBrFZHc",
     "titre": "Les 27 chefs d'États à Bruxelles : le sommet de tous les dangers !",
     "date": "2026-12-18T16:42:19+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "Fwb5dt2XLUg",
-    "titre": "Je veux rendre aux Français le volant de la voiture France…",
-    "date": "2026-12-18T07:30:33+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
