@@ -329,14 +329,8 @@
    "parti": "Nouvelle Énergie",
    "detaille": false,
    "statut": "Fiche en préparation : programme pas encore relevé par Isoloir.",
-   "wikidata": "Q3018298",
-   "photo": {
-    "fichier": "photos/david-lisnard.jpg",
-    "commons": "David Lisnard en 2026.jpg",
-    "auteur": "Grégor Sauvagère",
-    "licence": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg"
-   },
+   "wikidata": "",
+   "photo": null,
    "sources_programme": [],
    "recherche_actus": "David Lisnard présidentielle"
   },

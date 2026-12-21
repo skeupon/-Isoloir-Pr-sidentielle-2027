@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T19:40+00:00",
+ "maj": "2026-12-21T11:16+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,21 +93,7 @@
   }
  ],
  "flux": {
-  "attal": [
-   {
-    "titre": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
-    "source": "franceinfo",
-    "date": "2026-12-19T09:36:04+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D"
-   }
-  ],
   "glucksmann": [
-   {
-    "titre": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
-    "source": "Le Monde",
-    "date": "2026-12-20T05:30:07+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html"
-   },
    {
     "titre": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
     "source": "Libération",
@@ -131,20 +117,20 @@
     "source": "Libération",
     "date": "2026-12-18T09:10:16+00:00",
     "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
+   },
+   {
+    "titre": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
+    "source": "Libération",
+    "date": "2026-12-17T19:15:04+00:00",
+    "lien": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/"
    }
   ],
   "le-pen": [
    {
-    "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+    "titre": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
     "source": "franceinfo",
-    "date": "2026-12-20T10:00:52+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-    "source": "franceinfo",
-    "date": "2026-12-19T08:39:55+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D"
+    "date": "2026-12-21T11:57:27+01:00",
+    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
@@ -154,6 +140,18 @@
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
+    "source": "franceinfo",
+    "date": "2026-12-21T10:13:24+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+    "source": "franceinfo",
+    "date": "2026-12-21T07:08:20+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
     "source": "Libération",
@@ -171,38 +169,20 @@
     "source": "Le Monde",
     "date": "2026-12-20T10:58:55+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html"
-   },
-   {
-    "titre": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
-    "source": "Le Monde",
-    "date": "2026-12-20T09:30:04+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html"
-   },
-   {
-    "titre": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-    "source": "Le Monde",
-    "date": "2026-12-20T06:00:21+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html"
    }
   ],
   "melenchon": [
+   {
+    "titre": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
+    "source": "franceinfo",
+    "date": "2026-12-21T10:22:02+01:00",
+    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
     "source": "Le Monde",
     "date": "2026-12-20T11:18:39+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html"
-   },
-   {
-    "titre": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
-    "source": "franceinfo",
-    "date": "2026-12-20T11:09:20+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
-    "source": "franceinfo",
-    "date": "2026-12-20T10:00:52+01:00",
-    "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "natacha-polony": [
@@ -217,21 +197,21 @@
  "videos": {
   "le-pen": [
    {
+    "id": "NwhhHV24CSo",
+    "titre": "Tout alsacien",
+    "date": "2026-12-21T07:00:21+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
+   {
+    "id": "ScyscllLZlk",
+    "titre": "En Alsace, il n'y a pas un Père Noël, mais deux",
+    "date": "2026-12-20T21:00:16+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
+   {
     "id": "4iePtnlq-Do",
     "titre": "Dans quel pays sommes-nous pour que des sapins de Noël soient brûlés ?",
     "date": "2026-12-20T19:00:30+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "F2bA-bhFiD0",
-    "titre": "Tu m'as reconnue ? On est voisins !",
-    "date": "2026-12-20T18:00:17+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "4oVHT5ii3_s",
-    "titre": "Les Françaises chantent et dansent",
-    "date": "2026-12-20T12:30:32+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -295,26 +275,6 @@
     "chaine": "UCRkuLQabW1hsihpZuHJSbEA"
    }
   ],
-  "david-lisnard": [
-   {
-    "id": "4oTyuu1_fGA",
-    "titre": "La France doit redevenir une superpuissance éducative.",
-    "date": "2026-12-20T15:14:26+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "nIOPn4OZz2s",
-    "titre": "« Il y aura moins d'argent public pour le logement, mais il y aura plus de logements. »",
-    "date": "2026-12-20T10:11:53+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   },
-   {
-    "id": "JIjC28PpyNI",
-    "titre": "« Je ne connais pas un patron, un employeur qui ne veut pas garder ses bons salariés. »",
-    "date": "2026-12-19T19:42:29+00:00",
-    "chaine": "UC2XZY-bjIEmyLZ9MPJQytZg"
-   }
-  ],
   "eric-zemmour": [
    {
     "id": "eYzWoeR1giY",
@@ -357,6 +317,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "xwyalj44hmg",
+    "titre": "Les sociétés d’autoroutes se sont assez gavées…",
+    "date": "2026-12-21T07:00:39+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "MZd3cBqW1VM",
     "titre": "\"Présidentielle 2027 : parlons enfin des vrais sujets !\" · BFM TV, 18/12/2026",
     "date": "2026-12-20T16:33:36+00:00",
@@ -366,12 +332,6 @@
     "id": "02RKEuvLoKw",
     "titre": "« Mon pays ce n’est pas la France, c’est la France libre »",
     "date": "2026-12-20T07:30:12+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "VplOSr2RuZc",
-    "titre": "Venez nombreux découvrir le marché de Noël de Yerres en Essonne !",
-    "date": "2026-12-19T17:30:32+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
@@ -398,7 +358,7 @@
   "florian-philippot": [
    {
     "id": "5vcXDOpG1uo",
-    "titre": "« Les millions cachés de Brigitte et Macron » : la vérité éclate !",
+    "titre": "« Brigitte, Candace, Macron et les millions de dollars » : la vérité éclate !",
     "date": "2026-12-20T14:00:43+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },

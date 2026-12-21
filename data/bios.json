@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T19:40+00:00",
+ "maj": "2026-12-21T11:16+00:00",
  "source": "Wikidata (données sous licence CC0)",
  "fiches": {
   "nathalie-arthaud": {
@@ -530,60 +530,6 @@
    ],
    "site": "https://mlafrance.fr",
    "youtube": "UCU3z3px1_RCqYBwrs8LJVWg"
-  },
-  "david-lisnard": {
-   "wikidata": "Q3018298",
-   "naissance": "1969-02-02",
-   "lieu": "Limoges",
-   "metiers": [
-    "homme politique",
-    "chef d'entreprise",
-    "professions libérales et assimilés",
-    "personnes diverses sans activité professionnelle de moins de 60 ans sauf retraités"
-   ],
-   "etudes": [
-    "lycée Carnot de Cannes",
-    "lycée Bristol de Cannes",
-    "Institut d'études politiques de Bordeaux"
-   ],
-   "partis": [
-    "Libres",
-    "Nouvelle Énergie"
-   ],
-   "parcours": [
-    {
-     "poste": "conseiller départemental des Alpes-Maritimes",
-     "debut": 2015,
-     "fin": null
-    },
-    {
-     "poste": "maire de Cannes",
-     "debut": 2014,
-     "fin": null
-    },
-    {
-     "poste": "conseiller communautaire de Cannes Pays de Lérins",
-     "debut": 2014,
-     "fin": null
-    },
-    {
-     "poste": "conseiller municipal de Cannes",
-     "debut": 2014,
-     "fin": null
-    },
-    {
-     "poste": "conseiller général des Alpes-Maritimes",
-     "debut": 2008,
-     "fin": null
-    },
-    {
-     "poste": "président",
-     "debut": null,
-     "fin": null
-    }
-   ],
-   "site": "https://www.lisnard2027.fr",
-   "youtube": "UC2XZY-bjIEmyLZ9MPJQytZg"
   },
   "philippe": {
    "wikidata": "Q3579995",
