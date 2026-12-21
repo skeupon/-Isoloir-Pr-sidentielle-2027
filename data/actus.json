@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T11:16+00:00",
+ "maj": "2026-12-21T22:45+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -95,6 +95,12 @@
  "flux": {
   "glucksmann": [
    {
+    "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+    "source": "Le Monde",
+    "date": "2026-12-21T16:30:07+01:00",
+    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
+   },
+   {
     "titre": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
     "source": "Libération",
     "date": "2026-12-19T12:07:00+00:00",
@@ -117,40 +123,34 @@
     "source": "Libération",
     "date": "2026-12-18T09:10:16+00:00",
     "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
-   },
-   {
-    "titre": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
-    "source": "Libération",
-    "date": "2026-12-17T19:15:04+00:00",
-    "lien": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/"
    }
   ],
   "le-pen": [
+   {
+    "titre": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
+    "source": "Le Monde",
+    "date": "2026-12-21T16:27:01+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
+   },
    {
     "titre": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
     "source": "franceinfo",
     "date": "2026-12-21T11:57:27+01:00",
     "lien": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
-    "source": "Le Figaro",
-    "date": "2026-12-11T11:42:46+01:00",
-    "lien": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "\"David Lisnard, c’est bizarre qu’il n'ait pas été élu Miss France\" s'interroge Julien Odoul",
+    "source": "franceinfo",
+    "date": "2026-12-21T18:19:36+01:00",
+    "lien": "https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
     "source": "franceinfo",
     "date": "2026-12-21T10:13:24+01:00",
     "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
-    "source": "franceinfo",
-    "date": "2026-12-21T07:08:20+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
     "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
@@ -165,10 +165,10 @@
     "lien": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
    },
    {
-    "titre": "Présidentielle 2027 : bousculé par la percée de David Lisnard, Edouard Philippe continue de faire le pari du sérieux",
-    "source": "Le Monde",
-    "date": "2026-12-20T10:58:55+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html"
+    "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+    "source": "Le Figaro",
+    "date": "2026-12-18T14:46:05+01:00",
+    "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
    }
   ],
   "melenchon": [
@@ -177,12 +177,6 @@
     "source": "franceinfo",
     "date": "2026-12-21T10:22:02+01:00",
     "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
-    "source": "Le Monde",
-    "date": "2026-12-20T11:18:39+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html"
    }
   ],
   "natacha-polony": [
@@ -197,25 +191,31 @@
  "videos": {
   "le-pen": [
    {
-    "id": "NwhhHV24CSo",
-    "titre": "Tout alsacien",
-    "date": "2026-12-21T07:00:21+00:00",
+    "id": "2aftVz2_X_k",
+    "titre": "Qui me prend en photo ?",
+    "date": "2026-12-21T18:30:36+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "ScyscllLZlk",
-    "titre": "En Alsace, il n'y a pas un Père Noël, mais deux",
-    "date": "2026-12-20T21:00:16+00:00",
+    "id": "ompyxVIcGMM",
+    "titre": "La déco du sapin",
+    "date": "2026-12-21T15:00:25+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "4iePtnlq-Do",
-    "titre": "Dans quel pays sommes-nous pour que des sapins de Noël soient brûlés ?",
-    "date": "2026-12-20T19:00:30+00:00",
+    "id": "FBSfjH6-c5w",
+    "titre": "Les filles, vous êtes incroyables !",
+    "date": "2026-12-21T12:30:18+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "Bh7nhuBF8c4",
+    "titre": "Meeting de Jean-Luc Mélenchon à Montpellier",
+    "date": "2026-12-21T18:20:35+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "98JeQNxYcrU",
     "titre": "Les députés du RN ont voté contre la reconnaissance de l'esclavage comme crime contre l'humanité.",
@@ -226,12 +226,6 @@
     "id": "6rlf7IsmaEM",
     "titre": "Selon l’ARCOM, au mois d’octobre, nous avons eu 8h58 de temps de parole sur BFM TV. Le RN ? 32h42...",
     "date": "2026-12-18T11:46:31+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "Ork0sOfrGHo",
-    "titre": "Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau",
-    "date": "2026-12-18T06:59:51+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -317,48 +311,54 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "YjzYezHJ1Z8",
+    "titre": "« Après la France sans usine, voici venir la France sans ferme ».",
+    "date": "2026-12-21T17:59:39+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
+    "id": "loHO6t_XPAc",
+    "titre": "\"Quand est-ce que la campagne va enfin commencer ?\" · Sud Radio, 21/12/2026",
+    "date": "2026-12-21T15:28:44+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "xwyalj44hmg",
     "titre": "Les sociétés d’autoroutes se sont assez gavées…",
     "date": "2026-12-21T07:00:39+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "MZd3cBqW1VM",
-    "titre": "\"Présidentielle 2027 : parlons enfin des vrais sujets !\" · BFM TV, 18/12/2026",
-    "date": "2026-12-20T16:33:36+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "02RKEuvLoKw",
-    "titre": "« Mon pays ce n’est pas la France, c’est la France libre »",
-    "date": "2026-12-20T07:30:12+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
    {
+    "id": "Jr7nR1LjQzI",
+    "titre": "Pas de Père Noël pour les travailleurs !",
+    "date": "2026-12-21T13:49:02+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
+    "id": "Df3nOOZFVQk",
+    "titre": "Politiciens de droite et d'extrême-droite : tous dans le même sac #nathaliearthaud #revolution",
+    "date": "2026-12-21T13:24:04+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "vcpaBRIBh68",
     "titre": "\"Liberté, Égalité, Fraternité\" ? #nathaliearthaud #lecampdestravailleurs #greve",
     "date": "2026-12-20T14:00:03+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "zuPfP73XGmQ",
-    "titre": "Le front unique ouvrier #nathaliearthaud #lecampdestravailleurs #cac40 #greve",
-    "date": "2026-12-19T18:00:14+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "225D5KhXR1g",
-    "titre": "Contre l'école payante, pour plus de moyens dans l'éducation ! #nathaliearthaud #mouvementlycéen",
-    "date": "2026-12-19T14:00:16+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "aoUO-OZtpIk",
+    "titre": "David Lisnard démasqué ! Ça sent le roussi pour lui",
+    "date": "2026-12-21T14:00:03+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "5vcXDOpG1uo",
-    "titre": "« Brigitte, Candace, Macron et les millions de dollars » : la vérité éclate !",
+    "titre": "Patrimoine des Macron : de nouveaux documents montrent un gros problème !",
     "date": "2026-12-20T14:00:43+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    },
@@ -366,12 +366,6 @@
     "id": "AAYve5jhEF4",
     "titre": "Présidentielle : mon projet sur L’IMMIGRATION !",
     "date": "2026-12-19T18:13:12+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "Xt9a_vZ2MC4",
-    "titre": "« L’impensable se produit ! » : grosse surprise dans l’élection présidentielle !",
-    "date": "2026-12-19T14:00:06+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
