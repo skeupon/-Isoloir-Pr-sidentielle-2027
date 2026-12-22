@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T10:52+00:00",
+ "maj": "2026-12-22T21:07+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -95,51 +95,69 @@
  "flux": {
   "glucksmann": [
    {
-    "titre": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+    "titre": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+    "source": "franceinfo",
+    "date": "2026-12-22T21:46:08+01:00",
+    "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+    "source": "Libération",
+    "date": "2026-12-22T20:08:46+00:00",
+    "lien": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/"
+   },
+   {
+    "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+    "source": "franceinfo",
+    "date": "2026-12-22T19:05:08+01:00",
+    "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+    "source": "franceinfo",
+    "date": "2026-12-22T16:23:07+01:00",
+    "lien": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
     "source": "Le Monde",
-    "date": "2026-12-21T16:30:07+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
-   },
-   {
-    "titre": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
-    "source": "Libération",
-    "date": "2026-12-19T12:07:00+00:00",
-    "lien": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/"
-   },
-   {
-    "titre": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
-    "source": "Libération",
-    "date": "2026-12-18T15:42:48+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/"
-   },
-   {
-    "titre": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
-    "source": "Libération",
-    "date": "2026-12-18T12:50:12+00:00",
-    "lien": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/"
-   },
-   {
-    "titre": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
-    "source": "Libération",
-    "date": "2026-12-18T09:10:16+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/"
+    "date": "2026-12-22T16:06:40+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html"
    }
   ],
   "le-pen": [
+   {
+    "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+    "source": "Le Monde",
+    "date": "2026-12-22T20:03:27+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+   },
+   {
+    "titre": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
+    "source": "Libération",
+    "date": "2026-12-22T15:26:37+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
+   },
    {
     "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
     "source": "Le Monde",
     "date": "2026-12-22T06:00:04+01:00",
     "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
-   },
-   {
-    "titre": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
-    "source": "Le Monde",
-    "date": "2026-12-21T16:27:01+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+    "source": "Le Monde",
+    "date": "2026-12-22T21:36:18+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
+   },
+   {
+    "titre": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
+    "source": "Libération",
+    "date": "2026-12-22T14:38:09+00:00",
+    "lien": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
+   },
    {
     "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
     "source": "franceinfo",
@@ -157,32 +175,32 @@
     "source": "Libération",
     "date": "2026-12-22T09:51:12+00:00",
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/"
-   },
-   {
-    "titre": "\"David Lisnard, c’est bizarre qu’il n'ait pas été élu Miss France\" s'interroge Julien Odoul",
-    "source": "franceinfo",
-    "date": "2026-12-21T18:19:36+01:00",
-    "lien": "https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-20T14:19:18+00:00",
-    "lien": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/"
    }
   ],
   "melenchon": [
    {
-    "titre": "Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon",
-    "source": "Le Monde",
-    "date": "2026-12-22T10:57:47+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
+    "titre": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+    "source": "franceinfo",
+    "date": "2026-12-22T22:00:16+01:00",
+    "lien": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
+    "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
     "source": "Libération",
-    "date": "2026-12-22T10:35:23+00:00",
+    "date": "2026-12-22T20:44:43+00:00",
     "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
+   },
+   {
+    "titre": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
+    "source": "Libération",
+    "date": "2026-12-22T19:05:20+00:00",
+    "lien": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/"
+   },
+   {
+    "titre": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+    "source": "Libération",
+    "date": "2026-12-22T18:18:19+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/"
    },
    {
     "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
@@ -203,21 +221,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "XIN6mri29uU",
-    "titre": "Noël, ce ne sont pas des fêtes de fin d'année",
-    "date": "2026-12-22T09:00:10+00:00",
+    "id": "BxuM92uY3cM",
+    "titre": "Noël est la fête de tous les enfants de France et du monde",
+    "date": "2026-12-22T20:00:02+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "2aftVz2_X_k",
-    "titre": "Qui me prend en photo ?",
-    "date": "2026-12-21T18:30:36+00:00",
+    "id": "FdhIz9IUzvI",
+    "titre": "Un petit souvenir, ça vient du cœur",
+    "date": "2026-12-22T18:00:30+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "ompyxVIcGMM",
-    "titre": "La déco du sapin",
-    "date": "2026-12-21T15:00:25+00:00",
+    "id": "UOajEudyltw",
+    "titre": "Un cadeau, c'est adorable",
+    "date": "2026-12-22T14:00:09+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -323,6 +341,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "sIJkyjniOL8",
+    "titre": "59 % ne font plus confiance à l’Union européenne !",
+    "date": "2026-12-22T20:00:52+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "I1xouOwcHeU",
     "titre": "Je veux rendre le pouvoir aux Français.",
     "date": "2026-12-22T07:00:10+00:00",
@@ -333,15 +357,15 @@
     "titre": "« Après la France sans usine, voici venir la France sans ferme ».",
     "date": "2026-12-21T17:59:39+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "loHO6t_XPAc",
-    "titre": "\"Quand est-ce que la campagne va enfin commencer ?\" · Sud Radio, 21/12/2026",
-    "date": "2026-12-21T15:28:44+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "QuF_8-in-m4",
+    "titre": "De quoi dépend notre avenir ? #nathaliearthaud #lecampdestravailleurs #cac40 #mouvementlycéen",
+    "date": "2026-12-22T14:00:00+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "Jr7nR1LjQzI",
     "titre": "Pas de Père Noël pour les travailleurs !",
@@ -353,15 +377,15 @@
     "titre": "Politiciens de droite et d'extrême-droite : tous dans le même sac #nathaliearthaud #revolution",
     "date": "2026-12-21T13:24:04+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "vcpaBRIBh68",
-    "titre": "\"Liberté, Égalité, Fraternité\" ? #nathaliearthaud #lecampdestravailleurs #greve",
-    "date": "2026-12-20T14:00:03+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "lh5uo-axIQI",
+    "titre": "Coup de tonnerre : la mort de l’Euro numérique ?!",
+    "date": "2026-12-22T14:00:07+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "aoUO-OZtpIk",
     "titre": "David Lisnard démasqué ! Ça sent le roussi pour lui",
@@ -372,12 +396,6 @@
     "id": "5vcXDOpG1uo",
     "titre": "Patrimoine des Macron : de nouveaux documents montrent un gros problème !",
     "date": "2026-12-20T14:00:43+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "AAYve5jhEF4",
-    "titre": "Présidentielle : mon projet sur L’IMMIGRATION !",
-    "date": "2026-12-19T18:13:12+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
