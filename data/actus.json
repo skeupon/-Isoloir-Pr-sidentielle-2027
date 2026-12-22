@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T22:45+00:00",
+ "maj": "2026-12-22T10:52+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -127,19 +127,37 @@
   ],
   "le-pen": [
    {
+    "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+    "source": "Le Monde",
+    "date": "2026-12-22T06:00:04+01:00",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
+   },
+   {
     "titre": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
     "source": "Le Monde",
     "date": "2026-12-21T16:27:01+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
-   },
-   {
-    "titre": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
-    "source": "franceinfo",
-    "date": "2026-12-21T11:57:27+01:00",
-    "lien": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+    "source": "franceinfo",
+    "date": "2026-12-22T10:17:24+01:00",
+    "lien": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
+    "source": "franceinfo",
+    "date": "2026-12-22T10:00:16+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
+    "source": "Libération",
+    "date": "2026-12-22T09:51:12+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/"
+   },
    {
     "titre": "\"David Lisnard, c’est bizarre qu’il n'ait pas été élu Miss France\" s'interroge Julien Odoul",
     "source": "franceinfo",
@@ -147,36 +165,30 @@
     "lien": "https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
-    "source": "franceinfo",
-    "date": "2026-12-21T10:13:24+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
     "source": "Libération",
     "date": "2026-12-20T14:19:18+00:00",
     "lien": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/"
-   },
-   {
-    "titre": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-20T13:32:06+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
-   },
-   {
-    "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
-    "source": "Le Figaro",
-    "date": "2026-12-18T14:46:05+01:00",
-    "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
    }
   ],
   "melenchon": [
    {
-    "titre": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
-    "source": "franceinfo",
-    "date": "2026-12-21T10:22:02+01:00",
-    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon",
+    "source": "Le Monde",
+    "date": "2026-12-22T10:57:47+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html"
+   },
+   {
+    "titre": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
+    "source": "Libération",
+    "date": "2026-12-22T10:35:23+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
+   },
+   {
+    "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+    "source": "Le Monde",
+    "date": "2026-12-22T06:00:04+01:00",
+    "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
    }
   ],
   "natacha-polony": [
@@ -191,6 +203,12 @@
  "videos": {
   "le-pen": [
    {
+    "id": "XIN6mri29uU",
+    "titre": "Noël, ce ne sont pas des fêtes de fin d'année",
+    "date": "2026-12-22T09:00:10+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
+   {
     "id": "2aftVz2_X_k",
     "titre": "Qui me prend en photo ?",
     "date": "2026-12-21T18:30:36+00:00",
@@ -200,12 +218,6 @@
     "id": "ompyxVIcGMM",
     "titre": "La déco du sapin",
     "date": "2026-12-21T15:00:25+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "FBSfjH6-c5w",
-    "titre": "Les filles, vous êtes incroyables !",
-    "date": "2026-12-21T12:30:18+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -311,6 +323,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "I1xouOwcHeU",
+    "titre": "Je veux rendre le pouvoir aux Français.",
+    "date": "2026-12-22T07:00:10+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "YjzYezHJ1Z8",
     "titre": "« Après la France sans usine, voici venir la France sans ferme ».",
     "date": "2026-12-21T17:59:39+00:00",
@@ -320,12 +338,6 @@
     "id": "loHO6t_XPAc",
     "titre": "\"Quand est-ce que la campagne va enfin commencer ?\" · Sud Radio, 21/12/2026",
     "date": "2026-12-21T15:28:44+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "xwyalj44hmg",
-    "titre": "Les sociétés d’autoroutes se sont assez gavées…",
-    "date": "2026-12-21T07:00:39+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
