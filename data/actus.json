@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T21:07+00:00",
+ "maj": "2026-12-23T10:59+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -95,6 +95,18 @@
  "flux": {
   "glucksmann": [
    {
+    "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+    "source": "franceinfo",
+    "date": "2026-12-23T05:57:28+01:00",
+    "lien": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+    "source": "Le Monde",
+    "date": "2026-12-22T22:08:53+01:00",
+    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html"
+   },
+   {
     "titre": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
     "source": "franceinfo",
     "date": "2026-12-22T21:46:08+01:00",
@@ -111,18 +123,6 @@
     "source": "franceinfo",
     "date": "2026-12-22T19:05:08+01:00",
     "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-    "source": "franceinfo",
-    "date": "2026-12-22T16:23:07+01:00",
-    "lien": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-    "source": "Le Monde",
-    "date": "2026-12-22T16:06:40+01:00",
-    "lien": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html"
    }
   ],
   "le-pen": [
@@ -147,34 +147,34 @@
   ],
   "david-lisnard": [
    {
+    "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
+    "source": "franceinfo",
+    "date": "2026-12-23T11:46:12+01:00",
+    "lien": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "Budget, calendrier présidentiel, David Lisnard... Le \"8h30 franceinfo\" d''Agnès Pannier-Runacher",
+    "source": "franceinfo",
+    "date": "2026-12-23T10:09:41+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
+    "titre": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+    "source": "Libération",
+    "date": "2026-12-23T09:57:25+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
+   },
+   {
+    "titre": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-23T07:52:40+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
     "source": "Le Monde",
-    "date": "2026-12-22T21:36:18+01:00",
+    "date": "2026-12-22T21:36:15+01:00",
     "lien": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
-   },
-   {
-    "titre": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
-    "source": "Libération",
-    "date": "2026-12-22T14:38:09+00:00",
-    "lien": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
-   },
-   {
-    "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-    "source": "franceinfo",
-    "date": "2026-12-22T10:17:24+01:00",
-    "lien": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
-    "source": "franceinfo",
-    "date": "2026-12-22T10:00:16+01:00",
-    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-22T09:51:12+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/"
    }
   ],
   "melenchon": [
@@ -187,7 +187,7 @@
    {
     "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
     "source": "Libération",
-    "date": "2026-12-22T20:44:43+00:00",
+    "date": "2026-12-22T21:06:17+00:00",
     "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
    },
    {
@@ -221,21 +221,21 @@
  "videos": {
   "le-pen": [
    {
-    "id": "BxuM92uY3cM",
-    "titre": "Noël est la fête de tous les enfants de France et du monde",
-    "date": "2026-12-22T20:00:02+00:00",
+    "id": "YblVE7eKWRQ",
+    "titre": "Il faut voir de ses yeux la beauté de cette île | Marine Le Pen à Mayotte et à La Réunion",
+    "date": "2026-12-23T10:34:44+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "FdhIz9IUzvI",
-    "titre": "Un petit souvenir, ça vient du cœur",
-    "date": "2026-12-22T18:00:30+00:00",
+    "id": "2kjZSHHLr9c",
+    "titre": "Je ne veux pas poser",
+    "date": "2026-12-23T08:00:10+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "UOajEudyltw",
-    "titre": "Un cadeau, c'est adorable",
-    "date": "2026-12-22T14:00:09+00:00",
+    "id": "NVYIoumiNRU",
+    "titre": "Merci pour ces chants, ils m'ont touchée",
+    "date": "2026-12-23T06:20:15+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -342,7 +342,7 @@
   "nicolas-dupont-aignan": [
    {
     "id": "sIJkyjniOL8",
-    "titre": "59 % ne font plus confiance à l’Union européenne !",
+    "titre": "59 % des Français ne font plus confiance à l’Union européenne !",
     "date": "2026-12-22T20:00:52+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    },
