@@ -353,8 +353,14 @@
    "parti": "Étiquette non précisée",
    "detaille": false,
    "statut": "Fiche en préparation : programme pas encore relevé par Isoloir.",
-   "wikidata": "",
-   "photo": null,
+   "wikidata": "Q142643004",
+   "photo": {
+    "fichier": "photos/benoit-mathieu.jpg",
+    "commons": "Portrait de Benoit Mathieu.jpg",
+    "auteur": "Oscar Chuberre",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Benoit_Mathieu.jpg"
+   },
    "sources_programme": [],
    "recherche_actus": "Benoît Mathieu présidentielle"
   },

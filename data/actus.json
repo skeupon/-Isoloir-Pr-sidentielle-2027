@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T10:59+00:00",
+ "maj": "2026-12-23T20:57+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -95,9 +95,15 @@
  "flux": {
   "glucksmann": [
    {
+    "titre": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+    "source": "Libération",
+    "date": "2026-12-23T20:16:27+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
+   },
+   {
     "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
     "source": "franceinfo",
-    "date": "2026-12-23T05:57:28+01:00",
+    "date": "2026-12-23T12:33:05+01:00",
     "lien": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
@@ -117,12 +123,6 @@
     "source": "Libération",
     "date": "2026-12-22T20:08:46+00:00",
     "lien": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/"
-   },
-   {
-    "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
-    "source": "franceinfo",
-    "date": "2026-12-22T19:05:08+01:00",
-    "lien": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ],
   "le-pen": [
@@ -137,15 +137,15 @@
     "source": "Libération",
     "date": "2026-12-22T15:26:37+00:00",
     "lien": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
-   },
-   {
-    "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-    "source": "Le Monde",
-    "date": "2026-12-22T06:00:04+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
    }
   ],
   "david-lisnard": [
+   {
+    "titre": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
+    "source": "Libération",
+    "date": "2026-12-23T17:35:55+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/"
+   },
    {
     "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
     "source": "franceinfo",
@@ -157,12 +157,6 @@
     "source": "franceinfo",
     "date": "2026-12-23T10:09:41+01:00",
     "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
-    "source": "Libération",
-    "date": "2026-12-23T09:57:25+00:00",
-    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
    },
    {
     "titre": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
@@ -178,6 +172,12 @@
    }
   ],
   "melenchon": [
+   {
+    "titre": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+    "source": "Libération",
+    "date": "2026-12-23T20:16:27+00:00",
+    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
+   },
    {
     "titre": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
     "source": "franceinfo",
@@ -201,45 +201,37 @@
     "source": "Libération",
     "date": "2026-12-22T18:18:19+00:00",
     "lien": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/"
-   },
-   {
-    "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-    "source": "Le Monde",
-    "date": "2026-12-22T06:00:04+01:00",
-    "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
-   }
-  ],
-  "natacha-polony": [
-   {
-    "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
-    "source": "Le Figaro",
-    "date": "2026-12-13T07:39:11+01:00",
-    "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    }
   ]
  },
  "videos": {
   "le-pen": [
    {
-    "id": "YblVE7eKWRQ",
-    "titre": "Il faut voir de ses yeux la beauté de cette île | Marine Le Pen à Mayotte et à La Réunion",
-    "date": "2026-12-23T10:34:44+00:00",
+    "id": "xlyXoBWc58E",
+    "titre": "Levons nos verres à la vie, à l'Alsace et à la France : joyeux Noël à tous !",
+    "date": "2026-12-23T20:00:32+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "2kjZSHHLr9c",
-    "titre": "Je ne veux pas poser",
-    "date": "2026-12-23T08:00:10+00:00",
+    "id": "tY0nJRj5iJg",
+    "titre": "Venez manger chez nous !",
+    "date": "2026-12-23T18:00:21+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    },
    {
-    "id": "NVYIoumiNRU",
-    "titre": "Merci pour ces chants, ils m'ont touchée",
-    "date": "2026-12-23T06:20:15+00:00",
+    "id": "CtbY9Jf4-w0",
+    "titre": "La mangue et le fruit de la passion, un délice",
+    "date": "2026-12-23T16:30:10+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
   "melenchon": [
+   {
+    "id": "qQgxzc6Tp2c",
+    "titre": "Discussion avec des étudiants et lycéens à Pointe-à-Pitre",
+    "date": "2026-12-23T15:32:11+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
    {
     "id": "Bh7nhuBF8c4",
     "titre": "Meeting de Jean-Luc Mélenchon à Montpellier",
@@ -250,12 +242,6 @@
     "id": "98JeQNxYcrU",
     "titre": "Les députés du RN ont voté contre la reconnaissance de l'esclavage comme crime contre l'humanité.",
     "date": "2026-12-19T09:39:53+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "6rlf7IsmaEM",
-    "titre": "Selon l’ARCOM, au mois d’octobre, nous avons eu 8h58 de temps de parole sur BFM TV. Le RN ? 32h42...",
-    "date": "2026-12-18T11:46:31+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -341,6 +327,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "258UT-bfLH8",
+    "titre": "Sondages, budget, UE, Ukraine... · LCI, 22/12/2026",
+    "date": "2026-12-23T12:58:37+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "sIJkyjniOL8",
     "titre": "59 % des Français ne font plus confiance à l’Union européenne !",
     "date": "2026-12-22T20:00:52+00:00",
@@ -351,15 +343,15 @@
     "titre": "Je veux rendre le pouvoir aux Français.",
     "date": "2026-12-22T07:00:10+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "YjzYezHJ1Z8",
-    "titre": "« Après la France sans usine, voici venir la France sans ferme ».",
-    "date": "2026-12-21T17:59:39+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "6KbyQJDsaTs",
+    "titre": "Macron : 10 ans d'attaque contre le monde ouvrier",
+    "date": "2026-12-23T14:00:21+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "QuF_8-in-m4",
     "titre": "De quoi dépend notre avenir ? #nathaliearthaud #lecampdestravailleurs #cac40 #mouvementlycéen",
@@ -371,31 +363,25 @@
     "titre": "Pas de Père Noël pour les travailleurs !",
     "date": "2026-12-21T13:49:02+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "Df3nOOZFVQk",
-    "titre": "Politiciens de droite et d'extrême-droite : tous dans le même sac #nathaliearthaud #revolution",
-    "date": "2026-12-21T13:24:04+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
    {
+    "id": "PDLV4gzMIWc",
+    "titre": "Sanctions anti-Russes : effet boomerang contre la France !",
+    "date": "2026-12-23T20:11:56+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
+    "id": "kweTgtz6Nr4",
+    "titre": "« 15 députés pro-Frexit ! » : il se passe quelque chose de fou !",
+    "date": "2026-12-23T14:00:50+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "lh5uo-axIQI",
     "titre": "Coup de tonnerre : la mort de l’Euro numérique ?!",
     "date": "2026-12-22T14:00:07+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "aoUO-OZtpIk",
-    "titre": "David Lisnard démasqué ! Ça sent le roussi pour lui",
-    "date": "2026-12-21T14:00:03+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "5vcXDOpG1uo",
-    "titre": "Patrimoine des Macron : de nouveaux documents montrent un gros problème !",
-    "date": "2026-12-20T14:00:43+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
