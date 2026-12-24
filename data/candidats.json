@@ -191,8 +191,14 @@
    "parti": "Étiquette non précisée",
    "detaille": false,
    "statut": "Fiche en préparation : programme pas encore relevé par Isoloir.",
-   "wikidata": "",
-   "photo": null,
+   "wikidata": "Q111050069",
+   "photo": {
+    "fichier": "photos/sylvain-durif.jpg",
+    "commons": "Sylvain Durif, sur une aire d'autoroute, en 2013.png",
+    "auteur": "chatzefratz",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png"
+   },
    "sources_programme": [],
    "recherche_actus": "Sylvain Durif présidentielle"
   },
