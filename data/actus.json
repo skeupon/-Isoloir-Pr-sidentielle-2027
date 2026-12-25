@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T11:11+00:00",
+ "maj": "2026-12-25T20:57+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -135,12 +135,6 @@
     "lien": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/"
    },
    {
-    "titre": "ÉDITO. David Lisnard : le casting de ses soutiens",
-    "source": "franceinfo",
-    "date": "2026-12-23T11:46:12+01:00",
-    "lien": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
     "source": "Libération",
     "date": "2026-12-22T14:38:09+00:00",
@@ -157,6 +151,12 @@
     "source": "Libération",
     "date": "2026-12-20T14:19:18+00:00",
     "lien": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/"
+   },
+   {
+    "titre": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
+    "source": "Libération",
+    "date": "2026-12-20T13:32:06+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
    }
   ],
   "melenchon": [
@@ -195,21 +195,21 @@
  "videos": {
   "le-pen": [
    {
+    "id": "3IrEW35d0hQ",
+    "titre": "On est au bord du défaut",
+    "date": "2026-12-25T20:00:37+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
+   {
+    "id": "3Gu4NVss2F8",
+    "titre": "La nationalité s'hérite ou se mérite",
+    "date": "2026-12-25T13:00:33+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
+   {
     "id": "pQAaPERCunU",
     "titre": "Chaque fois que vous trinquerez, c'est un acte de résistance à LFI",
     "date": "2026-12-25T09:00:24+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "rdIOfsGgxYU",
-    "titre": "Très Joyeux Noël à tous ! | Marine Le Pen",
-    "date": "2026-12-24T13:51:28+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "xlyXoBWc58E",
-    "titre": "Levons nos verres à la vie, à l'Alsace et à la France : joyeux Noël à tous !",
-    "date": "2026-12-23T20:00:32+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -315,6 +315,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "FQVSh7OeSnk",
+    "titre": "Joyeux Noël à tous !",
+    "date": "2026-12-25T14:45:33+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "258UT-bfLH8",
     "titre": "Sondages, budget, UE, Ukraine... · LCI, 22/12/2026",
     "date": "2026-12-23T12:58:37+00:00",
@@ -325,15 +331,15 @@
     "titre": "59 % des Français ne font plus confiance à l’Union européenne !",
     "date": "2026-12-22T20:00:52+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "I1xouOwcHeU",
-    "titre": "Je veux rendre le pouvoir aux Français.",
-    "date": "2026-12-22T07:00:10+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
   "nathalie-arthaud": [
+   {
+    "id": "AVXtgytIkwc",
+    "titre": "Lisnard, l'homme du MEDEF #nathaliearthaud #greve #lecampdestravailleurs",
+    "date": "2026-12-25T14:00:08+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
    {
     "id": "u0CaBffz48Q",
     "titre": "On peut en finir avec les guerres ! #nathaliearthaud #lecampdestravailleurs #communisme #cac40",
@@ -345,15 +351,15 @@
     "titre": "Macron : 10 ans d'attaque contre le monde ouvrier",
     "date": "2026-12-23T14:00:21+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "QuF_8-in-m4",
-    "titre": "De quoi dépend notre avenir ? #nathaliearthaud #lecampdestravailleurs #cac40 #mouvementlycéen",
-    "date": "2026-12-22T14:00:00+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "MXvY2_99Lp4",
+    "titre": "« Réindustrialiser la France ! » : mon projet présidentiel !",
+    "date": "2026-12-25T15:10:36+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "KhyJwT62iYg",
     "titre": "Florian Philippot vous souhaite un très joyeux NOËL ! 💫 🌲",
@@ -364,12 +370,6 @@
     "id": "sHBoqk7eGzg",
     "titre": "« Macron et Brigitte sont foutus : on les a eus ! » Me Guyon et Florian Philippot",
     "date": "2026-12-24T14:00:23+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "PDLV4gzMIWc",
-    "titre": "Sanctions anti-Russes : effet boomerang contre la France !",
-    "date": "2026-12-23T20:11:56+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
