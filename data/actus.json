@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T20:57+00:00",
+ "maj": "2026-12-26T10:40+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -129,6 +129,12 @@
   ],
   "david-lisnard": [
    {
+    "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+    "source": "franceinfo",
+    "date": "2026-12-26T07:00:36+01:00",
+    "lien": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
+   {
     "titre": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
     "source": "Libération",
     "date": "2026-12-23T17:35:55+00:00",
@@ -151,12 +157,6 @@
     "source": "Libération",
     "date": "2026-12-20T14:19:18+00:00",
     "lien": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/"
-   },
-   {
-    "titre": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-20T13:32:06+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
    }
   ],
   "melenchon": [
@@ -165,12 +165,6 @@
     "source": "franceinfo",
     "date": "2026-12-24T18:21:45+01:00",
     "lien": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
-    "source": "Le Monde",
-    "date": "2026-12-24T06:30:08+01:00",
-    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
    },
    {
     "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
@@ -189,11 +183,23 @@
     "source": "Libération",
     "date": "2026-12-22T19:05:20+00:00",
     "lien": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/"
+   },
+   {
+    "titre": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+    "source": "Libération",
+    "date": "2026-12-22T18:18:19+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/"
    }
   ]
  },
  "videos": {
   "le-pen": [
+   {
+    "id": "JMUw-VwTOac",
+    "titre": "La joie est une chose trop sérieuse pour être confiée aux pisse-vinaigre de LFI",
+    "date": "2026-12-26T09:00:13+00:00",
+    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
+   },
    {
     "id": "3IrEW35d0hQ",
     "titre": "On est au bord du défaut",
@@ -204,12 +210,6 @@
     "id": "3Gu4NVss2F8",
     "titre": "La nationalité s'hérite ou se mérite",
     "date": "2026-12-25T13:00:33+00:00",
-    "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
-   },
-   {
-    "id": "pQAaPERCunU",
-    "titre": "Chaque fois que vous trinquerez, c'est un acte de résistance à LFI",
-    "date": "2026-12-25T09:00:24+00:00",
     "chaine": "UCU3z3px1_RCqYBwrs8LJVWg"
    }
   ],
@@ -235,6 +235,12 @@
   ],
   "attal": [
    {
+    "id": "NcdOibgR1ec",
+    "titre": "Après les cadeaux, la fiche de paie. 🎄🧾",
+    "date": "2026-12-26T09:00:20+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "T-1zNKACxSk",
     "titre": "Joyeux Noël à toutes et à tous. 🎄",
     "date": "2026-12-24T16:18:24+00:00",
@@ -244,12 +250,6 @@
     "id": "ojZoqdcTt7s",
     "titre": "Marine Le Pen's victory would be disastrous for France, for Europe and for Ukraine.",
     "date": "2026-12-20T19:15:03+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "bPo1HaErlLI",
-    "titre": "The Ukrainian people are the heroes of Europe.",
-    "date": "2026-12-20T16:30:16+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
