@@ -566,13 +566,21 @@
    "texte": "Nouveau portrait (CC BY 3.0).",
    "type": "portrait",
    "candidat": "sylvain-durif"
+  },
+  {
+   "date": "2026-12-27T10:45+00:00",
+   "texte": "Changement détecté sur une page de programme suivie.",
+   "type": "programme",
+   "candidat": "retailleau",
+   "url": "https://www.avecretailleau.fr/projet/theme/l-ia",
+   "resume": null
   }
  ],
  "empreintes": {
   "https://www.avecretailleau.fr/projet/theme/retraites": "6fae762b7281a4e2db9c0a7fa0599e1f9d26cc0396f6e03783ebd79e03a14be0",
   "https://www.avecretailleau.fr/projet/theme/logement": "a4792b753b19b3e31e62e9dbb42a5e3b86c7ca6526d2c56634c88fa8a635b479",
   "https://www.avecretailleau.fr/projet/theme/electricite": "1e9f65f3f38d65b73c21de8774018be81a85acbceb5cb3f7fe585b04dc508803",
-  "https://www.avecretailleau.fr/projet/theme/l-ia": "7365b1cf994a5e4946ff2960a1421f33797992131521bbcb338d6956f382794f",
+  "https://www.avecretailleau.fr/projet/theme/l-ia": "ae7352c998a19d12713c45fc1075abb375224820a8a5256847d458a7463e24a8",
   "https://www.avecretailleau.fr/projet": "ab1f646c1ea2e6db98fe9f84b9762208232726ebbc863c37f2002ae83449703c"
  }
 }
