@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T11:46+00:00",
+ "maj": "2026-12-29T21:57+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -355,25 +355,31 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "AcY6exi2XCY",
+    "titre": "Dans un État ouvrier, les élus seraient révocables et sans privilèges #nathaliearthaud #revolution",
+    "date": "2026-12-29T14:00:36+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
+    "id": "XsnvWpMXVpM",
+    "titre": "À bas l'intervention impérialiste à Cuba ! | Éditorial de Nathalie Arthaud",
+    "date": "2026-12-29T13:02:06+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "I4TOM1eBzuY",
     "titre": "Ce sont les milliardaires qui dirigent réellement #nathaliearthaud #lecampdestravailleurs #greve",
     "date": "2026-12-28T14:00:09+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "fWtXD9AYw8A",
-    "titre": "Détruire le système capitaliste",
-    "date": "2026-12-27T14:00:21+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "Yu5ZBKYfeJw",
-    "titre": "L'éducation est au service du grand patronat #nathaliearthaud #lecampdestravailleurs #cac40",
-    "date": "2026-12-26T14:00:04+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "zPwI2e6Ird4",
+    "titre": "« Tout était truqué ! » : l’IA vient de détruire Big Pharma !",
+    "date": "2026-12-29T13:28:26+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "MW5Ui8aYl8s",
     "titre": "Tout vient de changer : la 3è guerre mondiale « a été évitée de justesse » !",
@@ -384,12 +390,6 @@
     "id": "yI0-XL42Yl8",
     "titre": "Coup de tonnerre : Macron va annoncer « une folie » lors de ses vœux du 31 décembre !",
     "date": "2026-12-27T19:13:07+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "qEx-bEI9j8E",
-    "titre": "« Je ne pensais pas vivre ça un jour ! » : débat explosif sur LCI !",
-    "date": "2026-12-27T10:49:24+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
