@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T12:35+00:00",
+ "maj": "2026-12-29T00:19+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -141,6 +141,12 @@
   ],
   "david-lisnard": [
    {
+    "titre": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
+    "source": "Libération",
+    "date": "2026-12-28T18:29:27+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/"
+   },
+   {
     "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
     "source": "Libération",
     "date": "2026-12-28T08:45:55+00:00",
@@ -163,12 +169,6 @@
     "source": "Libération",
     "date": "2026-12-22T14:38:09+00:00",
     "lien": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/"
-   },
-   {
-    "titre": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
-    "source": "Libération",
-    "date": "2026-12-22T09:51:12+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/"
    }
   ],
   "melenchon": [
@@ -235,6 +235,12 @@
   ],
   "melenchon": [
    {
+    "id": "710Csjk1xUo",
+    "titre": "Vive Cuba libre, vive Cuba populaire, vive la résistance !",
+    "date": "2026-12-28T18:49:12+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "x1lLgffSMcI",
     "titre": "La solitude est une des plus grandes maladies de notre époque.",
     "date": "2026-12-24T10:44:07+00:00",
@@ -244,12 +250,6 @@
     "id": "qQgxzc6Tp2c",
     "titre": "Discussion avec des étudiants et lycéens à Pointe-à-Pitre",
     "date": "2026-12-23T15:32:11+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "Bh7nhuBF8c4",
-    "titre": "Meeting de Jean-Luc Mélenchon à Montpellier",
-    "date": "2026-12-21T18:20:35+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
@@ -355,6 +355,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "I4TOM1eBzuY",
+    "titre": "Ce sont les milliardaires qui dirigent réellement #nathaliearthaud #lecampdestravailleurs #greve",
+    "date": "2026-12-28T14:00:09+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "fWtXD9AYw8A",
     "titre": "Détruire le système capitaliste",
     "date": "2026-12-27T14:00:21+00:00",
@@ -365,15 +371,15 @@
     "titre": "L'éducation est au service du grand patronat #nathaliearthaud #lecampdestravailleurs #cac40",
     "date": "2026-12-26T14:00:04+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "AVXtgytIkwc",
-    "titre": "Lisnard, l'homme du MEDEF #nathaliearthaud #greve #lecampdestravailleurs",
-    "date": "2026-12-25T14:00:08+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "MW5Ui8aYl8s",
+    "titre": "Tout vient de changer : la 3è guerre mondiale « a été évitée de justesse » !",
+    "date": "2026-12-28T14:01:42+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "yI0-XL42Yl8",
     "titre": "Coup de tonnerre : Macron va annoncer « une folie » lors de ses vœux du 31 décembre !",
@@ -384,12 +390,6 @@
     "id": "qEx-bEI9j8E",
     "titre": "« Je ne pensais pas vivre ça un jour ! » : débat explosif sur LCI !",
     "date": "2026-12-27T10:49:24+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "_H0cwAMQeqQ",
-    "titre": "Entrée en guerre : coup de folie à l’Élysée !",
-    "date": "2026-12-26T13:00:22+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
