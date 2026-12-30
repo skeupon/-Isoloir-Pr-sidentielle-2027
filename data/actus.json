@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T11:23+00:00",
+ "maj": "2026-12-30T21:42+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -249,6 +249,12 @@
   ],
   "attal": [
    {
+    "id": "3ND_lvmv8QY",
+    "titre": "Je propose de recruter 3000 magistrats et greffiers de plus, 0 papier, utiliser l’IA pour la justice",
+    "date": "2026-12-30T11:49:48+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
+   {
     "id": "RFctKzWnjqk",
     "titre": "Trop grande pour la hotte, parfaite pour le budget. 🎄🚗",
     "date": "2026-12-29T10:23:56+00:00",
@@ -258,12 +264,6 @@
     "id": "kv7QXlN2jlI",
     "titre": "Le dossier de location le plus solide de France. 🔑🇫🇷",
     "date": "2026-12-28T12:32:22+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "CEamxcXr2S0",
-    "titre": "27 décembre 2026",
-    "date": "2026-12-27T18:05:40+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -349,6 +349,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "dex5UzAD-10",
+    "titre": "Qu'est ce qui peut changer notre sort, les élections ou la lutte ? #nathaliearthaud",
+    "date": "2026-12-30T14:00:03+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "AcY6exi2XCY",
     "titre": "Dans un État ouvrier, les élus seraient révocables et sans privilèges #nathaliearthaud #revolution",
     "date": "2026-12-29T14:00:36+00:00",
@@ -359,15 +365,15 @@
     "titre": "À bas l'intervention impérialiste à Cuba ! | Éditorial de Nathalie Arthaud",
     "date": "2026-12-29T13:02:06+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "I4TOM1eBzuY",
-    "titre": "Ce sont les milliardaires qui dirigent réellement #nathaliearthaud #lecampdestravailleurs #greve",
-    "date": "2026-12-28T14:00:09+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "3YhYc4h6pk4",
+    "titre": "Pénurie de gaz : séisme en France le 1er janvier 2027 !",
+    "date": "2026-12-30T14:00:58+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "zPwI2e6Ird4",
     "titre": "« Tout était truqué ! » : l’IA vient de détruire Big Pharma !",
@@ -378,12 +384,6 @@
     "id": "MW5Ui8aYl8s",
     "titre": "Tout vient de changer : la 3è guerre mondiale « a été évitée de justesse » !",
     "date": "2026-12-28T14:01:42+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "yI0-XL42Yl8",
-    "titre": "Coup de tonnerre : Macron va annoncer « une folie » lors de ses vœux du 31 décembre !",
-    "date": "2026-12-27T19:13:07+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
