@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T21:42+00:00",
+ "maj": "2026-12-31T11:41+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -101,22 +101,10 @@
     "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D"
    },
    {
-    "titre": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
-    "source": "franceinfo",
-    "date": "2026-12-27T17:59:02+01:00",
-    "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
     "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
     "source": "Libération",
     "date": "2026-12-23T21:04:08+00:00",
     "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
-   },
-   {
-    "titre": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
-    "source": "Libération",
-    "date": "2026-12-22T20:08:46+00:00",
-    "lien": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/"
    }
   ],
   "le-pen": [
@@ -131,12 +119,6 @@
     "source": "Libération",
     "date": "2026-12-27T16:16:45+00:00",
     "lien": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/"
-   },
-   {
-    "titre": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
-    "source": "Libération",
-    "date": "2026-12-22T15:26:37+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
    }
   ],
   "david-lisnard": [
@@ -165,36 +147,24 @@
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/"
    },
    {
-    "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
-    "source": "franceinfo",
-    "date": "2026-12-26T07:00:36+01:00",
-    "lien": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D"
+    "titre": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
+    "source": "Libération",
+    "date": "2026-12-23T17:35:55+00:00",
+    "lien": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/"
    }
   ],
   "melenchon": [
+   {
+    "titre": "Frappes américaines à Cuba, relations avec Jean-Luc Mélenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
+    "source": "franceinfo",
+    "date": "2026-12-31T10:07:31+01:00",
+    "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bpolitique%5D"
+   },
    {
     "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
     "source": "Libération",
     "date": "2026-12-23T21:04:08+00:00",
     "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
-   },
-   {
-    "titre": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
-    "source": "Libération",
-    "date": "2026-12-22T21:06:17+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
-   },
-   {
-    "titre": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
-    "source": "Libération",
-    "date": "2026-12-22T19:05:20+00:00",
-    "lien": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/"
-   },
-   {
-    "titre": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
-    "source": "Libération",
-    "date": "2026-12-22T18:18:19+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/"
    }
   ],
   "retailleau": [
@@ -203,6 +173,14 @@
     "source": "Libération",
     "date": "2026-12-26T13:24:13+00:00",
     "lien": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/"
+   }
+  ],
+  "fabien-roussel": [
+   {
+    "titre": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat, directeur de campagne du communiste",
+    "source": "franceinfo",
+    "date": "2026-12-31T09:37:27+01:00",
+    "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html#xtor=RSS-3-%5Bpolitique%5D"
    }
   ]
  },
@@ -229,6 +207,12 @@
   ],
   "melenchon": [
    {
+    "id": "z0reUH-Dw8o",
+    "titre": "C’était 2026 ! Hâte de 2027 ? 🐢🦋",
+    "date": "2026-12-31T09:56:20+00:00",
+    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
+   },
+   {
     "id": "38DGEG_kiO0",
     "titre": "ÉVÉNEMENT - Dans les coulisses de l’élection présidentielle.",
     "date": "2026-12-30T07:55:00+00:00",
@@ -239,15 +223,15 @@
     "titre": "Les images inédites de la campagne | Le chemin de la victoire, ép. 2",
     "date": "2026-12-30T07:48:06+00:00",
     "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
-   },
-   {
-    "id": "32SEdgmnWeA",
-    "titre": "¡Viva Cuba libre!",
-    "date": "2026-12-29T05:38:33+00:00",
-    "chaine": "UCk-_PEY3iC6DIGJKuoEe9bw"
    }
   ],
   "attal": [
+   {
+    "id": "Jh2vhp62liw",
+    "titre": "La bonne résolution que plus personne n’osait prendre. 🏠",
+    "date": "2026-12-31T09:10:37+00:00",
+    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
+   },
    {
     "id": "3ND_lvmv8QY",
     "titre": "Je propose de recruter 3000 magistrats et greffiers de plus, 0 papier, utiliser l’IA pour la justice",
@@ -258,12 +242,6 @@
     "id": "RFctKzWnjqk",
     "titre": "Trop grande pour la hotte, parfaite pour le budget. 🎄🚗",
     "date": "2026-12-29T10:23:56+00:00",
-    "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
-   },
-   {
-    "id": "kv7QXlN2jlI",
-    "titre": "Le dossier de location le plus solide de France. 🔑🇫🇷",
-    "date": "2026-12-28T12:32:22+00:00",
     "chaine": "UCOcDPuYTuxoRBtfmTBXtqBA"
    }
   ],
@@ -329,21 +307,21 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "emIfcme9_Tk",
+    "titre": "Bonne année 2027 !",
+    "date": "2026-12-31T09:06:26+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
+    "id": "zrcJhKsNHLo",
+    "titre": "En 2027, je veux rendre le pouvoir aux Français !",
+    "date": "2026-12-31T07:00:03+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "pJ26rpyXKzs",
     "titre": "🔵 Les candidats du système ont les millions, nous nous avons les convictions !",
     "date": "2026-12-26T16:00:15+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "HQk38szHDbQ",
-    "titre": "Il ne vous reste que quelques jours pour nous aider à défendre vos idées !",
-    "date": "2026-12-26T14:23:02+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "FQVSh7OeSnk",
-    "titre": "Joyeux Noël à tous !",
-    "date": "2026-12-25T14:45:33+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
