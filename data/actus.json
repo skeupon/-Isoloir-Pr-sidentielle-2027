@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T11:55+00:00",
+ "maj": "2027-01-01T21:51+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -321,6 +321,12 @@
   ],
   "nathalie-arthaud": [
    {
+    "id": "chaPMjdEVJg",
+    "titre": "Pour beaucoup de jeunes, le mouvement n'est qu'un point de départ",
+    "date": "2027-01-01T14:00:28+00:00",
+    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
+   },
+   {
     "id": "m-2-zZZiPYM",
     "titre": "Les grandes puissances imposent leur ordre impérialiste",
     "date": "2026-12-31T18:00:25+00:00",
@@ -331,15 +337,15 @@
     "titre": "Cuba : 60 ans sous la menace impérialiste",
     "date": "2026-12-31T13:47:06+00:00",
     "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
-   },
-   {
-    "id": "dex5UzAD-10",
-    "titre": "Qu'est ce qui peut changer notre sort, les élections ou la lutte ? #nathaliearthaud",
-    "date": "2026-12-30T14:00:03+00:00",
-    "chaine": "UCZsh-MrJftAOP_-ZgRgLScw"
    }
   ],
   "florian-philippot": [
+   {
+    "id": "60aHgBShBzY",
+    "titre": "2027 : plus rien ne sera comme avant…des événements incroyables !",
+    "date": "2027-01-01T14:02:39+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
    {
     "id": "6JkuDMtx2NU",
     "titre": "« Tous les secrets d’Ursula révélés ! » : panique générale à Bruxelles !",
@@ -350,12 +356,6 @@
     "id": "3YhYc4h6pk4",
     "titre": "Pénurie de gaz : séisme en France le 1er janvier 2027 !",
     "date": "2026-12-30T14:00:58+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "zPwI2e6Ird4",
-    "titre": "« Tout était truqué ! » : l’IA vient de détruire Big Pharma !",
-    "date": "2026-12-29T13:28:26+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
