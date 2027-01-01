@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T21:37+00:00",
+ "maj": "2027-01-01T11:55+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -301,6 +301,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "valRTtSDIVE",
+    "titre": "Être laxiste avec les mineurs n’est pas leur rendre service…",
+    "date": "2027-01-01T09:00:15+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "emIfcme9_Tk",
     "titre": "Bonne année 2027 !",
     "date": "2026-12-31T09:06:26+00:00",
@@ -310,12 +316,6 @@
     "id": "zrcJhKsNHLo",
     "titre": "En 2027, je veux rendre le pouvoir aux Français !",
     "date": "2026-12-31T07:00:03+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "pJ26rpyXKzs",
-    "titre": "🔵 Les candidats du système ont les millions, nous nous avons les convictions !",
-    "date": "2026-12-26T16:00:15+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
