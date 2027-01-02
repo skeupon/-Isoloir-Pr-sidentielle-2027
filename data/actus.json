@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T21:51+00:00",
+ "maj": "2027-01-02T10:55+00:00",
  "sondages": {
   "d": "Mi-octobre 2026",
   "x": "Marine Le Pen en tête des intentions de vote au premier tour ; Édouard Philippe, Jean-Luc Mélenchon et Raphaël Glucksmann au coude-à-coude pour la deuxième place (Elabe, Ifop-Fiducial, YouGov).",
@@ -93,14 +93,6 @@
   }
  ],
  "flux": {
-  "glucksmann": [
-   {
-    "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-    "source": "Libération",
-    "date": "2026-12-23T21:04:08+00:00",
-    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
-   }
-  ],
   "le-pen": [
    {
     "titre": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
@@ -135,12 +127,6 @@
     "lien": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/"
    },
    {
-    "titre": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
-    "source": "Libération",
-    "date": "2026-12-23T17:35:55+00:00",
-    "lien": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/"
-   },
-   {
     "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
     "source": "Le Figaro",
     "date": "2026-12-18T14:46:05+01:00",
@@ -153,12 +139,6 @@
     "source": "franceinfo",
     "date": "2026-12-31T10:07:31+01:00",
     "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bpolitique%5D"
-   },
-   {
-    "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-    "source": "Libération",
-    "date": "2026-12-23T21:04:08+00:00",
-    "lien": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
    }
   ],
   "retailleau": [
@@ -301,6 +281,12 @@
   ],
   "nicolas-dupont-aignan": [
    {
+    "id": "Deo7LvPvEQg",
+    "titre": "Priorité à l'avenir !",
+    "date": "2027-01-02T07:00:23+00:00",
+    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
+   },
+   {
     "id": "valRTtSDIVE",
     "titre": "Être laxiste avec les mineurs n’est pas leur rendre service…",
     "date": "2027-01-01T09:00:15+00:00",
@@ -310,12 +296,6 @@
     "id": "emIfcme9_Tk",
     "titre": "Bonne année 2027 !",
     "date": "2026-12-31T09:06:26+00:00",
-    "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
-   },
-   {
-    "id": "zrcJhKsNHLo",
-    "titre": "En 2027, je veux rendre le pouvoir aux Français !",
-    "date": "2026-12-31T07:00:03+00:00",
     "chaine": "UCfA5DnCDX3Ixy5QOAMGtBlA"
    }
   ],
@@ -341,6 +321,12 @@
   ],
   "florian-philippot": [
    {
+    "id": "Y78H8rHlEto",
+    "titre": "Scandale : l’Ukraine finance et arme Al Qaida avec notre argent !",
+    "date": "2027-01-02T10:46:30+00:00",
+    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
+   },
+   {
     "id": "60aHgBShBzY",
     "titre": "2027 : plus rien ne sera comme avant…des événements incroyables !",
     "date": "2027-01-01T14:02:39+00:00",
@@ -350,12 +336,6 @@
     "id": "6JkuDMtx2NU",
     "titre": "« Tous les secrets d’Ursula révélés ! » : panique générale à Bruxelles !",
     "date": "2026-12-31T14:00:58+00:00",
-    "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
-   },
-   {
-    "id": "3YhYc4h6pk4",
-    "titre": "Pénurie de gaz : séisme en France le 1er janvier 2027 !",
-    "date": "2026-12-30T14:00:58+00:00",
     "chaine": "UClaa_CwoQEmSo9Mb_M1f91g"
    }
   ]
